@@ -15428,3 +15428,17 @@ source = "https://en.wikipedia.org/wiki/Assur"
 quote = "Aššur, also known as Ashur and Qal'at Sherqat, was the capital of the Middle Assyrian Empire for a time, of the Neo-Assyrian Empire (911–609 BC) and a semi-independent state during the Parthian Empire between the 2nd century BC and mid 3rd century AD."
 retrieved = 2026-11-27
 needs_verification = false
+
+[[override]]
+civilization = "Assyria"
+civilization_id = "Q41137"
+field = "summary"
+action = "set"
+value = "The ancient Mesopotamian state of Assur, ruled by its own kings from the 21st century BC, which rose under Ashur-uballit I in the early 14th century BC as the Middle Assyrian Empire."
+retrieved = 2026-11-28
+note = "the card's period now ends at the Neo-Assyrian Empire in 912 BC, and the article's opening sentence covers Assyria to the 7th century BC"
+sources = [
+  { fact = "Assur was ruled by independent kings from the 21st century BC", source = "https://en.wikipedia.org/wiki/Assyria", quote = "there is no evidence that the city was independent until the collapse of the Third Dynasty of Ur, in the 21st century BC, when a line of independent kings starting with Puzur-Ashur I began ruling the city" },
+  { fact = "Assyria rose under Ashur-uballit I as the Middle Assyrian Empire", source = "https://en.wikipedia.org/wiki/Assyria", quote = "The city underwent several periods of foreign rule or domination before Assyria rose under Ashur-uballit I in the early 14th century BC as the Middle Assyrian Empire." },
+]
+derivation = "two sentences of the article's introduction, joined to describe the Old and Middle Assyrian state the card covers"
