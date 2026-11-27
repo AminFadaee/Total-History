@@ -11,8 +11,8 @@
       "circa": true
     },
     "end": {
-      "earliest": -609,
-      "latest": -609,
+      "earliest": -912,
+      "latest": -912,
       "circa": false
     },
     "confirmed": true,
@@ -27,38 +27,6 @@
         35.456666666667
       ],
       "founded": -2500
-    },
-    {
-      "name": "Nimrud",
-      "location": [
-        43.328888888889,
-        36.098055555556
-      ],
-      "founded": -1300
-    },
-    {
-      "name": "Dur-Sharrukin",
-      "location": [
-        43.22931,
-        36.50953
-      ],
-      "founded": -706
-    },
-    {
-      "name": "Nineveh",
-      "location": [
-        43.15,
-        36.366667
-      ],
-      "founded": null
-    },
-    {
-      "name": "Harran",
-      "location": [
-        39.025,
-        36.87083333333333
-      ],
-      "founded": null
     }
   ],
   "parts": [],
@@ -72,9 +40,9 @@
   ],
   "after": [
     {
-      "id": "Q624887",
+      "id": "Q10914393",
       "region": "Iraq",
-      "name": "Neo-Babylonian Empire",
+      "name": "Neo-Assyrian Empire",
       "home": true
     }
   ],
@@ -86,14 +54,6 @@
     {
       "id": "Q296295",
       "name": "Tiglath-Pileser I"
-    },
-    {
-      "id": "Q207140",
-      "name": "Sennacherib"
-    },
-    {
-      "id": "Q171191",
-      "name": "Ashurbanipal"
     }
   ],
   "modern_countries": [

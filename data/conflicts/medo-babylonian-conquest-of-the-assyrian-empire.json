@@ -43,10 +43,13 @@
   "roles": {
     "ending": [
       {
-        "id": "Q41137",
-        "name": "Assyria",
+        "id": "Q10914393",
+        "name": "Neo-Assyrian Empire",
         "evidence": [
-          "override"
+          "infobox",
+          "mutual",
+          "override",
+          "wikidata"
         ]
       }
     ],

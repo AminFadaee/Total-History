@@ -5,7 +5,7 @@
     "end": 2024
   },
   "civilizations": 496,
-  "figures": 3046,
+  "figures": 3045,
   "failures": [],
   "errata_dropped": [
     {
@@ -9208,9 +9208,7 @@
       "action": "set",
       "value": [
         "Ashur-uballit I",
-        "Tiglath-Pileser I",
-        "Sennacherib",
-        "Ashurbanipal"
+        "Tiglath-Pileser I"
       ]
     },
     {
@@ -12675,6 +12673,29 @@
       "field": "after",
       "action": "add",
       "value": "Kingdom of Spain"
+    },
+    {
+      "civilization": "Assyria",
+      "field": "period",
+      "action": "set",
+      "value": {
+        "end": -912,
+        "circa": false
+      }
+    },
+    {
+      "civilization": "Assyria",
+      "field": "after",
+      "action": "set",
+      "value": "Neo-Assyrian Empire"
+    },
+    {
+      "civilization": "Assyria",
+      "field": "capital",
+      "action": "set",
+      "value": [
+        "Assur"
+      ]
     }
   ],
   "needs_verification": [],
@@ -13513,6 +13534,11 @@
       "figure": "Gamal Abdel Nasser",
       "field": "role",
       "value": "President of Egypt from 1954 to 1970"
+    },
+    {
+      "figure": "Stasinus",
+      "field": "exclude",
+      "value": "legend"
     }
   ],
   "figure_overrides_unused": [
