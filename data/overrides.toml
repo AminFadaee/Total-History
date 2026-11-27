@@ -10073,14 +10073,12 @@ civilization = "Assyria"
 civilization_id = "Q41137"
 field = "key_figures"
 action = "set"
-value = ["Ashur-uballit I", "Tiglath-Pileser I", "Sennacherib", "Ashurbanipal"]
-value_id = ["Q299468", "Q296295", "Q207140", "Q171191"]
+value = ["Ashur-uballit I", "Tiglath-Pileser I"]
+value_id = ["Q299468", "Q296295"]
 retrieved = 2026-11-07
 sources = [
   { fact = "Ashur-uballit I was a ruler or leading figure of Assyria", source = "https://en.wikipedia.org/wiki/Assyria", quote = "Ashur-uballit I was the first native Assyrian ruler to claim the royal title šar (\"king\")." },
   { fact = "Tiglath-Pileser I was a ruler or leading figure of Assyria", source = "https://en.wikipedia.org/wiki/Tiglath-Pileser_I", quote = "Tiglath-Pileser I (/ˈtɪɡləθ paɪˈliːzər, -ˌlæθ, pɪ-/; from the Hebraic form of Middle Assyrian Akkadian: 𒆪𒋾𒀀𒂍𒈗𒊏, romanized: Tukultī-apil-Ešarra, \"my trust is in the son of Ešarra\") was a king of Assyria during the Middle Assyrian Empire (1114–1076 BC)." },
-  { fact = "Sennacherib was a ruler or leading figure of Assyria", source = "https://en.wikipedia.org/wiki/Sennacherib", quote = "Sennacherib was the son and successor of the Neo-Assyrian king Sargon II, who had reigned as king of Assyria from 722 to 705 BC and as king of Babylon from 710 to 705 BC." },
-  { fact = "Ashurbanipal was a ruler or leading figure of Assyria", source = "https://en.wikipedia.org/wiki/Ashurbanipal", quote = "He is generally remembered as the last great king of Assyria." },
 ]
 derivation = "every listed person is named a ruler or officer of the state by a source"
 
@@ -15395,3 +15393,38 @@ quote = "Franco died on 20 November 1975, and two days later on 22 November the 
 retrieved = 2026-11-12
 needs_verification = false
 note = "the monarchy followed Franco's state; Wikidata names only the transition to democracy, a change of regime and not a state"
+
+[[override]]
+civilization = "Assyria"
+civilization_id = "Q41137"
+field = "period"
+action = "set"
+value = { end = -912, circa = false }
+source = "https://en.wikipedia.org/wiki/Middle_Assyrian_Empire"
+quote = "The Middle Assyrian Empire was the third stage of Assyrian history, covering the history of Assyria from the accession of Ashur-uballit I c. 1363 BC and the rise of Assyria as a territorial kingdom to the death of Ashur-dan II in 912 BC."
+retrieved = 2026-11-27
+
+[[override]]
+civilization = "Assyria"
+civilization_id = "Q41137"
+field = "after"
+action = "set"
+value = "Neo-Assyrian Empire"
+value_id = "Q10914393"
+region = "Iraq"
+source = "https://en.wikipedia.org/wiki/Neo-Assyrian_Empire"
+quote = "Beginning with the accession of Adad-nirari II in 911 BCE, the Neo-Assyrian Empire grew to dominate the ancient Near East and parts of the South Caucasus, North Africa and the Eastern Mediterranean throughout much of the 9th to 7th centuries BCE, becoming the largest empire in history up to that point."
+retrieved = 2026-11-27
+needs_verification = false
+
+[[override]]
+civilization = "Assyria"
+civilization_id = "Q41137"
+field = "capital"
+action = "set"
+value = ["Assur"]
+value_id = ["Q200200"]
+source = "https://en.wikipedia.org/wiki/Assur"
+quote = "Aššur, also known as Ashur and Qal'at Sherqat, was the capital of the Middle Assyrian Empire for a time, of the Neo-Assyrian Empire (911–609 BC) and a semi-independent state during the Parthian Empire between the 2nd century BC and mid 3rd century AD."
+retrieved = 2026-11-27
+needs_verification = false
