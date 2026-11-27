@@ -16,6 +16,7 @@ CENTURY = 100
 MAP_YEAR_SLACK = 25
 CONSECUTIVE_YEARS = 5
 STATED_YEAR_SLACK = 25
+UNDRAWN_YEARS = 100
 MID_THOUGHT = re.compile(r"(?:It|Its|They|Their|The dynasty|Under)\b")
 YEAR = r"(\d{1,4})(?:\s*(BCE|BC|CE|AD))?"
 STATED_YEARS = re.compile(rf"(?:between|from)\s+(?:the\s+years\s+)?{YEAR}\s+(?:and|to|until)\s+{YEAR}|{YEAR}\s*[–-]\s*{YEAR}")
@@ -223,6 +224,28 @@ def test_capitals_were_founded_before_the_end(civilizations):
     accepted("capital_founded_after_end", {
         (name, capital["name"]) for name, civilization in civilizations.items() for capital in civilization["capitals"]
         if capital.get("founded") is not None and (years := span(civilization)) and capital["founded"] > years[1]})
+
+
+def test_periods_do_not_run_past_their_maps_into_a_phase(civilizations):
+    """A period that runs more than a century past the years Cliopatria draws, into the years of a deck civilization
+    nested inside it that shares its capital, as Assyria's did into the Neo-Assyrian Empire's: the cards describe a
+    state the map does not show."""
+    found = set()
+    for name, civilization in civilizations.items():
+        own, drawn = span(civilization, cliopatria=False), civilization["checks"].get("cliopatria_years")
+        if not own or not drawn:
+            continue
+        capitals = {capital["name"] for capital in civilization["capitals"]}
+        for gap in ((drawn[1], own[1]), (own[0], drawn[0])):
+            if gap[1] - gap[0] <= UNDRAWN_YEARS:
+                continue
+            for other, phase in civilizations.items():
+                theirs = span(phase, cliopatria=False)
+                if other != name and theirs and own[0] <= theirs[0] and theirs[1] <= own[1] \
+                        and theirs[0] < gap[1] and theirs[1] > gap[0] \
+                        and capitals & {capital["name"] for capital in phase["capitals"]}:
+                    found.add((name, other))
+    accepted("period_past_map", found)
 
 
 def test_what_lines_are_spaced_once(civilizations):
