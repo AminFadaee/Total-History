@@ -1,0 +1,49 @@
+{
+  "id": "Q101583",
+  "slug": "thebes-egypt",
+  "name": "Thebes",
+  "wikipedia": "Thebes, Egypt",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -3200,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 80,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Luxor temple27.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q191324",
+      "name": "Middle Kingdom of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Thebes",
+        "place:capital Thebes",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q180568",
+      "name": "New Kingdom of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Thebes",
+        "place:capital Thebes",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Q193325",
+  "slug": "merv",
+  "name": "Merv",
+  "wikipedia": "Merv",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 66,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Merv City Walls (10) (44747325714).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q3708094",
+      "name": "Great Seljuk Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Merv",
+        "infobox:cultures",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

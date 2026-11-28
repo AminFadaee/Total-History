@@ -1,0 +1,48 @@
+{
+  "id": "Q200200",
+  "slug": "assur",
+  "name": "Assur",
+  "wikipedia": "Assur",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -2500,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 77,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ashur (Qal'at Sherqat)-115188.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q41137",
+      "name": "Assyria",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Assur",
+        "place:capital Assur"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q10914393",
+      "name": "Neo-Assyrian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Assur",
+        "place:capital Assur",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

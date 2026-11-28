@@ -1,0 +1,36 @@
+{
+  "id": "Q150996",
+  "slug": "akkad-city",
+  "name": "Akkad",
+  "wikipedia": "Akkad (city)",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 64,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": null,
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q4461035",
+      "name": "Akkadian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Akkad",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "Q5715",
+  "slug": "memphis-egypt",
+  "name": "Memphis",
+  "wikipedia": "Memphis, Egypt",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -3100,
+    -3001
+  ],
+  "date_source": "both",
+  "editions": 82,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Memphis, Ramses II, Ancient Egypt.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Unknown, was already in existence during Iry-Hor's reign"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q187979",
+      "name": "Early Dynastic Period of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Memphis",
+        "infobox:epochs",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q180568",
+      "name": "New Kingdom of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Memphis",
+        "place:capital Memphis"
+      ],
+      "nested": false,
+      "rank": 2
+    },
+    {
+      "id": "Q177819",
+      "name": "Old Kingdom of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Memphis",
+        "place:capital Memphis",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
-  "id": "Q858024",
-  "slug": "hippo-regius",
-  "name": "Hippo Regius",
-  "wikipedia": "Hippo Regius",
+  "id": "Q136236321",
+  "slug": "longcheng-mongolia",
+  "name": "Longcheng, Mongolia",
+  "wikipedia": "Longcheng, Mongolia",
   "kinds": [
     "archaeological site"
   ],
@@ -11,22 +11,23 @@
     null
   ],
   "date_source": "",
-  "editions": 29,
+  "editions": 3,
   "vital_level": null,
   "unesco": false,
   "hundred_objects": false,
-  "notable": true,
-  "image": "Hippo Regius, Africa Proconsularis, Algeria - 52575435338.jpg",
+  "notable": false,
+  "image": null,
   "makers": {},
   "infobox_makers": {},
   "disputed": false,
   "claims": [
     {
-      "id": "Q10416611",
-      "name": "Vandal Kingdom",
+      "id": "Q188836",
+      "name": "Xiongnu",
       "claim": "made in the realm",
       "evidence": [
-        "place:capital Hippo Regius",
+        "place:capital Longcheng",
+        "infobox:part_of",
         "mutual"
       ],
       "nested": false,

@@ -1,22 +1,22 @@
 {
-  "id": "Q249707",
-  "slug": "phaistos",
-  "name": "Phaistos",
-  "wikipedia": "Phaistos",
+  "id": "Q173527",
+  "slug": "knossos",
+  "name": "Knossos",
+  "wikipedia": "Knossos",
   "kinds": [
     "archaeological site"
   ],
   "years": [
-    -3000,
+    -7000,
     null
   ],
   "date_source": "both",
-  "editions": 38,
-  "vital_level": null,
+  "editions": 70,
+  "vital_level": 5,
   "unesco": false,
   "hundred_objects": false,
   "notable": true,
-  "image": "Festos1(js).jpg",
+  "image": "Knossos - North Portico 02.jpg",
   "makers": {},
   "infobox_makers": {},
   "disputed": false,
@@ -27,12 +27,14 @@
       "claim": "made by",
       "evidence": [
         "wikidata:culture",
-        "infobox:embedded",
+        "place:near capital Knossos",
+        "place:capital Knossos",
+        "infobox:cultures",
         "mutual",
         "style-name:Minoan civilization"
       ],
       "nested": false,
-      "rank": 3
+      "rank": 2
     }
   ]
 }

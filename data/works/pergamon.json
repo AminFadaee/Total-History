@@ -1,23 +1,22 @@
 {
-  "id": "Q2463638",
-  "slug": "dancer-of-pergamon",
-  "name": "Dancer of Pergamon",
-  "wikipedia": "Dancer of Pergamon",
+  "id": "Q18986",
+  "slug": "pergamon",
+  "name": "Pergamon",
+  "wikipedia": "Pergamon",
   "kinds": [
-    "sculpture",
-    "work of art"
+    "archaeological site"
   ],
   "years": [
-    -200,
+    -800,
     null
   ],
   "date_source": "wikidata",
-  "editions": 5,
-  "vital_level": null,
-  "unesco": true,
+  "editions": 72,
+  "vital_level": 5,
+  "unesco": false,
   "hundred_objects": false,
   "notable": true,
-  "image": "Tänzerin von Pergamon.jpg",
+  "image": "Temple of Trajan, Pergamon 01.jpg",
   "makers": {},
   "infobox_makers": {},
   "disputed": false,
@@ -27,8 +26,9 @@
       "name": "Kingdom of Pergamon",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in -200",
-        "place:near capital Pergamon"
+        "place:near capital Pergamon",
+        "place:capital Pergamon",
+        "mutual"
       ],
       "nested": false,
       "rank": 1

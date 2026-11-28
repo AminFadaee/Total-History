@@ -1,35 +1,36 @@
 {
-  "id": "Q117623",
-  "slug": "takht-i-bahi",
-  "name": "Takht-i-Bahi",
-  "wikipedia": "Takht-i-Bahi",
+  "id": "Q1311736",
+  "slug": "barabar-caves",
+  "name": "Barabar Caves",
+  "wikipedia": "Barabar Caves",
   "kinds": [
     "archaeological site"
   ],
   "years": [
-    1,
-    100
+    -322,
+    -185
   ],
   "date_source": "infobox",
-  "editions": 46,
+  "editions": 21,
   "vital_level": null,
   "unesco": false,
   "hundred_objects": false,
   "notable": true,
-  "image": "Takht-e-bahi.jpg",
+  "image": "Sudama and Lomas Rishi Caves at Barabar, Bihar, 1870.jpg",
   "makers": {},
   "infobox_makers": {},
   "disputed": false,
   "claims": [
     {
-      "id": "Q1255614",
-      "name": "Indo-Parthians",
+      "id": "Q62943",
+      "name": "Maurya Empire",
       "claim": "weak",
       "evidence": [
+        "infobox:caption",
         "mutual"
       ],
       "nested": false,
-      "rank": 1
+      "rank": 3
     }
   ]
 }

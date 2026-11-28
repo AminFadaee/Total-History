@@ -1,0 +1,38 @@
+{
+  "id": "Q181007",
+  "slug": "hattusa",
+  "name": "Hattusa",
+  "wikipedia": "Hattusa",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -6000,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 69,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Lion Gate, Hattusa 13 (cropped).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q5406",
+      "name": "Hittites",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Hattusa",
+        "place:capital Hattusa",
+        "infobox:cultures",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

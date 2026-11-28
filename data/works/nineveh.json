@@ -1,0 +1,40 @@
+{
+  "id": "Q5680",
+  "slug": "nineveh",
+  "name": "Nineveh",
+  "wikipedia": "Nineveh",
+  "kinds": [
+    "archaeological site",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -3000,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 83,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Nineveh mashki gate from west.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q10914393",
+      "name": "Neo-Assyrian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Dur-Sharrukin",
+        "place:capital Nineveh",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}
