@@ -37,8 +37,10 @@ def civilization(start, end, tier="Core", start_circa=False, end_circa=False) ->
 
 @pytest.mark.parametrize("text, years", [
     ("6th century BC", (-600, -501)),            # Persepolis
-    pytest.param("c. 539–538 BC", (-539, -538), marks=pytest.mark.xfail(
-        reason="a range's first year is read only when it carries its own era")),  # the Cyrus Cylinder
+    ("c. 539–538 BC", (-539, -538)),             # the Cyrus Cylinder
+    ("7500–5700 BC", (-7500, -5700)),             # Çatalhöyük
+    ("5th–4th century BC", (-500, -301)),
+    ("3rd millennium BC", (-3000, -2001)),
     ("1632–1653", (1632, 1653)),                 # the Taj Mahal
     ("End of the 12th century CE", (1101, 1200)),  # the Bayon
     ("unknown", None),
@@ -103,3 +105,18 @@ def test_picks_follow_the_tier_quota_and_the_floor():
 
 def test_a_civilization_keeps_its_top_work_below_the_floor():
     assert [built.editions for built in WorkCollector._pick(claims(work(editions=4), work("Q2", editions=6)))] == [6]
+
+
+def test_a_capital_site_is_picked_only_when_nothing_else_is_kept():
+    koumbi = work("Q40", ("archaeological site",), 23)
+    mosque = work("Q41", ("religious building",), 9)
+    owner = civilization(500, 1300)
+    capital = Claim(owner, koumbi, [], ["place:capital Koumbi Saleh"], [], "kept: capital (undated)")
+    other = Claim(owner, mosque, [], ["place:within borders in 900"], [], "kept: place and date")
+    assert [built.id for built in WorkCollector._pick([capital])] == ["Q40"]
+    assert [built.id for built in WorkCollector._pick([capital, other])] == ["Q41"]
+
+
+def test_a_wide_infobox_range_gives_way_to_wikidatas_precise_date():
+    aqsa = work(inception=705, box="built=7th–8th century")
+    assert aqsa.begun == 705

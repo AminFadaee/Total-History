@@ -396,13 +396,16 @@ offices, hospitals, treaties, wrecks, ports and islands are left out unless they
 are left for an axis of their own.
 
 A work is dated from Wikidata's inception and the infobox, and its start left empty when the two disagree by more
-than 50 years. A civilization keeps a work begun in its period (50 years either side when a date is approximate) or
+than 50 years; a site with no date of its own takes those of its parts when they were built within 150 years of each
+other (the Giza pyramid complex). A civilization keeps a work begun in its period (50 years either side when a date is approximate) or
 completed in it, as one of two claims:
 
 - **Made by:** Wikidata or the infobox names the civilization or one of its figures as the maker, the figure alive
   while the work was made, or Wikidata gives the civilization as its culture (Versailles by Louis XIV, Angkor Wat)
 - **Made in the realm:** the work stands within the civilization's drawn borders that year, or near a capital when no
-  borders are drawn, and no other deck civilization of the time made it (the Taj Mahal, Notre-Dame)
+  borders are drawn, and no other deck civilization of the time made it (the Taj Mahal, Notre-Dame); a painting with
+  no place of its own counts where the capital of its country of origin stood, and an undated site that was one of the
+  civilization's capitals is its pick only when it has nothing else (Koumbi Saleh for the Ghana Empire)
 
 A work two civilizations keep goes to the one whose borders hold it when the other's claim rests on a capital alone,
 and to the smaller state when one's borders hold the other's; the rest are disputes and keep every claim. Each

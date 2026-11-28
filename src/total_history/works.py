@@ -56,6 +56,10 @@ OBJECT_START_FIELDS = re.compile(r"^(years?|period)$")
 COMPLETION_FIELDS = re.compile(r"^(completion_date|completed|completion|opened)$")
 CULTURE_FIELDS = ("culture", "cultures")
 CENTURY = re.compile(r"(\d{1,2})(?:st|nd|rd|th)[\s-]+(?:century|c\.)\s*(BCE|BC)?", re.IGNORECASE)
+CENTURY_RANGE = re.compile(r"(\d{1,2})(?:st|nd|rd|th)?\s*[–-]\s*(\d{1,2})(?:st|nd|rd|th)[\s-]+centur(?:y|ies)\s*(BCE|BC)?",
+                           re.IGNORECASE)
+MILLENNIUM = re.compile(r"(\d{1,2})(?:st|nd|rd|th)[\s-]+millennium\s*(BCE|BC)?", re.IGNORECASE)
+YEAR_RANGE = re.compile(r"(\d{1,5})\s*[–-]\s*(\d{1,5})\s*(BCE|BC|AD|CE)\b")
 ERA_YEAR = re.compile(r"(\d{1,4})\s*(BCE|BC|AD|CE)\b|\b(AD|CE)\s*(\d{1,4})\b")
 BARE_YEAR = re.compile(r"(?<![\d/])(\d{3,4})(?!\d)")
 BC = re.compile(r"\bBCE?\b")
@@ -82,16 +86,32 @@ ENTITY_BATCH = 5000
 QUOTAS = {"Essential": 8, "Core": 3, "Extended": 1}
 FLOOR_EDITIONS = 15
 MADE_BY, MADE_IN_REALM, WEAK = "made by", "made in the realm", "weak"
+CAPITAL_PROP, ORIGIN = "P36", "P495"
+GENERIC_WORDS = {"kingdom", "empire", "republic", "sultanate", "khanate", "dynasty", "caliphate", "principality", "duchy",
+                 "grand", "holy", "united", "state", "states", "federation", "confederation", "emirate", "the", "first",
+                 "second", "third", "great", "old", "new", "county", "margraviate", "union", "commonwealth", "imperial",
+                 "people's", "socialist", "democratic", "federal", "federated", "free", "kingdoms", "realm", "land"}
+TITLE_QUALIFIER = re.compile(r"\s*\(.*\)$")
 
 logger = logging.getLogger(__name__)
 
 
 def text_years(text: str) -> tuple[int, int] | None:
     """The first and last year a date text gives, reading centuries, years marked BC or AD, and bare years."""
+    def century(number: int, bc: bool) -> list[int]:
+        return [-number * 100, -(number - 1) * 100 - 1] if bc else [(number - 1) * 100 + 1, number * 100]
+
     years = []
     for match in CENTURY.finditer(text):
-        century = int(match.group(1))
-        years += [-century * 100, -(century - 1) * 100 - 1] if match.group(2) else [(century - 1) * 100 + 1, century * 100]
+        years += century(int(match.group(1)), bool(match.group(2)))
+    for match in CENTURY_RANGE.finditer(text):
+        years += century(int(match.group(1)), bool(match.group(3))) + century(int(match.group(2)), bool(match.group(3)))
+    for match in MILLENNIUM.finditer(text):
+        number = int(match.group(1))
+        years += [-number * 1000, -(number - 1) * 1000 - 1] if match.group(2) else [(number - 1) * 1000 + 1, number * 1000]
+    for match in YEAR_RANGE.finditer(text):
+        sign = -1 if match.group(3).upper().startswith("B") else 1
+        years += [sign * int(match.group(1)), sign * int(match.group(2))]
     for match in ERA_YEAR.finditer(text):
         if match.group(1):
             year = int(match.group(1))
@@ -191,6 +211,7 @@ class Work:
     done: int | None = None
     date_source: str = ""
     shown_dates: str = ""
+    origins: list[tuple[str, tuple[float, float]]] = field(default_factory=list)
 
     @property
     def title(self) -> str | None:
@@ -309,15 +330,17 @@ class WorkCollector:
     work: not a city still lived in, not fictional, and not a station, airport, base, sports venue, hotel, tower block,
     office, cinema, ride, hospital, shopping centre, treaty, wreck, port or island unless it is on one of those lists.
 
-    A work is dated from Wikidata's inception and the infobox's dates; a start the two give more than 50 years apart is
-    disputed and left empty, and a completion date alone dates a work that has no start. A civilization keeps a work
+    A work is dated from Wikidata's inception and the infobox's dates, an infobox range wider than 150 years giving way
+    to Wikidata's most precise date; a start the two give more than 50 years apart is disputed and left empty, a
+    completion date alone dates a work that has no start, and a site with no date of its own takes those of two or more
+    parts made within 150 years of each other. A civilization keeps a work
     begun in its period, or 50 years either side when either date is approximate, or completed in it:
     - made by it, when Wikidata or the infobox names the civilization or one of its own figures as the maker, the
       figure alive while it was made, or Wikidata's culture or its whole; a figure counts only when the work lies within
       25 km of the civilization's borders, and a culture alone needs a date or a second source when the work is undated;
     - made in its realm, when the work lies within 5 km of its drawn borders that year or within 25 km of a capital
       while no borders are drawn, unless another deck civilization that existed then made it; a portable work is placed
-      where it was made or found;
+      where it was made or found, and one with no place by the capital of the country Wikidata gives as its origin;
     - or on two kinds of weaker evidence, or the two articles linking each other.
 
     When two civilizations keep a work, one whose claim rests on a capital alone gives way to one whose drawn borders
@@ -326,7 +349,8 @@ class WorkCollector:
 
     Each civilization's kept works are ranked by language editions, a part and the site holding it counting once, as
     the more famous of the two. It picks up to 8 for Essential, 3 for Core and 1 for Extended, each with 15 language
-    editions or on one of the lists, and otherwise its top work."""
+    editions or on one of the lists, and otherwise its top work; an undated site that was one of its capitals is kept
+    as made in its realm but picked only when it has nothing else."""
 
     def __init__(self, http: Http):
         self.http = http
@@ -487,8 +511,37 @@ class WorkCollector:
                         levels.get(entity.enwiki or ""), qid in unesco, qid in hundred)
             work.begun, work.done, work.date_source, work.shown_dates = self._dating(work)
             result[qid] = work
+        self._date_by_parts([work for work in result.values() if work.begun is None and work.date_source != "disputed"])
+        self._origins([work for work in result.values() if work.location is None])
         self._labels(result)
         return result
+
+    def _date_by_parts(self, undated: list[Work]) -> None:
+        """Dates a site that has no date of its own by two or more parts made within 150 years of each other,
+        the Giza pyramid complex by its pyramids; one whose parts span centuries, as Delphi's do, stays undated."""
+        parts = self.wikidata.entities(sorted({part for work in undated
+                                               for part in work.entity.ids(HAS_PART, preferred_only=False)}))
+        for work in undated:
+            starts = [year.earliest for part in work.entity.ids(HAS_PART, preferred_only=False) if part in parts
+                      for prop in START_PROPS for year in parts[part].years(prop)]
+            if len(starts) > 1 and max(starts) - min(starts) <= BUILDING_RANGE_YEARS:
+                work.begun, work.date_source = min(starts), "parts"
+                work.done = max(starts) if max(starts) != min(starts) else None
+
+    def _origins(self, placeless: list[Work]) -> None:
+        """The capitals of the countries Wikidata gives as the origin of a work that has no place of its own, a
+        painting known only as French."""
+        countries = self.wikidata.entities(sorted({value for work in placeless
+                                                   for value in work.entity.ids(ORIGIN, preferred_only=False)
+                                                   if value not in self.naming}))
+        capitals = self.wikidata.entities(sorted({capital for country in countries.values()
+                                                  for capital in country.ids(CAPITAL_PROP)}))
+        for work in placeless:
+            for value in work.entity.ids(ORIGIN, preferred_only=False):
+                if value in countries:
+                    work.origins += [(countries[value].label or value, capitals[capital].coordinates())
+                                     for capital in countries[value].ids(CAPITAL_PROP)
+                                     if capital in capitals and capitals[capital].coordinates()][:1]
 
     def _labels(self, works: dict[str, Work]) -> None:
         """The names of makers, and the parents through part of and subclass of of each culture and style."""
@@ -508,7 +561,8 @@ class WorkCollector:
     @staticmethod
     def _dating(work: Work) -> tuple[int | None, int | None, str, str]:
         """When the work was begun and completed, which source dated it, and the infobox's date fields; a span of 150
-        years or less of a building's dates counts as its construction."""
+        years or less of a building's dates counts as its construction, and a wider one ("7th–8th century") gives way to
+        Wikidata's most precise date."""
         entity, box = work.entity, work.box
         dated = [year for prop in START_PROPS for year in entity.years(prop)]
         starts = [year.earliest for year in dated]
@@ -533,7 +587,11 @@ class WorkCollector:
         if dated and box_starts and not any(year.earliest - DATES_AGREE_YEARS <= last and first <= year.latest + DATES_AGREE_YEARS
                                             for year in dated for first, last in box_starts):
             return None, None, "disputed", shown
-        start = min(first for first, _ in box_starts) if box_starts else min(starts) if starts else None
+        precise_box = [(first, last) for first, last in box_starts if last - first <= BUILDING_RANGE_YEARS]
+        narrowest = min((year.latest - year.earliest for year in dated), default=None)
+        precise = [year.earliest for year in dated if year.latest - year.earliest == narrowest]
+        start = (min(first for first, _ in precise_box) if precise_box else min(precise) if precise
+                 else min(first for first, _ in box_starts) if box_starts else None)
         if start is None and (completions or box_completions):
             start = min(completions + box_completions)
         done = [year for year in completions + box_completions
@@ -556,9 +614,13 @@ class WorkCollector:
 
     def _placed(self, civilization: Civilization, work: Work, borders: Borders) -> tuple[list[str], float | None]:
         """Evidence that the work stands where the civilization was when it was begun, or how far outside its borders."""
-        if not work.location or work.begun is None:
+        if work.begun is None:
             return [], None
         year = civilization.clamp(work.begun)
+        if not work.location:
+            return [f"place:origin {name}, its capital within borders in {year}" for name, capital in work.origins
+                    if (away := borders.outside_km(civilization, capital, year)) is not None
+                    and away <= BORDER_BUFFER_KM][:1], None
         found = []
         away = borders.outside_km(civilization, work.location, year)
         if away is not None:
@@ -628,14 +690,20 @@ class WorkCollector:
                 strong.append(f"wikidata:culture part of {self.styles.get(value) or value}")
         styles = [self.styles[value] for value in entity.ids(STYLE, preferred_only=False) + entity.ids(CULTURE, preferred_only=False)
                   if self.styles.get(value)]
-        word = civilization.name.split()[0].casefold().rstrip("s")
-        if any(word in style.casefold() for style in styles):
+        word = next((word.casefold().rstrip("s") for word in civilization.name.split()
+                     if word.casefold() not in GENERIC_WORDS and word.casefold() != "of"), None)
+        if word and any(word in style.casefold() for style in styles):
             weak.append("style-name:" + "; ".join(styles))
         placed, outside = self._placed(civilization, work, borders)
         if outside is not None and outside > FIGURE_OUTSIDE_KM and strong:
             weak += [f"demoted({evidence})" for evidence in strong if evidence.startswith("figure:")]
             strong = [evidence for evidence in strong if not evidence.startswith("figure:")]
         during = when in ("during", "completed during")
+        capital = when == "undated" and "archaeological site" in work.kinds and next(
+            (name for name, _ in civilization.capitals if name.casefold() in {
+                TITLE_QUALIFIER.sub("", work.title or "").casefold(), (entity.label or "").casefold()}), None)
+        if capital:
+            placed = [*placed, f"place:capital {capital}"]
         if not found and not (strong or weak or placed):
             return None
         rivals = set() if strong else self._makers(work, figures, borders) - {civilization.id}
@@ -650,6 +718,8 @@ class WorkCollector:
             verdict = f"dropped: culture only ({when})"
         elif strong:
             verdict = "kept: maker" if during else f"kept: maker ({when})"
+        elif capital:
+            verdict = "kept: capital (undated)"
         elif placed and during:
             verdict = "kept: place and date"
         elif weak and during and (len({evidence.split(":")[0] for evidence in weak}) >= 2 or "mutual" in weak):
@@ -696,7 +766,7 @@ class WorkCollector:
     @staticmethod
     def _pick(kept: list[Claim]) -> list[Work]:
         """The civilization's picks from its kept works, ranked by language editions after folding each place into its
-        site or the site into its most famous part."""
+        site or the site into its most famous part; an undated capital site only when it has nothing else."""
         works = {claim.work.id: claim.work for claim in kept}
         places = {qid for qid, work in works.items() if work.place and work.notable}
         parents = {qid: set(works[qid].entity.ids(PART_OF, preferred_only=False)) & places for qid in places}
@@ -718,6 +788,9 @@ class WorkCollector:
         for part, site in sorted(pairs, key=lambda pair: -max(works[pair[0]].editions, works[pair[1]].editions)):
             if part not in gone and site not in gone:
                 gone.add(site if works[part].editions > works[site].editions else part)
+        capitals = {claim.work.id for claim in kept if claim.verdict == "kept: capital (undated)"}
+        if capitals != set(works):
+            gone |= capitals
         ranked = sorted((work for qid, work in works.items() if qid not in gone), key=lambda work: -work.editions)
         quota = QUOTAS[kept[0].civilization.tier] if kept else 0
         return [work for work in ranked if work.notable][:quota] or ranked[:1]
