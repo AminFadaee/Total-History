@@ -1,0 +1,41 @@
+{
+  "id": "Q185362",
+  "slug": "saint-catherine-s-monastery",
+  "name": "Saint Catherine Monastery",
+  "wikipedia": "Saint Catherine's Monastery",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    565,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 72,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Katharinenkloster Sinai BW 2.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founder": "Justinian I"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founder:Justinian&nbsp;I",
+        "mutual",
+        "style-name:Byzantine architecture; Byzantine culture"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

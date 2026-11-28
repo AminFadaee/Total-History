@@ -1,0 +1,48 @@
+{
+  "id": "Q154469",
+  "slug": "the-potato-eaters",
+  "name": "The Potato Eaters",
+  "wikipedia": "The Potato Eaters",
+  "kinds": [
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    1885,
+    null
+  ],
+  "date_source": "both",
+  "editions": 53,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "De aardappeleters - s0005V1962 - Van Gogh Museum.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q5582",
+        "name": "Vincent van Gogh"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Vincent van Gogh"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q55",
+      "name": "Netherlands",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "figure:creator:Vincent van Gogh",
+        "place:within borders in 1885",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

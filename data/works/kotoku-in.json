@@ -1,0 +1,38 @@
+{
+  "id": "Q672056",
+  "slug": "kotoku-in",
+  "name": "Kōtoku-in Temple",
+  "wikipedia": "Kōtoku-in",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1252,
+    1252
+  ],
+  "date_source": "wikidata",
+  "editions": 42,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "230128 Kamakura Daibutsu Japan01s3.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q736839",
+      "name": "Kamakura Shogunate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1252",
+        "place:near capital Kamakura"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

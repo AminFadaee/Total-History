@@ -1,0 +1,37 @@
+{
+  "id": "Q180212",
+  "slug": "roman-forum",
+  "name": "Roman Forum",
+  "wikipedia": "Roman Forum",
+  "kinds": [
+    "archaeological site",
+    "structure"
+  ],
+  "years": [
+    -800,
+    null
+  ],
+  "date_source": "both",
+  "editions": 68,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Foro Romano Musei Capitolini Roma.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q201038",
+      "name": "Roman Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Rome",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

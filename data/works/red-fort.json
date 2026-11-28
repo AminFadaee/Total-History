@@ -1,0 +1,52 @@
+{
+  "id": "Q45957",
+  "slug": "red-fort",
+  "name": "Red Fort",
+  "wikipedia": "Red Fort",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1648,
+    1648
+  ],
+  "date_source": "wikidata",
+  "editions": 75,
+  "vital_level": 4,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Red Fort, Delhi by alexfurr.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q83672",
+        "name": "Shah Jahan"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Ustad Ahmad Lahori",
+    "built_for": "Mughal Empire"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33296",
+      "name": "Mughal Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Shah Jahan",
+        "infobox:built_for",
+        "place:within borders in 1648",
+        "place:near capital Delhi",
+        "wikidata:country",
+        "infobox:owner",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

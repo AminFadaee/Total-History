@@ -1,0 +1,37 @@
+{
+  "id": "Q1049562",
+  "slug": "castle-of-good-hope",
+  "name": "Castle of Good Hope",
+  "wikipedia": "Castle of Good Hope",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1666,
+    1679
+  ],
+  "date_source": "both",
+  "editions": 27,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Castle of Good Hope Entrance (1682).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q4807130",
+      "name": "Dutch Cape Colony",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1666",
+        "place:near capital City of Cape Town"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

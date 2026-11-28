@@ -1,0 +1,69 @@
+{
+  "id": "Q82425",
+  "slug": "brandenburg-gate",
+  "name": "Brandenburg Gate",
+  "wikipedia": "Brandenburg Gate",
+  "kinds": [
+    "building",
+    "fortification",
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1788,
+    1791
+  ],
+  "date_source": "both",
+  "editions": 84,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Brandenburger Tor morgens.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q313181",
+        "name": "Carl Gotthard Langhans"
+      },
+      {
+        "id": "Q72120",
+        "name": "Heinrich Strack"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q152229",
+        "name": "Friedrich Wilhelm II of Prussia"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Carl Gotthard Langhans"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q148499",
+      "name": "Margraviate of Brandenburg",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Berlin"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q38872",
+      "name": "Prussia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Berlin"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

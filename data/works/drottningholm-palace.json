@@ -1,0 +1,55 @@
+{
+  "id": "Q208559",
+  "slug": "drottningholm-palace",
+  "name": "Drottningholm Palace",
+  "wikipedia": "Drottningholm Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1662,
+    null
+  ],
+  "date_source": "both",
+  "editions": 58,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Drottningholm Palace (by Pudelek) 3.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q61188",
+        "name": "Nicodemus Tessin the Elder"
+      },
+      {
+        "id": "Q455143",
+        "name": "Nicodemus Tessin the Younger"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q161322",
+        "name": "Hedvig Eleonora of Holstein-Gottorp"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q215443",
+      "name": "Swedish Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1662",
+        "place:near capital Stockholm"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

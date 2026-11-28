@@ -1,0 +1,42 @@
+{
+  "id": "Q543419",
+  "slug": "iron-pillar-of-delhi",
+  "name": "iron pillar of Delhi",
+  "wikipedia": "Iron pillar of Delhi",
+  "kinds": [
+    "archaeological site",
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    401,
+    500
+  ],
+  "date_source": "both",
+  "editions": 42,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Iron Pillar of Delhi-Q543419N -Mehrauli -Delhi -DL-161.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Chandragupta II"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q11774",
+      "name": "Gupta Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox architect:Chandragupta II",
+        "place:within borders in 401"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

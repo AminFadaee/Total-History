@@ -1,0 +1,39 @@
+{
+  "id": "Q408623",
+  "slug": "capitoline-wolf",
+  "name": "Capitoline Wolf",
+  "wikipedia": "Capitoline Wolf",
+  "kinds": [
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    -500,
+    null
+  ],
+  "date_source": "both",
+  "editions": 43,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Lupa Capitolina, Rome.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "artist": "Unknown Antonio del Pollaiuolo"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q201038",
+      "name": "Roman Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -509",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

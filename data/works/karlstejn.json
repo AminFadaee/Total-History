@@ -1,0 +1,55 @@
+{
+  "id": "Q266698",
+  "slug": "karlstejn",
+  "name": "Karlštejn Castle",
+  "wikipedia": "Karlštejn",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1348,
+    null
+  ],
+  "date_source": "both",
+  "editions": 49,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Burg Karlstein - Karlštejn - panoramio.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q388362",
+        "name": "Matthias of Arras"
+      },
+      {
+        "id": "Q731384",
+        "name": "Josef Mocker"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q155669",
+        "name": "Charles IV"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q42585",
+      "name": "Kingdom of Bohemia",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Charles IV",
+        "place:within borders in 1348",
+        "place:near capital Prague"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

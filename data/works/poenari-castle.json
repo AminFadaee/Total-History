@@ -1,0 +1,43 @@
+{
+  "id": "Q1013551",
+  "slug": "poenari-castle",
+  "name": "Poenari Castle",
+  "wikipedia": "Poenari Castle",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1453,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 22,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "BurgPoenari.JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1093958",
+        "name": "Radu Negru"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q171393",
+      "name": "Principality of Wallachia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1453"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

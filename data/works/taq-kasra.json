@@ -1,0 +1,41 @@
+{
+  "id": "Q1486703",
+  "slug": "taq-kasra",
+  "name": "Taq-i Kisra",
+  "wikipedia": "Taq Kasra",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    501,
+    600
+  ],
+  "date_source": "infobox",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "001125-TaqKasra-Iraq-IMG 7914-2.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q83891",
+      "name": "Sasanian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 501",
+        "place:near capital Ctesiphon",
+        "mutual",
+        "style-name:Sasanian architecture; Parthian architecture; Greater Iran"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

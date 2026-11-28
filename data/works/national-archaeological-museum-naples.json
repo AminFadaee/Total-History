@@ -1,0 +1,37 @@
+{
+  "id": "Q637248",
+  "slug": "national-archaeological-museum-naples",
+  "name": "Naples National Archaeological Museum",
+  "wikipedia": "National Archaeological Museum, Naples",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1777,
+    1816
+  ],
+  "date_source": "both",
+  "editions": 37,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Museo Archeologico Nazionale di Napoli - panoramio (1).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q180393",
+      "name": "Kingdom of the Two Sicilies",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1816",
+        "place:near capital Naples"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

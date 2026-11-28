@@ -1,0 +1,47 @@
+{
+  "id": "Q1090492",
+  "slug": "chateau-gaillard",
+  "name": "Château Gaillard",
+  "wikipedia": "Château Gaillard",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1196,
+    1198
+  ],
+  "date_source": "both",
+  "editions": 24,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Château Gaillard (Les Andelys), vu du ciel.JPG",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q42305",
+        "name": "Richard I of England"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Richard the Lionheart, King of England"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q538677",
+      "name": "Angevin Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Richard I of England",
+        "place:within borders in 1196",
+        "infobox:events"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "Q172077",
+  "slug": "dome-of-the-rock",
+  "name": "Dome of the Rock",
+  "wikipedia": "Dome of the Rock",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    685,
+    692
+  ],
+  "date_source": "both",
+  "editions": 86,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT 6385.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q36788",
+        "name": "Abd al-Malik ibn Marwan"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Yazid ibn Sallam",
+    "founded_by": "Abd al-Malik ibn Marwan"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q8575586",
+      "name": "Umayyad Caliphate",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Abd al-Malik ibn Marwan",
+        "place:within borders in 685",
+        "mutual",
+        "style-name:Umayyad art"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

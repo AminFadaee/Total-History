@@ -1,0 +1,45 @@
+{
+  "id": "Q129072",
+  "slug": "persepolis",
+  "name": "Persepolis",
+  "wikipedia": "Persepolis",
+  "kinds": [
+    "archaeological site",
+    "structure"
+  ],
+  "years": [
+    -600,
+    -501
+  ],
+  "date_source": "both",
+  "editions": 94,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Gate of All Nations, Persepolis.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Darius I, Xerxes I and Artaxerxes I"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q389688",
+      "name": "Achaemenid Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Darius the Great",
+        "figure:infobox builder:Xerxes the Great",
+        "place:within borders in -550",
+        "place:near capital Persepolis",
+        "wikidata:country",
+        "infobox:epochs",
+        "mutual",
+        "style-name:Achaemenid architecture; Greater Iran"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

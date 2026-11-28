@@ -1,0 +1,39 @@
+{
+  "id": "Q1554020",
+  "slug": "xi-an-stele",
+  "name": "Nestorian Stele",
+  "wikipedia": "Xi'an Stele",
+  "kinds": [
+    "monument",
+    "stele",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    781,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 20,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Nestorian-Stele-Budge-plate-III.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q9683",
+      "name": "Tang Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 781",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

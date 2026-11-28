@@ -1,0 +1,36 @@
+{
+  "id": "Q838691",
+  "slug": "national-museum-of-natural-history-france",
+  "name": "Muséum national d'histoire naturelle",
+  "wikipedia": "National Museum of Natural History, France",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1793,
+    1793
+  ],
+  "date_source": "wikidata",
+  "editions": 38,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Grande galerie de l'évolution, Paris 10 April 2014.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q58296",
+      "name": "French First Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1793",
+        "place:near capital Paris"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

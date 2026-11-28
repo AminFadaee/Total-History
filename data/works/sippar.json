@@ -1,0 +1,36 @@
+{
+  "id": "Q619707",
+  "slug": "sippar",
+  "name": "Sippar",
+  "wikipedia": "Sippar",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 45,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Hammurabi's Babylonia 1.svg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q35355",
+      "name": "Sumerian City-States",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 7
+    }
+  ]
+}

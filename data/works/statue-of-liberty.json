@@ -1,0 +1,80 @@
+{
+  "id": "Q9202",
+  "slug": "statue-of-liberty",
+  "name": "Statue of Liberty",
+  "wikipedia": "Statue of Liberty",
+  "kinds": [
+    "building",
+    "monument",
+    "sculpture",
+    "structure",
+    "tower",
+    "work of art"
+  ],
+  "years": [
+    1886,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 151,
+  "vital_level": 4,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Statue of Liberty and a sightseeing boat, Liberty Island, New York.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q223274",
+        "name": "Frédéric Auguste Bartholdi"
+      },
+      {
+        "id": "Q20882",
+        "name": "Gustave Eiffel"
+      },
+      {
+        "id": "Q940298",
+        "name": "Richard Morris Hunt"
+      }
+    ],
+    "architect": [
+      {
+        "id": "Q272912",
+        "name": "Eugène Viollet-le-Duc"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q274429",
+        "name": "Édouard René Lefèbvre de Laboulaye"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "sculptor": "Frédéric Auguste Bartholdi"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q70802",
+      "name": "French Third Republic",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin"
+      ],
+      "nested": true,
+      "rank": 2
+    },
+    {
+      "id": "Q30",
+      "name": "United States of America",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1886",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

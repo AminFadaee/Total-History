@@ -1,0 +1,40 @@
+{
+  "id": "Q500444",
+  "slug": "daphni-monastery",
+  "name": "Daphni Monastery",
+  "wikipedia": "Daphni Monastery",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1001,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 44,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Dafni monastery.jpeg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in 1001",
+        "mutual",
+        "style-name:Macedonian Renaissance; Byzantine Empire"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

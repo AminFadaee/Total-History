@@ -1,0 +1,46 @@
+{
+  "id": "Q581641",
+  "slug": "divrigi-great-mosque-and-hospital",
+  "name": "Divriği Great Mosque and Hospital",
+  "wikipedia": "Divriği Great Mosque and Hospital",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1229,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 39,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Divrigi complex DSCF3028.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q134613743",
+        "name": "Ahmetşah"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q975405",
+      "name": "Sultanate of Rum",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1229"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

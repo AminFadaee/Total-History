@@ -1,0 +1,44 @@
+{
+  "id": "Q1060121",
+  "slug": "marco-polo-bridge",
+  "name": "Lugou Bridge",
+  "wikipedia": "Marco Polo Bridge",
+  "kinds": [
+    "bridge",
+    "building",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 28,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Lugouqiao2.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q17790",
+        "name": "Kangxi Emperor"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q8733",
+      "name": "Qing Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Kangxi Emperor"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

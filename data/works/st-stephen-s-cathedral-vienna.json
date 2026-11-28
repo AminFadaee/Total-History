@@ -1,0 +1,38 @@
+{
+  "id": "Q5943",
+  "slug": "st-stephen-s-cathedral-vienna",
+  "name": "St. Stephen's Cathedral",
+  "wikipedia": "St. Stephen's Cathedral, Vienna",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1137,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 59,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wien - Stephansdom (1).JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12548",
+      "name": "Holy Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1137",
+        "place:near capital Vienna"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

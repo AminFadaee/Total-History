@@ -1,0 +1,47 @@
+{
+  "id": "Q204871",
+  "slug": "charles-bridge",
+  "name": "Charles Bridge",
+  "wikipedia": "Charles Bridge",
+  "kinds": [
+    "bridge",
+    "building",
+    "structure"
+  ],
+  "years": [
+    1357,
+    1402
+  ],
+  "date_source": "both",
+  "editions": 61,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Prague 07-2016 View from Petrinska Tower img2.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q61332",
+        "name": "Peter Parler"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Peter Parler"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q42585",
+      "name": "Kingdom of Bohemia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1357",
+        "place:near capital Prague"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

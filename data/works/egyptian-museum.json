@@ -1,0 +1,38 @@
+{
+  "id": "Q201219",
+  "slug": "egyptian-museum",
+  "name": "Egyptian Museum",
+  "wikipedia": "Egyptian Museum",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1902,
+    1902
+  ],
+  "date_source": "both",
+  "editions": 61,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "1897 bis 1902 wurde das Ägyptische Museum in Kairo gebaut. 04.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Marcel Dourgnon"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q8680",
+      "name": "British Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1902"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

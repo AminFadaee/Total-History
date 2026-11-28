@@ -1,0 +1,46 @@
+{
+  "id": "Q1348507",
+  "slug": "zocalo",
+  "name": "Zócalo",
+  "wikipedia": "Zócalo",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1521,
+    null
+  ],
+  "date_source": "both",
+  "editions": 29,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Panorámicas CDMX IMG 4013 (25660958945).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2608489",
+      "name": "Aztec Triple Alliance",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Tenochtitlan"
+      ],
+      "nested": true,
+      "rank": 2
+    },
+    {
+      "id": "Q13695",
+      "name": "Tenochtitlan",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Tenochtitlan",
+        "mutual"
+      ],
+      "nested": true,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "Q243",
+  "slug": "eiffel-tower",
+  "name": "Eiffel Tower",
+  "wikipedia": "Eiffel Tower",
+  "kinds": [
+    "building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1887,
+    1889
+  ],
+  "date_source": "wikidata",
+  "editions": 177,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Tour Eiffel Wikimedia Commons.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q778243",
+        "name": "Stéphen Sauvestre"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q20882",
+        "name": "Gustave Eiffel"
+      }
+    ],
+    "main building contractor": [
+      {
+        "id": "Q20882",
+        "name": "Gustave Eiffel"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Stephen Sauvestre"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q70802",
+      "name": "French Third Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1887",
+        "place:near capital Paris"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

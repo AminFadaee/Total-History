@@ -1,0 +1,38 @@
+{
+  "id": "Q2524402",
+  "slug": "church-of-the-saviour-at-berestove",
+  "name": "Church of the Saviour at Berestove",
+  "wikipedia": "Church of the Saviour at Berestove",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1101,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 18,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Church of the Saviour at Berestove (Side view).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1483430",
+      "name": "Principality of Kiev",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1132",
+        "place:near capital Kyiv"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

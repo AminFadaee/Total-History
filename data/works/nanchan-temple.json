@@ -1,0 +1,39 @@
+{
+  "id": "Q1239887",
+  "slug": "nanchan-temple",
+  "name": "Nanchan Temple",
+  "wikipedia": "Nanchan Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    782,
+    782
+  ],
+  "date_source": "",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wutai Nanchan Si 2013.08.28 13-43-47.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q9683",
+      "name": "Tang Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 782",
+        "infobox:completed",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

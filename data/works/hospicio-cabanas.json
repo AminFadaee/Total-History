@@ -1,0 +1,45 @@
+{
+  "id": "Q28416",
+  "slug": "hospicio-cabanas",
+  "name": "Hospicio Cabañas",
+  "wikipedia": "Hospicio Cabañas",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1810,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Hospicio Cabañas, Guadalajara, Jalisco - 14.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1374668",
+        "name": "Manuel Tolsá"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Manuel Tolsá"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q80702",
+      "name": "Spanish Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1810"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

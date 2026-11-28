@@ -1,0 +1,39 @@
+{
+  "id": "Q2509645",
+  "slug": "church-of-saint-margaret-of-antioch-kopcany",
+  "name": "Church of St. Margaret of Antioch",
+  "wikipedia": "Church of Saint Margaret of Antioch, Kopčany",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    801,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Kopčany, Slovensko.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q193152",
+      "name": "Great Moravia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 833",
+        "place:near capital Mikulčice",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "Q19877",
+  "slug": "museo-egizio",
+  "name": "Museo Egizio",
+  "wikipedia": "Museo Egizio",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1824,
+    1824
+  ],
+  "date_source": "both",
+  "editions": 36,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Museo Egizio e Galleria sabauda, Torino.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founder": "Charles Felix of Sardinia"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2577303",
+      "name": "Kingdom of Sardinia",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founder:Charles Felix of Sardinia",
+        "place:within borders in 1824",
+        "place:near capital Turin"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

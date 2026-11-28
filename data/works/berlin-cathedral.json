@@ -1,0 +1,54 @@
+{
+  "id": "Q154563",
+  "slug": "berlin-cathedral",
+  "name": "Berlin Cathedral",
+  "wikipedia": "Berlin Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1894,
+    1905
+  ],
+  "date_source": "wikidata",
+  "editions": 50,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Berliner Dom von Humboldt-Box.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q69715",
+        "name": "Julius Carl Raschdorff"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q2677",
+        "name": "Wilhelm II"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Martin Böhme"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q43287",
+      "name": "German Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Wilhelm II",
+        "place:within borders in 1894",
+        "place:near capital Berlin"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "Q2480949",
+  "slug": "djinguereber-mosque",
+  "name": "Djinguereber Mosque",
+  "wikipedia": "Djinguereber Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1327,
+    1327
+  ],
+  "date_source": "wikidata",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Djingareiber cour.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2821734",
+        "name": "Abu Ishap Es-Saheli Altouwaidjin"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q309333",
+        "name": "Mansa Musa"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q184536",
+      "name": "Mali Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Mansa Musa",
+        "place:within borders in 1327"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

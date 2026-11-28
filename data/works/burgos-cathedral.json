@@ -1,0 +1,40 @@
+{
+  "id": "Q744420",
+  "slug": "burgos-cathedral",
+  "name": "Burgos Cathedral",
+  "wikipedia": "Burgos Cathedral",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1221,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 53,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "FP Burgos Cathedral 2026 - West Façade.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q179293",
+      "name": "Kingdom of Castile",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1221",
+        "place:near capital Burgos"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

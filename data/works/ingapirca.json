@@ -1,0 +1,37 @@
+{
+  "id": "Q1478056",
+  "slug": "ingapirca",
+  "name": "Ingapirca",
+  "wikipedia": "Ingapirca",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ingapirca 03.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28573",
+      "name": "Inca Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:cultures",
+        "style-name:Inca Empire"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

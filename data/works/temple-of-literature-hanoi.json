@@ -1,0 +1,38 @@
+{
+  "id": "Q1202019",
+  "slug": "temple-of-literature-hanoi",
+  "name": "Temple of Literature",
+  "wikipedia": "Temple of Literature, Hanoi",
+  "kinds": [
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1070,
+    null
+  ],
+  "date_source": "both",
+  "editions": 29,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Hanoi Temple of Literature.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q430309",
+      "name": "Đại Việt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Hanoi",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

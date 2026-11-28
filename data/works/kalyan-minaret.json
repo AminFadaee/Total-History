@@ -1,0 +1,41 @@
+{
+  "id": "Q4294007",
+  "slug": "kalyan-minaret",
+  "name": "Kalyan Minaret",
+  "wikipedia": "Kalyan Minaret",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1127,
+    null
+  ],
+  "date_source": "both",
+  "editions": 31,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Kalyan Minaret, Bukhara (Минарет Калян в Бухаре, Minorai Kalon).jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Arslan Khan Muhammad, Kara-Khanid Khanate"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q494354",
+      "name": "Kara-Khanid Khanate",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

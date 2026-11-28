@@ -1,0 +1,36 @@
+{
+  "id": "Q133650",
+  "slug": "beihai-park",
+  "name": "Beihai Park",
+  "wikipedia": "Beihai Park",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1179,
+    null
+  ],
+  "date_source": "both",
+  "editions": 31,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Beihai Park 2.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q5066",
+      "name": "Great Jin",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1179",
+        "place:near capital Zhongdu"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

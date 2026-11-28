@@ -1,0 +1,44 @@
+{
+  "id": "Q786806",
+  "slug": "aztec-sun-stone",
+  "name": "Aztec sun stone",
+  "wikipedia": "Aztec sun stone",
+  "kinds": [
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    1502,
+    1520
+  ],
+  "date_source": "both",
+  "editions": 36,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Piedra del Sol.tif",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q3307681",
+        "name": "Mexica"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2608489",
+      "name": "Aztec Triple Alliance",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1502",
+        "place:near capital Tenochtitlan"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

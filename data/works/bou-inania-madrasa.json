@@ -1,0 +1,45 @@
+{
+  "id": "Q29660",
+  "slug": "bou-inania-madrasa",
+  "name": "Bou Inania Madrasa",
+  "wikipedia": "Bou Inania Madrasa",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1350,
+    1355
+  ],
+  "date_source": "infobox",
+  "editions": 24,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bou Inania Madrasa 2011.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q336990",
+        "name": "Abu Inan Faris"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q582861",
+      "name": "Marinid Sultanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1350",
+        "place:near capital Fez",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

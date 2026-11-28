@@ -1,0 +1,38 @@
+{
+  "id": "Q237614",
+  "slug": "nimrud",
+  "name": "Nimrud",
+  "wikipedia": "Nimrud",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -1300,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 61,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Nimrud 081119-F-5855M-033.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q41137",
+      "name": "Assyria",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in -1300",
+        "wikidata:country",
+        "style-name:Assyrian Empire"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

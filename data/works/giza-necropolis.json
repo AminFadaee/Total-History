@@ -1,0 +1,38 @@
+{
+  "id": "Q13217298",
+  "slug": "giza-necropolis",
+  "name": "Giza Necropolis",
+  "wikipedia": "Giza Necropolis",
+  "kinds": [
+    "archaeological site",
+    "structure"
+  ],
+  "years": [
+    -2800,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 85,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "All Gizah Pyramids.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q187979",
+      "name": "Early Dynastic Period of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -2800",
+        "place:near capital Memphis",
+        "infobox:epochs"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

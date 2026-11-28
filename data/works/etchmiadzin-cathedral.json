@@ -1,0 +1,41 @@
+{
+  "id": "Q1294648",
+  "slug": "etchmiadzin-cathedral",
+  "name": "Etchmiadzin Cathedral",
+  "wikipedia": "Etchmiadzin Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    303,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 48,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "- 2026 Эчмиадзинский кафедральный собор 1-1.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Gregory the Illuminator"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q208404",
+      "name": "Kingdom of Armenia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 303",
+        "place:near capital Armavir",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

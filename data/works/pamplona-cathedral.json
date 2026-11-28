@@ -1,0 +1,40 @@
+{
+  "id": "Q389210",
+  "slug": "pamplona-cathedral",
+  "name": "Pamplona Cathedral",
+  "wikipedia": "Pamplona Cathedral",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1394,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Pamplona 2022 - west facade front.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q200262",
+      "name": "Kingdom of Navarre",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1394",
+        "place:near capital Pamplona"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

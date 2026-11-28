@@ -1,0 +1,37 @@
+{
+  "id": "Q191763",
+  "slug": "itsukushima-shrine",
+  "name": "Itsukushima Shrine",
+  "wikipedia": "Itsukushima Shrine",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    593,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 68,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Itsukushima Gate.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q210688",
+      "name": "Asuka Japan",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 593"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

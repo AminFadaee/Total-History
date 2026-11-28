@@ -1,0 +1,55 @@
+{
+  "id": "Q272781",
+  "slug": "jeronimos-monastery",
+  "name": "Jerónimos Monastery",
+  "wikipedia": "Jerónimos Monastery",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1502,
+    1601
+  ],
+  "date_source": "wikidata",
+  "editions": 52,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "1502 legte König Manuel I. den Grundstein für das Hieronymus Kloster in Lissabon. 06.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q3028687",
+        "name": "Diogo de Boitaca"
+      },
+      {
+        "id": "Q1220600",
+        "name": "Diego de Torralva"
+      },
+      {
+        "id": "Q3119777",
+        "name": "Nicolau Chanterene"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Diogo de Boitaca"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q45670",
+      "name": "Kingdom of Portugal",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1502",
+        "place:near capital Lisbon"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

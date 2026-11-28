@@ -1,0 +1,47 @@
+{
+  "id": "Q2374273",
+  "slug": "soroca-fort",
+  "name": "Soroca Fort",
+  "wikipedia": "Soroca Fort",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1499,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 20,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Сорокская крепость Cetatea Soroca Soroca Fortress (44738809521).jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q218134",
+        "name": "Stephen III of Moldavia"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Stephen the Great, Petru Rareş"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q10957559",
+      "name": "Principality of Moldavia",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Stephen III of Moldavia",
+        "place:within borders in 1499",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

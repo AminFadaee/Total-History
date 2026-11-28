@@ -1,0 +1,47 @@
+{
+  "id": "Q464695",
+  "slug": "fasil-ghebbi",
+  "name": "Fasil Ghebbi",
+  "wikipedia": "Fasil Ghebbi",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1645,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 48,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "ET Gondar asv2018-02 img02 Fasil Ghebbi.jpg",
+  "makers": {
+    "main building contractor": [
+      {
+        "id": "Q642265",
+        "name": "Fasiladas"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Fasilides"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q207521",
+      "name": "Ethiopian Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:main building contractor:Fasiladas",
+        "place:within borders in 1645",
+        "place:near capital Gondar"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

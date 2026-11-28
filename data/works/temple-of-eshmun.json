@@ -1,0 +1,42 @@
+{
+  "id": "Q1367140",
+  "slug": "temple-of-eshmun",
+  "name": "Temple of Eshmun",
+  "wikipedia": "Temple of Eshmun",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -700,
+    -601
+  ],
+  "date_source": "infobox",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Throne of Ashtart.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Eshmunazar II, Bodashtart"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q41642",
+      "name": "Phoenicia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -700",
+        "place:near capital Sidon",
+        "infobox:cultures",
+        "infobox:architecture",
+        "mutual",
+        "style-name:Phoenicians"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

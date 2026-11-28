@@ -1,0 +1,52 @@
+{
+  "id": "Q157229",
+  "slug": "frauenkirche-dresden",
+  "name": "Church of Our Lady",
+  "wikipedia": "Frauenkirche, Dresden",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1726,
+    1743
+  ],
+  "date_source": "wikidata",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "100130 150006 Dresden Frauenkirche winter blue sky-2.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q66169",
+        "name": "George Bähr"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q1731",
+        "name": "Dresden"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "George Bähr"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q156199",
+      "name": "Electorate of Saxony",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Dresden"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Q1400866",
+  "slug": "franks-casket",
+  "name": "Franks Casket",
+  "wikipedia": "Franks Casket",
+  "kinds": [
+    "artifact",
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    701,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Franks casket 03.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q107299",
+      "name": "Kingdom of Northumbria",
+      "claim": "weak",
+      "evidence": [
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

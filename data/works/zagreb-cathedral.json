@@ -1,0 +1,46 @@
+{
+  "id": "Q312220",
+  "slug": "zagreb-cathedral",
+  "name": "Zagreb Cathedral",
+  "wikipedia": "Zagreb Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1093,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 40,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Záhřeb, katedrála 1.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q77329",
+        "name": "Hermann Bollé"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Hermann Bollé"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q858841",
+      "name": "Kingdom of Croatia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1093"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

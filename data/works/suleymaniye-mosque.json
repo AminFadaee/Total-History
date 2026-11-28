@@ -1,0 +1,57 @@
+{
+  "id": "Q178643",
+  "slug": "suleymaniye-mosque",
+  "name": "Süleymaniye Mosque",
+  "wikipedia": "Süleymaniye Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1550,
+    1557
+  ],
+  "date_source": "wikidata",
+  "editions": 67,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "SüleymaniyeMosqueIstanbul (cropped).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q5600",
+        "name": "Mimar Sinan"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q8474",
+        "name": "Suleiman the Magnificent"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Mimar Sinan"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12560",
+      "name": "Ottoman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Mimar Sinan",
+        "figure:commissioned by:Suleiman the Magnificent",
+        "place:within borders in 1550",
+        "place:near capital Constantinople",
+        "mutual",
+        "style-name:Ottoman architecture"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

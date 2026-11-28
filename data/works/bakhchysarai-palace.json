@@ -1,0 +1,39 @@
+{
+  "id": "Q743881",
+  "slug": "bakhchysarai-palace",
+  "name": "Khan's Palace",
+  "wikipedia": "Bakhchysarai Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1532,
+    null
+  ],
+  "date_source": "both",
+  "editions": 40,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bakhchisarai Palace2.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q160440",
+      "name": "Crimean Khanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1532",
+        "place:near capital Chufut-Kale",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

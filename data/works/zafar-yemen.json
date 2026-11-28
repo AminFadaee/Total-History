@@ -1,0 +1,40 @@
+{
+  "id": "Q140131",
+  "slug": "zafar-yemen",
+  "name": "Zafar",
+  "wikipedia": "Zafar, Yemen",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Zafar engl simple.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Himyarite"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q289577",
+      "name": "Himyarite Kingdom",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:epochs",
+        "mutual",
+        "style-name:Himyarite kingdom"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

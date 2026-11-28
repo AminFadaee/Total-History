@@ -1,0 +1,50 @@
+{
+  "id": "Q330872",
+  "slug": "badshahi-mosque",
+  "name": "Badshahi Mosque",
+  "wikipedia": "Badshahi Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1671,
+    1673
+  ],
+  "date_source": "wikidata",
+  "editions": 66,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Badshahi Mosque July 1 2005 pic32 by Ali Imran (1).jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q485547",
+        "name": "Aurangzeb"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Aurangzeb"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33296",
+      "name": "Mughal Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Aurangzeb",
+        "place:within borders in 1671",
+        "place:near capital Lahore",
+        "mutual",
+        "style-name:Mughal architecture"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

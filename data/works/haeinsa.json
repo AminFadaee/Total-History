@@ -1,0 +1,38 @@
+{
+  "id": "Q489795",
+  "slug": "haeinsa",
+  "name": "Haeinsa",
+  "wikipedia": "Haeinsa",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    802,
+    802
+  ],
+  "date_source": "wikidata",
+  "editions": 37,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Haeinsa Temple 01.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q715257",
+      "name": "Unified Silla",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "place:within borders in 802"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

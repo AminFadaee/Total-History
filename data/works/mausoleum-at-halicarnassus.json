@@ -1,0 +1,65 @@
+{
+  "id": "Q45368",
+  "slug": "mausoleum-at-halicarnassus",
+  "name": "Mausoleum at Halicarnassus",
+  "wikipedia": "Mausoleum at Halicarnassus",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -351,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 89,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "The ruins of the Mausoleum at Halicarnassus.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1502896",
+        "name": "Satyros of Paros"
+      },
+      {
+        "id": "Q1243502",
+        "name": "Pythius of Priene"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q296857",
+        "name": "Mausolus"
+      },
+      {
+        "id": "Q231851",
+        "name": "Artemisia II of Caria"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "client": "Mausolus and Artemisia II of Caria",
+    "architect": "Satyros and Pythius of Priene"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q389688",
+      "name": "Achaemenid Empire",
+      "claim": "weak",
+      "evidence": [
+        "infobox:location_town",
+        "infobox:location_country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

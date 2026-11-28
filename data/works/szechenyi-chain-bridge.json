@@ -1,0 +1,46 @@
+{
+  "id": "Q465534",
+  "slug": "szechenyi-chain-bridge",
+  "name": "Széchenyi Chain Bridge",
+  "wikipedia": "Széchenyi Chain Bridge",
+  "kinds": [
+    "bridge",
+    "structure"
+  ],
+  "years": [
+    1840,
+    1849
+  ],
+  "date_source": "both",
+  "editions": 45,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Budapest - Chain Bridge - panoramio.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q837564",
+        "name": "William Tierney Clark"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "William Tierney Clark"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q171150",
+      "name": "Kingdom of Hungary",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Budapest",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

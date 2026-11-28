@@ -1,0 +1,44 @@
+{
+  "id": "Q388448",
+  "slug": "bargello",
+  "name": "Bargello National Museum",
+  "wikipedia": "Bargello",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1865,
+    1865
+  ],
+  "date_source": "wikidata",
+  "editions": 39,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Palazzo del bargello visto da piazza san firenze.JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q3827020",
+        "name": "Lapo Tedesco"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q172579",
+      "name": "Kingdom of Italy",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1865",
+        "place:near capital Florence"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

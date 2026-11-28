@@ -1,0 +1,46 @@
+{
+  "id": "Q219831",
+  "slug": "the-night-watch",
+  "name": "The Night Watch",
+  "wikipedia": "The Night Watch",
+  "kinds": [
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    1642,
+    null
+  ],
+  "date_source": "both",
+  "editions": 57,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "La ronda de noche, por Rembrandt van Rijn.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q5598",
+        "name": "Rembrandt"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Rembrandt van Rijn"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q170072",
+      "name": "Dutch Republic",
+      "claim": "made by",
+      "evidence": [
+        "figure:creator:Rembrandt",
+        "place:within borders in 1642"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

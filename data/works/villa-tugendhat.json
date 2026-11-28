@@ -1,0 +1,57 @@
+{
+  "id": "Q457453",
+  "slug": "villa-tugendhat",
+  "name": "Villa Tugendhat",
+  "wikipedia": "Villa Tugendhat",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1928,
+    1930
+  ],
+  "date_source": "both",
+  "editions": 45,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Villa Tugendhat, Brno.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q41508",
+        "name": "Ludwig Mies van der Rohe"
+      },
+      {
+        "id": "Q64648",
+        "name": "Lilly Reich"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q51879503",
+        "name": "Fritz Tugendhat"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "client": "Fritz and Greta Tugendhat",
+    "architect": "Ludwig Mies van der Rohe and Lilly Reich"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33946",
+      "name": "Czechoslovakia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1928",
+        "wikidata:owned by"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

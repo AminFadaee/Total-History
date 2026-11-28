@@ -1,0 +1,46 @@
+{
+  "id": "Q117697",
+  "slug": "pagoda-of-fogong-temple",
+  "name": "Pagoda of Fogong Temple",
+  "wikipedia": "Pagoda of Fogong Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1056,
+    1195
+  ],
+  "date_source": "wikidata",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Fogong Pagoda 1.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q5007",
+        "name": "Emperor Daozong of Liao"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q4958",
+      "name": "Liao Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1056",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

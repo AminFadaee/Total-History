@@ -1,0 +1,38 @@
+{
+  "id": "Q476801",
+  "slug": "beaufort-castle-lebanon",
+  "name": "Beaufort Castle",
+  "wikipedia": "Beaufort Castle, Lebanon",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1101,
+    1200
+  ],
+  "date_source": "both",
+  "editions": 26,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Beaufort1982.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Crusaders"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q3708094",
+      "name": "Great Seljuk Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1101"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "Q610961",
+  "slug": "mexico-city-metropolitan-cathedral",
+  "name": "Mexico City Metropolitan Cathedral",
+  "wikipedia": "Mexico City Metropolitan Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1570,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 60,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Catedral Metropolitana de la Ciudad de México 1.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q5129432",
+        "name": "Claudio de Arciniega"
+      },
+      {
+        "id": "Q5949928",
+        "name": "Juan Gómez de Trasmonte"
+      },
+      {
+        "id": "Q18223765",
+        "name": "José Eduardo de Herrera"
+      },
+      {
+        "id": "Q5836674",
+        "name": "José Damián Ortiz de Castro"
+      },
+      {
+        "id": "Q1374668",
+        "name": "Manuel Tolsá"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Claudio de ArciniegaJuan Gómez de TrasmonteJosé Eduardo de HerreraJosé Damián Ortiz de CastroManuel Tolsá"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q80702",
+      "name": "Spanish Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1570"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

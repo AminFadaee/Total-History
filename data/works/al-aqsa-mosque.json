@@ -1,0 +1,48 @@
+{
+  "id": "Q12192963",
+  "slug": "al-aqsa-mosque",
+  "name": "Al-Aqsa Mosque",
+  "wikipedia": "Al-Aqsa Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    710,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 96,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Jerusalem-2013-Temple Mount-Al-Aqsa Mosque (NE exposure).jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q36788",
+        "name": "Abd al-Malik ibn Marwan"
+      },
+      {
+        "id": "Q284003",
+        "name": "Al-Walid I"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q8575586",
+      "name": "Umayyad Caliphate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 710"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

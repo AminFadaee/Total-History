@@ -1,0 +1,47 @@
+{
+  "id": "Q171857",
+  "slug": "agra-fort",
+  "name": "Agra Fort",
+  "wikipedia": "Agra Fort",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1565,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 77,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Agra 03-2016 16 Agra Fort.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q42589",
+        "name": "Akbar"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33296",
+      "name": "Mughal Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1565",
+        "place:near capital Agra",
+        "wikidata:country",
+        "infobox:owner",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

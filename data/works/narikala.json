@@ -1,0 +1,38 @@
+{
+  "id": "Q155453",
+  "slug": "narikala",
+  "name": "Narikala",
+  "wikipedia": "Narikala",
+  "kinds": [
+    "building",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    301,
+    400
+  ],
+  "date_source": "infobox",
+  "editions": 28,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Narikala, Tiflis, Georgia, 2016-09-29, DD 91.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q19083",
+      "name": "Caucasian Iberia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 301",
+        "place:near capital Armazi"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "Q946346",
+  "slug": "king-doniert-s-stone",
+  "name": "King Doniert's Stone",
+  "wikipedia": "King Doniert's Stone",
+  "kinds": [
+    "artifact",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    801,
+    900
+  ],
+  "date_source": "both",
+  "editions": 6,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "King-donierts-stone.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q23148",
+      "name": "Cornwall",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 801"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

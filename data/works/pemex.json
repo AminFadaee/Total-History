@@ -1,0 +1,40 @@
+{
+  "id": "Q871308",
+  "slug": "pemex",
+  "name": "Pemex",
+  "wikipedia": "Pemex",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1938,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 32,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "TorreDePemex1907p1.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founder": "Lázaro Cárdenas government"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q96",
+      "name": "Mexico",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founder:Lázaro Cárdenas",
+        "wikidata:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

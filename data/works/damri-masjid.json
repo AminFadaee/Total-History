@@ -1,0 +1,41 @@
+{
+  "id": "Q123232163",
+  "slug": "damri-masjid",
+  "name": "Damdi Masjid",
+  "wikipedia": "Damri Masjid",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1568,
+    1568
+  ],
+  "date_source": "",
+  "editions": 6,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Damadi Masjid.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Sahir Khan,Ahmednagar Sultanate"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q400998",
+      "name": "Ahmadnagar Sultanate",
+      "claim": "made by",
+      "evidence": [
+        "infobox:founded_by",
+        "place:within borders in 1568",
+        "place:near capital Ahmednagar"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

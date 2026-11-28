@@ -1,0 +1,48 @@
+{
+  "id": "Q48584",
+  "slug": "rosetta-stone",
+  "name": "Rosetta Stone",
+  "wikipedia": "Rosetta Stone",
+  "kinds": [
+    "inscription",
+    "monument",
+    "sculpture",
+    "stele",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -196,
+    null
+  ],
+  "date_source": "both",
+  "editions": 98,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": true,
+  "notable": true,
+  "image": "Rosetta Stone - front face - corrected image.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q39957",
+        "name": "Ptolemy V Epiphanes"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2320005",
+      "name": "Ptolemaic Kingdom",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "place:within borders in -196"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

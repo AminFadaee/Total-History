@@ -1,0 +1,42 @@
+{
+  "id": "Q2063779",
+  "slug": "wat-chaiwatthanaram",
+  "name": "Wat Chaiwatthanaram",
+  "wikipedia": "Wat Chaiwatthanaram",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1630,
+    1630
+  ],
+  "date_source": "wikidata",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wat Chaiwatthanaram by drone.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Prasat Thong"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q841364",
+      "name": "Ayutthaya Kingdom",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founded_by:Prasat Thong",
+        "place:within borders in 1630",
+        "place:near capital Phra Nakhon Si Ayutthaya"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

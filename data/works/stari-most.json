@@ -1,0 +1,50 @@
+{
+  "id": "Q188528",
+  "slug": "stari-most",
+  "name": "Stari Most",
+  "wikipedia": "Stari Most",
+  "kinds": [
+    "bridge",
+    "building",
+    "structure"
+  ],
+  "years": [
+    1557,
+    1567
+  ],
+  "date_source": "both",
+  "editions": 58,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Mostar Old Town Panorama 2007.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q8474",
+        "name": "Suleiman the Magnificent"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Mimar Hayruddin",
+    "builder": "Mimar Hayruddin, apprentice of Mimar Sinan"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12560",
+      "name": "Ottoman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Suleiman the Magnificent",
+        "figure:infobox architect:Mimar Sinan",
+        "place:within borders in 1557",
+        "style-name:Ottoman architecture"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

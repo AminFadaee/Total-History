@@ -1,0 +1,37 @@
+{
+  "id": "Q974552",
+  "slug": "juxtlahuaca",
+  "name": "Juxtlahuaca",
+  "wikipedia": "Juxtlahuaca",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Juxtlahuaca Jaguar (M Lachniet).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q135364",
+      "name": "Olmec Civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "mutual",
+        "style-name:Olmecas"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

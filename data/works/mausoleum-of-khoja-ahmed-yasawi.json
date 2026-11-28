@@ -1,0 +1,47 @@
+{
+  "id": "Q46069",
+  "slug": "mausoleum-of-khoja-ahmed-yasawi",
+  "name": "Mausoleum of Khoja Ahmed Yasawi",
+  "wikipedia": "Mausoleum of Khoja Ahmed Yasawi",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1301,
+    1400
+  ],
+  "date_source": "both",
+  "editions": 48,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ханака Ахмеда Ясави 2010 003.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q8462",
+        "name": "Timur"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q484195",
+      "name": "Timurid Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Timur",
+        "mutual",
+        "style-name:Timurid architecture"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "Q151897",
+  "slug": "reichstag-building",
+  "name": "Reichstag",
+  "wikipedia": "Reichstag building",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1884,
+    1894
+  ],
+  "date_source": "both",
+  "editions": 72,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Reichstagsgebäude von Westen.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q77357",
+        "name": "Paul Wallot"
+      },
+      {
+        "id": "Q104898",
+        "name": "Norman Foster"
+      },
+      {
+        "id": "Q99324",
+        "name": "Paul Baumgarten"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q1206012",
+        "name": "German Reich"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Paul Wallot"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q43287",
+      "name": "German Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1884",
+        "place:near capital Berlin",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

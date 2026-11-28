@@ -1,0 +1,58 @@
+{
+  "id": "Q185382",
+  "slug": "trevi-fountain",
+  "name": "Trevi Fountain",
+  "wikipedia": "Trevi Fountain",
+  "kinds": [
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1732,
+    1762
+  ],
+  "date_source": "wikidata",
+  "editions": 66,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Trevi Fountain - Roma.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q1986231",
+        "name": "Nicola Salvi"
+      }
+    ],
+    "architect": [
+      {
+        "id": "Q1986231",
+        "name": "Nicola Salvi"
+      },
+      {
+        "id": "Q19985023",
+        "name": "Giuseppe Pannini"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Nicola Salvi"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q170174",
+      "name": "Papal States",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1732",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "Q4243",
+  "slug": "sheikh-safi-al-din-khanegah-and-shrine-ensemble",
+  "name": "Sheikh Safi al-Din Khānegāh and Shrine Ensemble",
+  "wikipedia": "Sheikh Safi al-Din Khānegāh and Shrine Ensemble",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "tomb",
+    "work of art"
+  ],
+  "years": [
+    1334,
+    1345
+  ],
+  "date_source": "wikidata",
+  "editions": 41,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Sheikh Safi Al Din Ardabili Tomb.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q4809399",
+        "name": "Sadr al-Dīn Mūsā"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Sadr al-Dīn Mūsā"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q178084",
+      "name": "Ilkhanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1334"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

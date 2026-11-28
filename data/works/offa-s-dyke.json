@@ -1,0 +1,39 @@
+{
+  "id": "Q1127343",
+  "slug": "offa-s-dyke",
+  "name": "Offa's Dyke",
+  "wikipedia": "Offa's Dyke",
+  "kinds": [
+    "archaeological site",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "De Offa Dyke.JPG",
+  "makers": {},
+  "infobox_makers": {
+    "designer": "King Offa"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q105092",
+      "name": "Kingdom of Mercia",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox designer:Offa of Mercia",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

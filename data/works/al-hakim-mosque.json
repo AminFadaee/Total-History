@@ -1,0 +1,54 @@
+{
+  "id": "Q775838",
+  "slug": "al-hakim-mosque",
+  "name": "Al-Hakim Mosque",
+  "wikipedia": "Al-Hakim Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1013,
+    1013
+  ],
+  "date_source": "wikidata",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Al-Hakim Mosque - Mohamed Abdelzaher.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q286542",
+        "name": "Al-Aziz Billah"
+      },
+      {
+        "id": "Q342137",
+        "name": "Al-Hakim bi-Amr Allah"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Al-Hakim bi-Amr Allah"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q160307",
+      "name": "Fatimid Caliphate",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Al-Hakim bi-Amr Allah",
+        "place:within borders in 1013",
+        "place:near capital Cairo",
+        "mutual",
+        "style-name:Fatimid architecture"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

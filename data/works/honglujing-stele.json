@@ -1,0 +1,48 @@
+{
+  "id": "Q10567055",
+  "slug": "honglujing-stele",
+  "name": "Honglujing Stele",
+  "wikipedia": "Honglujing Stele",
+  "kinds": [
+    "monument",
+    "stele",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    714,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 4,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "唐鸿胪井刻石照片.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q28322",
+      "name": "Balhae",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q9683",
+      "name": "Tang Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

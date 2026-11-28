@@ -1,0 +1,51 @@
+{
+  "id": "Q686544",
+  "slug": "donauturm",
+  "name": "Donauturm",
+  "wikipedia": "Donauturm",
+  "kinds": [
+    "building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1962,
+    1964
+  ],
+  "date_source": "both",
+  "editions": 27,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Donauturm 20120714.JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q86064",
+        "name": "Hannes Lintl"
+      },
+      {
+        "id": "Q2157901",
+        "name": "Robert Krapfenbauer"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Hannes Lintl"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q40",
+      "name": "Republic of Austria",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Vienna",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

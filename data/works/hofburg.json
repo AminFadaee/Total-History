@@ -1,0 +1,45 @@
+{
+  "id": "Q46242",
+  "slug": "hofburg",
+  "name": "Hofburg Palace",
+  "wikipedia": "Hofburg",
+  "kinds": [
+    "building",
+    "fortification",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1279,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 54,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wien - Neue Hofburg.JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1413392",
+        "name": "Filiberto Lucchese"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12548",
+      "name": "Holy Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Vienna"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

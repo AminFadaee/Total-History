@@ -1,0 +1,48 @@
+{
+  "id": "Q215003",
+  "slug": "belem-tower",
+  "name": "Belém Tower",
+  "wikipedia": "Belém Tower",
+  "kinds": [
+    "building",
+    "fortification",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1514,
+    null
+  ],
+  "date_source": "both",
+  "editions": 56,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Belem Tower - April 2019 (2).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2885210",
+        "name": "Francisco de Arruda"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Francisco de Arruda"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q45670",
+      "name": "Kingdom of Portugal",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1514",
+        "place:near capital Lisbon"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

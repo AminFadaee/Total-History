@@ -1,0 +1,48 @@
+{
+  "id": "Q1281237",
+  "slug": "vilnius-cathedral",
+  "name": "Vilnius Cathedral",
+  "wikipedia": "Vilnius Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1387,
+    null
+  ],
+  "date_source": "both",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Vilnius - Cathedral 01.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1808445",
+        "name": "Laurynas Gucevičius"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founder": "Jogaila",
+    "architect": "Costante Tencalla ; Laurynas Gucevičius ; Michał Szulc"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q49683",
+      "name": "Grand Duchy of Lithuania",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1387",
+        "place:near capital Vilnius"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

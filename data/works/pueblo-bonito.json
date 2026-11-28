@@ -1,0 +1,40 @@
+{
+  "id": "Q1060888",
+  "slug": "pueblo-bonito",
+  "name": "Pueblo Bonito",
+  "wikipedia": "Pueblo Bonito",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 12,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Chaco Canyon Pueblo Bonito digital reconstruction.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Chacoan civilization"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q478805",
+      "name": "Puebloans - Chaco Regional System",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "mutual",
+        "style-name:Ancestral Puebloans"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

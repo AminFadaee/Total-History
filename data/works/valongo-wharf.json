@@ -1,0 +1,36 @@
+{
+  "id": "Q20048515",
+  "slug": "valongo-wharf",
+  "name": "Valongo Wharf",
+  "wikipedia": "Valongo Wharf",
+  "kinds": [
+    "archaeological site",
+    "structure"
+  ],
+  "years": [
+    1811,
+    null
+  ],
+  "date_source": "both",
+  "editions": 26,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Cais do Valongo e da Imperatriz.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q200464",
+      "name": "Portuguese Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1811"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

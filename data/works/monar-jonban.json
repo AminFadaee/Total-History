@@ -1,0 +1,44 @@
+{
+  "id": "Q959459",
+  "slug": "monar-jonban",
+  "name": "Monar Jonban",
+  "wikipedia": "Monar Jonban",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "tower",
+    "work of art"
+  ],
+  "years": [
+    1316,
+    1400
+  ],
+  "date_source": "",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Menar-e-jomban esfahan.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Baha' al-din al-'Amili",
+    "founded_by": "Öljaitü"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q178084",
+      "name": "Ilkhanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1316",
+        "infobox:architecture_style"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

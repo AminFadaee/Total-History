@@ -1,0 +1,37 @@
+{
+  "id": "Q913166",
+  "slug": "la-venta",
+  "name": "La Venta",
+  "wikipedia": "La Venta",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -1200,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 23,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "La Venta Pirámide cara norte.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q135364",
+      "name": "Olmec Civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "mutual",
+        "style-name:Olmecas"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

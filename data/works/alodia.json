@@ -1,0 +1,45 @@
+{
+  "id": "Q449639",
+  "slug": "alodia",
+  "name": "Alodia",
+  "wikipedia": "Alodia",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    501,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 35,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": null,
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q829356",
+      "name": "Makuria Kingdom",
+      "claim": "weak",
+      "evidence": [
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q568523",
+      "name": "Nobatia",
+      "claim": "weak",
+      "evidence": [
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

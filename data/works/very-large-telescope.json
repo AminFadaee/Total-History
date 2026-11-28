@@ -1,0 +1,36 @@
+{
+  "id": "Q265628",
+  "slug": "very-large-telescope",
+  "name": "Very Large Telescope",
+  "wikipedia": "Very Large Telescope",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1998,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 51,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Paranal and the Pacific at sunset (dsc4088, retouched, cropped).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q298",
+      "name": "Republic of Chile",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1998",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

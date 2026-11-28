@@ -1,0 +1,49 @@
+{
+  "id": "Q186312",
+  "slug": "masada",
+  "name": "Masada",
+  "wikipedia": "Masada",
+  "kinds": [
+    "archaeological site",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    -100,
+    -1
+  ],
+  "date_source": "infobox",
+  "editions": 65,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Israel-2013-Aerial 21-Masada.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Alexander Jannaeus Herod the Great"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q104028",
+      "name": "Judea",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Herod the Great"
+      ],
+      "nested": true,
+      "rank": 1
+    },
+    {
+      "id": "Q220594",
+      "name": "Nabataeans",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -100"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

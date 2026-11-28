@@ -1,0 +1,45 @@
+{
+  "id": "Q206610",
+  "slug": "pyramid-of-senusret-i",
+  "name": "Pyramid of Senusret I",
+  "wikipedia": "Pyramid of Senusret I",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "structure"
+  ],
+  "years": [
+    -1990,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Licht-senwsPyramids 01.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q18763",
+        "name": "Senusret I"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q191324",
+      "name": "Middle Kingdom of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -1990",
+        "place:near capital Itjtawy"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

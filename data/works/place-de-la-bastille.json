@@ -1,0 +1,36 @@
+{
+  "id": "Q778784",
+  "slug": "place-de-la-bastille",
+  "name": "Place de la Bastille",
+  "wikipedia": "Place de la Bastille",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1792,
+    1792
+  ],
+  "date_source": "wikidata",
+  "editions": 41,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Place de la Bastille, avril 2021.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q58296",
+      "name": "French First Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1792",
+        "place:near capital Paris"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

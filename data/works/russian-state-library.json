@@ -1,0 +1,37 @@
+{
+  "id": "Q1048694",
+  "slug": "russian-state-library",
+  "name": "Russian State Library",
+  "wikipedia": "Russian State Library",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1862,
+    1862
+  ],
+  "date_source": "both",
+  "editions": 60,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "RIAN archive 169374 Moscow's Russian State Library.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q34266",
+      "name": "Russian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1862",
+        "place:near capital Moscow",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

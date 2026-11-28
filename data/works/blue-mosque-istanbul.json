@@ -1,0 +1,55 @@
+{
+  "id": "Q80541",
+  "slug": "blue-mosque-istanbul",
+  "name": "Sultan Ahmed Mosque",
+  "wikipedia": "Blue Mosque, Istanbul",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1609,
+    1617
+  ],
+  "date_source": "wikidata",
+  "editions": 87,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Exterior of Sultan Ahmed I Mosque in Istanbul, Turkey 002.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2533343",
+        "name": "Sedefkar Mehmed Ağa"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q114749",
+        "name": "Ahmed I"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Sedefkar Mehmed Agha"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12560",
+      "name": "Ottoman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Ahmed I",
+        "place:within borders in 1609",
+        "place:near capital Constantinople",
+        "style-name:Ottoman architecture"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

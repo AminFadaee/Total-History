@@ -1,0 +1,50 @@
+{
+  "id": "Q4484",
+  "slug": "bosphorus-bridge",
+  "name": "Bosphorus Bridge",
+  "wikipedia": "Bosphorus Bridge",
+  "kinds": [
+    "bridge",
+    "structure"
+  ],
+  "years": [
+    1970,
+    1973
+  ],
+  "date_source": "both",
+  "editions": 57,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bosphorus Bridge1.JPG",
+  "makers": {
+    "designed by": [
+      {
+        "id": "Q4019947",
+        "name": "William Brown"
+      },
+      {
+        "id": "Q5561186",
+        "name": "Gilbert Roberts"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Gilbert RobertsWilliam BrownMichael Parsons"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q43",
+      "name": "Republic of Turkey",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1970",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

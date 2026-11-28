@@ -1,0 +1,59 @@
+{
+  "id": "Q917830",
+  "slug": "cathedral-of-the-archangel",
+  "name": "Cathedral of the Archangel",
+  "wikipedia": "Cathedral of the Archangel",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1501,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Cathedral of the Archangel in Moscow 01 by shakko.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q608164",
+        "name": "Aloisio the New"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q170770",
+      "name": "Grand Principality of Moscow",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1501",
+        "place:near capital Moscow"
+      ],
+      "nested": false,
+      "rank": 3
+    },
+    {
+      "id": "Q186096",
+      "name": "Tsardom of Russia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1547",
+        "place:near capital Moscow",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

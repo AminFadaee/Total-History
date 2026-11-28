@@ -1,0 +1,47 @@
+{
+  "id": "Q99309",
+  "slug": "pantheon-rome",
+  "name": "Pantheon",
+  "wikipedia": "Pantheon, Rome",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    101,
+    126
+  ],
+  "date_source": "wikidata",
+  "editions": 79,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Pantheon (Rome) - Right side and front.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q189375",
+        "name": "Apollodorus of Damascus"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 101",
+        "place:near capital Rome",
+        "style-name:ancient Roman architecture; culture of ancient Rome"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

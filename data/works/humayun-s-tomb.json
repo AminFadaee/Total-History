@@ -1,0 +1,50 @@
+{
+  "id": "Q189648",
+  "slug": "humayun-s-tomb",
+  "name": "Humayun's Tomb",
+  "wikipedia": "Humayun's tomb",
+  "kinds": [
+    "monument",
+    "structure",
+    "tomb",
+    "work of art"
+  ],
+  "years": [
+    1560,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 69,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Humayun Tomb UNESCO world heritage site.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q5879",
+        "name": "Johann Wolfgang von Goethe"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Sayyid Muhammad"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33296",
+      "name": "Mughal Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1560",
+        "place:near capital Delhi",
+        "mutual",
+        "style-name:Mughal architecture"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "Q6055664",
+  "slug": "bin-tepe",
+  "name": "Bintepe",
+  "wikipedia": "Bin Tepe",
+  "kinds": [
+    "archaeological site",
+    "monument",
+    "structure",
+    "tomb",
+    "work of art"
+  ],
+  "years": [
+    -600,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bin Tepe, large tumulus.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q620765",
+      "name": "Lydia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -600",
+        "place:near capital Sardis",
+        "infobox:part_of"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

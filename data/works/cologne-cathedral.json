@@ -1,0 +1,120 @@
+{
+  "id": "Q4176",
+  "slug": "cologne-cathedral",
+  "name": "Cologne Cathedral",
+  "wikipedia": "Cologne Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1248,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 84,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Kölner Dom von Osten.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q501406",
+        "name": "Andreas von Everdingen"
+      },
+      {
+        "id": "Q696582",
+        "name": "Arnold Wolff"
+      },
+      {
+        "id": "Q98089",
+        "name": "Barbara Schock-Werner"
+      },
+      {
+        "id": "Q825230",
+        "name": "Bernhard Hertel"
+      },
+      {
+        "id": "Q69207",
+        "name": "Ernst Friedrich Zwirner"
+      },
+      {
+        "id": "Q68243",
+        "name": "Erwin von Steinbach"
+      },
+      {
+        "id": "Q15990577",
+        "name": "Friedrich Adolf Ahlert"
+      },
+      {
+        "id": "Q1468148",
+        "name": "Fritz Schaller"
+      },
+      {
+        "id": "Q1304570",
+        "name": "Hans Alex Güldenpfennig"
+      },
+      {
+        "id": "Q1695228",
+        "name": "Johann Kuene van Franckenberg"
+      },
+      {
+        "id": "Q1544728",
+        "name": "Johannes von Köln"
+      },
+      {
+        "id": "Q151759",
+        "name": "Karl Friedrich Schinkel"
+      },
+      {
+        "id": "Q78705",
+        "name": "Kaspar Kraemer"
+      },
+      {
+        "id": "Q1795810",
+        "name": "Master Builder of Cologne Cathedral"
+      },
+      {
+        "id": "Q1782172",
+        "name": "Konrad Kuene"
+      },
+      {
+        "id": "Q95198",
+        "name": "Master Gerhard"
+      },
+      {
+        "id": "Q1991761",
+        "name": "Nikolaus van Bueren"
+      },
+      {
+        "id": "Q61332",
+        "name": "Peter Parler"
+      },
+      {
+        "id": "Q106263",
+        "name": "Richard Voigtel"
+      },
+      {
+        "id": "Q2509641",
+        "name": "Willy Weyres"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12548",
+      "name": "Holy Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1248"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

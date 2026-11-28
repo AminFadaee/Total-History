@@ -1,0 +1,48 @@
+{
+  "id": "Q719422",
+  "slug": "nesvizh-castle",
+  "name": "Nesvizh Castle",
+  "wikipedia": "Nesvizh Castle",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1583,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Замак-палац у Нясьвіжы знутры.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2858143",
+        "name": "Giovanni Maria Bernardoni"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q968484",
+        "name": "Mikołaj Krzysztof \"the Orphan\" Radziwiłł"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q172107",
+      "name": "Polish-Lithuanian Commonwealth",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1583"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

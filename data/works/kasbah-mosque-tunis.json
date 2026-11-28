@@ -1,0 +1,40 @@
+{
+  "id": "Q3324927",
+  "slug": "kasbah-mosque-tunis",
+  "name": "Kasbah Mosque",
+  "wikipedia": "Kasbah Mosque, Tunis",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1230,
+    1233
+  ],
+  "date_source": "both",
+  "editions": 10,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Tunis Mosqué Kasbah.JPG",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Ali ibn Muhammad ibn Qasim"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q752662",
+      "name": "Hafsid Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Tunis",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

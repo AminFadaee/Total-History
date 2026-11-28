@@ -1,0 +1,38 @@
+{
+  "id": "Q91274",
+  "slug": "galata-tower",
+  "name": "Galata Tower",
+  "wikipedia": "Galata Tower",
+  "kinds": [
+    "building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1349,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 57,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Istanbul asv2020-02 img48 Galata Tower.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1349",
+        "place:near capital Constantinople"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "Q506234",
+  "slug": "victor-emmanuel-ii-monument",
+  "name": "Altare della Patria",
+  "wikipedia": "Victor Emmanuel II Monument",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1885,
+    1935
+  ],
+  "date_source": "both",
+  "editions": 42,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Altare della Patria (Roma).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1970026",
+        "name": "Giuseppe Sacconi"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Giuseppe Sacconi"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q172579",
+      "name": "Kingdom of Italy",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1885",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 2
+    },
+    {
+      "id": "Q170174",
+      "name": "Papal States",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1870",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

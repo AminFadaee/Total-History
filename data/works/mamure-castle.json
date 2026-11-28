@@ -1,0 +1,69 @@
+{
+  "id": "Q1524213",
+  "slug": "mamure-castle",
+  "name": "Mamure Castle",
+  "wikipedia": "Mamure Castle",
+  "kinds": [
+    "archaeological site",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 13,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Castle in Mamure, Anamur, Turkey from the Sea.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Roman EmpireByzantine EmpireArmenian Kingdom of CiliciaSeljuk Empire"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q335088",
+      "name": "Armenian Kingdom of Cilicia",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder"
+      ],
+      "nested": true,
+      "rank": 1
+    },
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q3708094",
+      "name": "Great Seljuk Empire",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder"
+      ],
+      "nested": true,
+      "rank": null
+    },
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "Q129143",
+  "slug": "trafalgar-square",
+  "name": "Trafalgar Square",
+  "wikipedia": "Trafalgar Square",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1840,
+    1840
+  ],
+  "date_source": "wikidata",
+  "editions": 72,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Trafalgar Square, London 2 - Jun 2009.jpg",
+  "makers": {
+    "designed by": [
+      {
+        "id": "Q552584",
+        "name": "Charles Barry"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Sir Charles Barry"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q161885",
+      "name": "Kingdom of Great Britain",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1800",
+        "place:near capital London"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

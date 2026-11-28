@@ -1,0 +1,38 @@
+{
+  "id": "Q1814201",
+  "slug": "moray-inca-ruin",
+  "name": "Moray",
+  "wikipedia": "Moray (Inca ruin)",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Moray, 2023 (13).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28573",
+      "name": "Inca Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:cultures",
+        "mutual",
+        "style-name:Inca Empire"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "Q157298",
+  "slug": "pergamon-museum",
+  "name": "Pergamon Museum",
+  "wikipedia": "Pergamon Museum",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1930,
+    null
+  ],
+  "date_source": "both",
+  "editions": 59,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Pergamonmuseum Front.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q73131",
+        "name": "Alfred Messel"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q41304",
+      "name": "Weimar Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1930",
+        "place:near capital Berlin"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

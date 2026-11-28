@@ -1,0 +1,45 @@
+{
+  "id": "Q3085127",
+  "slug": "mahasthangarh",
+  "name": "Mahasthangarh",
+  "wikipedia": "Mahasthangarh",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -300,
+    -201
+  ],
+  "date_source": "infobox",
+  "editions": 16,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "BD Mahasthangarh1 without people.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q62943",
+      "name": "Maurya Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -300"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q949268",
+      "name": "Nanda Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -322"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

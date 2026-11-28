@@ -1,0 +1,40 @@
+{
+  "id": "Q1153416",
+  "slug": "tanais",
+  "name": "Tanais",
+  "wikipedia": "Tanais",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -300,
+    -201
+  ],
+  "date_source": "both",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Танаис, археологический музей-заповедник-6.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Greeks of the Cimmerian Bosporus"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q321371",
+      "name": "Cimmerian Bosporus",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder",
+        "wikidata:country",
+        "infobox:part_of",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

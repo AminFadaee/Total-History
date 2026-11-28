@@ -1,0 +1,46 @@
+{
+  "id": "Q127097",
+  "slug": "semperoper",
+  "name": "Semperoper",
+  "wikipedia": "Semperoper",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1841,
+    1985
+  ],
+  "date_source": "infobox",
+  "editions": 40,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Dresden - Semperoper - 2013.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q61342",
+        "name": "Gottfried Semper"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Gottfried Semper"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q153015",
+      "name": "Kingdom of Saxony",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1841",
+        "place:near capital Dresden"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

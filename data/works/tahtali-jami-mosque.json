@@ -1,0 +1,38 @@
+{
+  "id": "Q2035526",
+  "slug": "tahtali-jami-mosque",
+  "name": "Tahtali-Jami Mosque",
+  "wikipedia": "Tahtali-Jami Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1707,
+    1713
+  ],
+  "date_source": "wikidata",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Tahtalı Cami mosque.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q160440",
+      "name": "Crimean Khanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1707",
+        "place:near capital Chufut-Kale"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "Q2034331",
+  "slug": "palazzo-rosso",
+  "name": "Palazzo Rosso",
+  "wikipedia": "Palazzo Rosso",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1675,
+    1677
+  ],
+  "date_source": "both",
+  "editions": 22,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Palazzo rosso 00.JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q3903642",
+        "name": "Pietro Antonio Corradi"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q174306",
+      "name": "Republic of Genoa",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1675",
+        "place:near capital Genoa"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

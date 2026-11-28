@@ -1,0 +1,69 @@
+{
+  "id": "Q371908",
+  "slug": "albertina",
+  "name": "Albertina",
+  "wikipedia": "Albertina",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1805,
+    null
+  ],
+  "date_source": "both",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wien - Albertina (b).JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1334779",
+        "name": "Emanuel Silva-Tarouca"
+      },
+      {
+        "id": "Q85548",
+        "name": "Joseph Kornhäusel"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founder": "Duke Albert Casimir"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q131964",
+      "name": "Austrian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Vienna"
+      ],
+      "nested": true,
+      "rank": 3
+    },
+    {
+      "id": "Q12548",
+      "name": "Holy Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Vienna"
+      ],
+      "nested": false,
+      "rank": 7
+    },
+    {
+      "id": "Q171150",
+      "name": "Kingdom of Hungary",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Vienna"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "Q1478407",
+  "slug": "palermo-cathedral",
+  "name": "Palermo Cathedral",
+  "wikipedia": "Palermo Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1185,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 35,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Palermo Cathedral BW 2025-04-29 11-57-44.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q188586",
+      "name": "Kingdom of Sicily",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1185",
+        "place:near capital Palermo"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "Q331996",
+  "slug": "vizcaya-bridge",
+  "name": "Vizcaya Bridge",
+  "wikipedia": "Vizcaya Bridge",
+  "kinds": [
+    "bridge",
+    "structure"
+  ],
+  "years": [
+    1893,
+    1893
+  ],
+  "date_source": "",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bizkaia zubia - Puente Bizkaia.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q982959",
+        "name": "Alberto Palacio"
+      }
+    ],
+    "main building contractor": [
+      {
+        "id": "Q730311",
+        "name": "Ferdinand Arnodin"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Alberto Palacio"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q29",
+      "name": "Kingdom of Spain",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1893",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q80702",
+      "name": "Spanish Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1893"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

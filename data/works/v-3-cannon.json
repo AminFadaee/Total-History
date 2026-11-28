@@ -1,0 +1,38 @@
+{
+  "id": "Q640665",
+  "slug": "v-3-cannon",
+  "name": "V-3 cannon",
+  "wikipedia": "V-3 cannon",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 27,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bundesarchiv Bild 146-1981-147-30A, Hochdruckpumpe V-3.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7318",
+      "name": "Nazi Germany",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "infobox:origin",
+        "infobox:used_by"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "Q245347",
+  "slug": "india-gate",
+  "name": "India Gate",
+  "wikipedia": "India Gate",
+  "kinds": [
+    "monument",
+    "structure",
+    "tomb",
+    "work of art"
+  ],
+  "years": [
+    1921,
+    1931
+  ],
+  "date_source": "both",
+  "editions": 50,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "India Gate in New Delhi 03-2016.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q378157",
+        "name": "Edwin Lutyens"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Sir Edwin Lutyens"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q129286",
+      "name": "British Raj",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1921",
+        "place:near capital New Delhi",
+        "infobox:use_dates",
+        "infobox:established"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

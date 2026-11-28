@@ -1,0 +1,39 @@
+{
+  "id": "Q5599605",
+  "slug": "great-mosque-of-al-nuri-mosul",
+  "name": "Great Mosque of al-Nuri",
+  "wikipedia": "Great Mosque of al-Nuri, Mosul",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1172,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 33,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Great Mosque of al-Nuri (Mosul), 2020.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Nur ad-Din Zangi"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q189545",
+      "name": "Zengid dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Mosul"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

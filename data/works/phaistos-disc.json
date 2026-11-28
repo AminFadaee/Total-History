@@ -1,0 +1,40 @@
+{
+  "id": "Q465338",
+  "slug": "phaistos-disc",
+  "name": "Phaistos disc",
+  "wikipedia": "Phaistos Disc",
+  "kinds": [
+    "artifact",
+    "inscription",
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    -1700,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 41,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "PhaistosDiskLarge.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q134178",
+      "name": "Minoan civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "mutual",
+        "style-name:Minoan civilization"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

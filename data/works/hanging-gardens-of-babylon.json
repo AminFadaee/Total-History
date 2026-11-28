@@ -1,0 +1,37 @@
+{
+  "id": "Q41931",
+  "slug": "hanging-gardens-of-babylon",
+  "name": "Hanging Gardens of Babylon",
+  "wikipedia": "Hanging Gardens of Babylon",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    -600,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 97,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Babylon; the city (above); the hanging gardens of Babylon Wellcome L0047679.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q47690",
+      "name": "Babylonia",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:near capital Babylon",
+        "style-name:Babylonia"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

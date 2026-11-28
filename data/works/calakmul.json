@@ -1,0 +1,38 @@
+{
+  "id": "Q272771",
+  "slug": "calakmul",
+  "name": "Calakmul",
+  "wikipedia": "Calakmul",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -250,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 51,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "In Calakmul, Mexico (8726963632).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28567",
+      "name": "Maya civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:cultures",
+        "mutual",
+        "style-name:Maya civilization"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "Q849711",
+  "slug": "almudena-cathedral",
+  "name": "Almudena Cathedral",
+  "wikipedia": "Almudena Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1883,
+    1993
+  ],
+  "date_source": "wikidata",
+  "editions": 42,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Almudena 2022 - overview.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q3290205",
+        "name": "Francisco de Cubas"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q29",
+      "name": "Kingdom of Spain",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1883",
+        "place:near capital Madrid",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q80702",
+      "name": "Spanish Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1883",
+        "place:near capital Madrid"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

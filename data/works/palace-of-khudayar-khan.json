@@ -1,0 +1,41 @@
+{
+  "id": "Q7126242",
+  "slug": "palace-of-khudayar-khan",
+  "name": "Palace of Khudáyár Khán",
+  "wikipedia": "Palace of Khudáyár Khán",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1865,
+    1870
+  ],
+  "date_source": "both",
+  "editions": 9,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Узбекистан, Коканд, дворец Худояр-хана (4).jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Mir Ubaydulla Muhandis",
+    "client": "Kokand Khans"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q696241",
+      "name": "Khanate of Kokand",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1865",
+        "place:near capital Kokand"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "Q51252",
+  "slug": "uffizi",
+  "name": "Uffizi Gallery",
+  "wikipedia": "Uffizi",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1581,
+    1581
+  ],
+  "date_source": "both",
+  "editions": 71,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Florence, Italy - panoramio (125).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q128027",
+        "name": "Giorgio Vasari"
+      },
+      {
+        "id": "Q822980",
+        "name": "Bernardo Buontalenti"
+      },
+      {
+        "id": "Q1083104",
+        "name": "Alfonso Parigi"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q48547",
+        "name": "Cosimo I de' Medici, Grand Duke of Tuscany"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q154849",
+      "name": "Grand Duchy of Tuscany",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Florence"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

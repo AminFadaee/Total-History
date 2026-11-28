@@ -1,0 +1,47 @@
+{
+  "id": "Q1202871",
+  "slug": "ninna-ji",
+  "name": "Ninna-ji Temple",
+  "wikipedia": "Ninna-ji",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    888,
+    888
+  ],
+  "date_source": "wikidata",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ninnaji Kyoto07n4500.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q440518",
+        "name": "Kōkō"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Emperor Uda"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q193292",
+      "name": "Heian Japan",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 888",
+        "place:near capital Heian-kyō"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

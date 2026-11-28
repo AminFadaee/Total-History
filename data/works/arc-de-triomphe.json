@@ -1,0 +1,66 @@
+{
+  "id": "Q64436",
+  "slug": "arc-de-triomphe",
+  "name": "Arc de Triomphe",
+  "wikipedia": "Arc de Triomphe",
+  "kinds": [
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1806,
+    1836
+  ],
+  "date_source": "both",
+  "editions": 85,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Arc de Triomphe - Août 2026.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q525487",
+        "name": "Jean-François Chalgrin"
+      },
+      {
+        "id": "Q3260862",
+        "name": "Louis-Robert Goust"
+      },
+      {
+        "id": "Q3168208",
+        "name": "Jean-Nicolas Huyot"
+      },
+      {
+        "id": "Q3119629",
+        "name": "Guillaume Abel Blouet"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q517",
+        "name": "Napoleon"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Jean-François Chalgrin Louis-Robert Goust Jean-Nicolas Huyot Guillaume-Abel Blouet"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q71084",
+      "name": "First French Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Napoleon",
+        "place:within borders in 1806",
+        "place:near capital Paris"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

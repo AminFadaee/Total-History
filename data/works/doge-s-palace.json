@@ -1,0 +1,55 @@
+{
+  "id": "Q189883",
+  "slug": "doge-s-palace",
+  "name": "Doge's Palace",
+  "wikipedia": "Doge's Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    810,
+    null
+  ],
+  "date_source": "both",
+  "editions": 59,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "(Venice) Doge's Palace facing the sea.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q3876542",
+        "name": "Nicolò Barattieri"
+      },
+      {
+        "id": "Q604631",
+        "name": "Antonio Rizzo"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q4948",
+        "name": "Republic of Venice"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q4948",
+      "name": "Republic of Venice",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:commissioned by",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

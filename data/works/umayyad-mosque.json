@@ -1,0 +1,49 @@
+{
+  "id": "Q183562",
+  "slug": "umayyad-mosque",
+  "name": "Umayyad Mosque",
+  "wikipedia": "Umayyad Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    706,
+    715
+  ],
+  "date_source": "wikidata",
+  "editions": 74,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ommayyad masjed.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q284003",
+        "name": "Al-Walid I"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Al-Walid ibn Abd al-Malik"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q8575586",
+      "name": "Umayyad Caliphate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 706",
+        "place:near capital Damascus",
+        "mutual",
+        "style-name:Umayyad architecture"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

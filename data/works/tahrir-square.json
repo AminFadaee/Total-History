@@ -1,0 +1,37 @@
+{
+  "id": "Q12061",
+  "slug": "tahrir-square",
+  "name": "Tahrir Square",
+  "wikipedia": "Tahrir Square",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 50,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Babelisk Tahrir Square Cairo.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "designer": "Khedive Ismail"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12560",
+      "name": "Ottoman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox designer:Khedive Ismail"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

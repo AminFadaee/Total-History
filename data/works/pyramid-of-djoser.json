@@ -1,0 +1,53 @@
+{
+  "id": "Q192418",
+  "slug": "pyramid-of-djoser",
+  "name": "Pyramid of Djoser",
+  "wikipedia": "Pyramid of Djoser",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "structure"
+  ],
+  "years": [
+    -2648,
+    null
+  ],
+  "date_source": "both",
+  "editions": 54,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Sakkara 01.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q131171",
+        "name": "Imhotep"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q174367",
+        "name": "Djoser"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Imhotep"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q177819",
+      "name": "Old Kingdom of Egypt",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Djoser",
+        "place:near capital Memphis"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

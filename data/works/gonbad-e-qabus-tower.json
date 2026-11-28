@@ -1,0 +1,46 @@
+{
+  "id": "Q606763",
+  "slug": "gonbad-e-qabus-tower",
+  "name": "Gonbad-e Qabus",
+  "wikipedia": "Gonbad-e Qabus (tower)",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "tower",
+    "work of art"
+  ],
+  "years": [
+    1006,
+    1006
+  ],
+  "date_source": "wikidata",
+  "editions": 38,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Gonbad-e Qabus Tower by Hadi Karimi.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q2738658",
+        "name": "Qabus"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q249578",
+      "name": "Ghaznavid Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1006"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

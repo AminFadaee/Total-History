@@ -1,0 +1,43 @@
+{
+  "id": "Q1200709",
+  "slug": "heirloom-seal-of-the-realm",
+  "name": "Heirloom Seal of the Realm",
+  "wikipedia": "Heirloom Seal of the Realm",
+  "kinds": [
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    -221,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 20,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": null,
+  "makers": {
+    "creator": [
+      {
+        "id": "Q7192",
+        "name": "Qin Shi Huang"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7183",
+      "name": "Qin dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:creator:Qin Shi Huang"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

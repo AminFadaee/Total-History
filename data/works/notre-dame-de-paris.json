@@ -1,0 +1,63 @@
+{
+  "id": "Q2981",
+  "slug": "notre-dame-de-paris",
+  "name": "Notre-Dame de Paris",
+  "wikipedia": "Notre-Dame de Paris",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1163,
+    null
+  ],
+  "date_source": "both",
+  "editions": 116,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Notre-Dame de Paris 2013-07-24.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q374131",
+        "name": "Jean de Chelles"
+      },
+      {
+        "id": "Q1314747",
+        "name": "Pierre de Montreuil"
+      },
+      {
+        "id": "Q3387499",
+        "name": "Pierre de Chelles"
+      },
+      {
+        "id": "Q16645563",
+        "name": "Jean Ravy"
+      },
+      {
+        "id": "Q2134288",
+        "name": "Raymond du Temple"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founder": "Maurice de Sully"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q70972",
+      "name": "Kingdom of France",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1163",
+        "place:near capital Paris"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

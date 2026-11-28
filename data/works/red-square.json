@@ -1,0 +1,36 @@
+{
+  "id": "Q41116",
+  "slug": "red-square",
+  "name": "Red Square",
+  "wikipedia": "Red Square",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1401,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 99,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Kremlin and Red Square.1.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q170770",
+      "name": "Grand Principality of Moscow",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1401",
+        "place:near capital Moscow"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

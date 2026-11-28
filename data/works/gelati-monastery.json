@@ -1,0 +1,41 @@
+{
+  "id": "Q679979",
+  "slug": "gelati-monastery",
+  "name": "Gelati Monastery",
+  "wikipedia": "Gelati Monastery",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1106,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 51,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Gelati Monastery 1.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "David IV of Georgia"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q154667",
+      "name": "Kingdom of Georgia",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founded_by:David IV of Georgia",
+        "place:within borders in 1106",
+        "place:near capital Kutaisi"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

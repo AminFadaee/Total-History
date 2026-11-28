@@ -1,0 +1,63 @@
+{
+  "id": "Q45178",
+  "slug": "sydney-opera-house",
+  "name": "Sydney Opera House",
+  "wikipedia": "Sydney Opera House",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1973,
+    1973
+  ],
+  "date_source": "wikidata",
+  "editions": 95,
+  "vital_level": 4,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Sydney Opera House Sails.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q180398",
+        "name": "Jørn Utzon"
+      },
+      {
+        "id": "Q64797517",
+        "name": "Peter Hall"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q3112564",
+        "name": "Government of New South Wales"
+      }
+    ],
+    "main building contractor": [
+      {
+        "id": "Q185651",
+        "name": "Lendlease"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "client": "Government of New South Wales",
+    "architect": "Jørn UtzonPeter Hall"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q408",
+      "name": "Commonwealth of Australia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1973",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "Q5908",
+  "slug": "aachen-cathedral",
+  "name": "Aachen Cathedral",
+  "wikipedia": "Aachen Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    801,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 62,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Aachen Germany Imperial-Cathedral-01.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1481056",
+        "name": "Odo of Metz"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Charlemagne"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q146246",
+      "name": "Francia",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founded_by:Charlemain",
+        "place:near capital Aachen"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "Q2946",
+  "slug": "palace-of-versailles",
+  "name": "Palace of Versailles",
+  "wikipedia": "Palace of Versailles",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1661,
+    null
+  ],
+  "date_source": "both",
+  "editions": 105,
+  "vital_level": 4,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Vue aérienne du domaine de Versailles par ToucanWings - Creative Commons By Sa 3.0 - 083.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q310530",
+        "name": "Louis Le Vau"
+      },
+      {
+        "id": "Q1270258",
+        "name": "François d'Orbay"
+      },
+      {
+        "id": "Q8053",
+        "name": "Jules Hardouin-Mansart"
+      },
+      {
+        "id": "Q273849",
+        "name": "André Le Nôtre"
+      },
+      {
+        "id": "Q271676",
+        "name": "Charles Le Brun"
+      },
+      {
+        "id": "Q568839",
+        "name": "Robert de Cotte"
+      },
+      {
+        "id": "Q352451",
+        "name": "Ange-Jacques Gabriel"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q7742",
+        "name": "Louis XIV of France"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q70972",
+      "name": "Kingdom of France",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Louis XIV of France",
+        "place:within borders in 1661",
+        "place:near capital Paris"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

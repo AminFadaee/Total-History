@@ -1,0 +1,40 @@
+{
+  "id": "Q2497590",
+  "slug": "rector-s-palace-dubrovnik",
+  "name": "Rector's Palace, Dubrovnik",
+  "wikipedia": "Rector's Palace, Dubrovnik",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1808,
+    1808
+  ],
+  "date_source": "",
+  "editions": 26,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Rector's palace.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Onofrio della Cava , Michelozzo"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q208169",
+      "name": "Republic of Ragusa",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1808",
+        "place:near capital Dubrovnik",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

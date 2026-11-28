@@ -1,0 +1,38 @@
+{
+  "id": "Q500681",
+  "slug": "tokyo-imperial-palace",
+  "name": "Tokyo Imperial Palace",
+  "wikipedia": "Tokyo Imperial Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1868,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 43,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Tatsumi-yagura, Tokyo Imperial Palace (52158185625).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q205662",
+      "name": "Tokugawa Shogunate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1868",
+        "place:near capital Edo"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

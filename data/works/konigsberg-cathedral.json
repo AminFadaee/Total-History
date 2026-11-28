@@ -1,0 +1,38 @@
+{
+  "id": "Q225459",
+  "slug": "konigsberg-cathedral",
+  "name": "Königsberg Cathedral",
+  "wikipedia": "Königsberg Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1333,
+    1380
+  ],
+  "date_source": "wikidata",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Kaliningrad 05-2017 img04 Kant Island.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q156020",
+      "name": "Teutonic Order",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1333",
+        "place:near capital Königsberg"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "Q1482013",
+  "slug": "trakai-island-castle",
+  "name": "Trakai Island Castle",
+  "wikipedia": "Trakai Island Castle",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1301,
+    1400
+  ],
+  "date_source": "infobox",
+  "editions": 36,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Trakai Island Castle, 2007.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q355869",
+        "name": "Kęstutis"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "built_for": "Grand Duke Kęstutis"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q49683",
+      "name": "Grand Duchy of Lithuania",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1301",
+        "place:near capital Vilnius",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

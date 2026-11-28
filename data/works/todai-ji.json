@@ -1,0 +1,50 @@
+{
+  "id": "Q460367",
+  "slug": "todai-ji",
+  "name": "Tōdai-ji Temple",
+  "wikipedia": "Tōdai-ji",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    701,
+    800
+  ],
+  "date_source": "both",
+  "editions": 44,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Daibutsu-den in Todaiji Nara02bs3200.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Emperor Shōmu"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q210688",
+      "name": "Asuka Japan",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 701",
+        "place:near capital Fujiwara-kyō"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q193292",
+      "name": "Heian Japan",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 794"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

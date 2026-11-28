@@ -1,0 +1,60 @@
+{
+  "id": "Q736587",
+  "slug": "saints-peter-and-paul-cathedral-saint-petersburg",
+  "name": "Peter and Paul Cathedral",
+  "wikipedia": "Saints Peter and Paul Cathedral, Saint Petersburg",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1712,
+    1733
+  ],
+  "date_source": "wikidata",
+  "editions": 45,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "PeterandPaulFortress2.JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q124018",
+        "name": "Domenico Trezzini"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "patron": "Peter and Paul",
+    "architect": "Domenico Trezzini"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q34266",
+      "name": "Russian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1721",
+        "place:near capital Saint Petersburg",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q186096",
+      "name": "Tsardom of Russia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1712",
+        "place:near capital Saint Petersburg"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

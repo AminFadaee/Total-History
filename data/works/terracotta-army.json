@@ -1,0 +1,40 @@
+{
+  "id": "Q47672",
+  "slug": "terracotta-army",
+  "name": "Terracotta Army",
+  "wikipedia": "Terracotta Army",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -248,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 88,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "51714-Terracota-Army.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q34756",
+      "name": "Qin",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -248",
+        "style-name:Qin dynasty"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

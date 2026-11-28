@@ -1,0 +1,35 @@
+{
+  "id": "Q337381",
+  "slug": "chalcedon",
+  "name": "Chalcedon",
+  "wikipedia": "Chalcedon",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -680,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 44,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": null,
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q23725",
+      "name": "Byzantium",
+      "claim": "weak",
+      "evidence": [
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

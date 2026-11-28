@@ -1,0 +1,41 @@
+{
+  "id": "Q61094",
+  "slug": "byodo-in",
+  "name": "Byōdō-in Temple",
+  "wikipedia": "Byōdō-in",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1052,
+    1052
+  ],
+  "date_source": "wikidata",
+  "editions": 36,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Phoenix Hall, Byodo-in, November 2016 -01.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Fujiwara no Yorimichi"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q193292",
+      "name": "Heian Japan",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1052",
+        "place:near capital Heian-kyō",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

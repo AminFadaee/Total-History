@@ -1,0 +1,37 @@
+{
+  "id": "Q464899",
+  "slug": "monte-alban",
+  "name": "Monte Albán",
+  "wikipedia": "Monte Albán",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Monte Albán archeological site, Oaxaca.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q844750",
+      "name": "Zapotec Civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "mutual",
+        "style-name:Zapotec"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

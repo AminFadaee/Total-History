@@ -1,0 +1,50 @@
+{
+  "id": "Q170495",
+  "slug": "topkap-palace",
+  "name": "Topkapı Palace",
+  "wikipedia": "Topkapı Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1459,
+    1465
+  ],
+  "date_source": "both",
+  "editions": 78,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Topkapi Palace Seen From Harem.JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q34503",
+        "name": "Mehmed II"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Mehmed II, Alaüddin, Davud Ağa, Mimar Sinan, Sarkis Balyan",
+    "client": "Ottoman sultans"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12560",
+      "name": "Ottoman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Mehmed II",
+        "wikidata:country",
+        "mutual",
+        "style-name:Ottoman architecture"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

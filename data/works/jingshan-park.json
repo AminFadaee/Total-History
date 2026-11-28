@@ -1,0 +1,35 @@
+{
+  "id": "Q734499",
+  "slug": "jingshan-park",
+  "name": "Jingshan Park",
+  "wikipedia": "Jingshan Park",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1928,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Jingshan from the southwest (20211107141052).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q13426199",
+      "name": "Republic of China",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Beijing"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

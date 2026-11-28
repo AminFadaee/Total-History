@@ -1,0 +1,44 @@
+{
+  "id": "Q848790",
+  "slug": "dying-gaul",
+  "name": "Dying Gaul",
+  "wikipedia": "Dying Gaul",
+  "kinds": [
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    -239,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "0 Galata Morente - Musei Capitolini (1).jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q110745",
+        "name": "Attalus I"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q17167",
+      "name": "Roman Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -239",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

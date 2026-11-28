@@ -1,0 +1,42 @@
+{
+  "id": "Q192295",
+  "slug": "gol-gumbaz",
+  "name": "Gol Gumbaz",
+  "wikipedia": "Gol Gumbaz",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1656,
+    null
+  ],
+  "date_source": "both",
+  "editions": 32,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Gol Gumbaj2.JPG",
+  "makers": {},
+  "infobox_makers": {
+    "built_for": "Mohammed Adil Shah of Bijapur"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q83821",
+      "name": "Bijapur Sultanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1656",
+        "place:near capital Bijapur",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

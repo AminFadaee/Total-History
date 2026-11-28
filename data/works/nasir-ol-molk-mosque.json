@@ -1,0 +1,48 @@
+{
+  "id": "Q1962312",
+  "slug": "nasir-ol-molk-mosque",
+  "name": "Nasir-ol-Molk Mosque",
+  "wikipedia": "Nasir-ol-Molk Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1876,
+    1888
+  ],
+  "date_source": "wikidata",
+  "editions": 43,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Nasr ol Molk mosque2.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q5957165",
+        "name": "Hassan Ali Nasir al-Molk"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Mohammad Rezā Kāshi-Sāz-e-Širāzi",
+    "founded_by": "Mirza Hasan Ali Nasir ol-Molk"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q63158027",
+      "name": "Qajar Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1876",
+        "style-name:Qajar architecture"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

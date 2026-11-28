@@ -1,0 +1,45 @@
+{
+  "id": "Q2070605",
+  "slug": "athena-parthenos",
+  "name": "Athena Parthenos",
+  "wikipedia": "Athena Parthenos",
+  "kinds": [
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -449,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 30,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "NashvilleParthenon9.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q177302",
+        "name": "Phidias"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q844930",
+      "name": "Classical Athens",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Athens"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

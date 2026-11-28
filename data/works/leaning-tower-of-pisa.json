@@ -1,0 +1,56 @@
+{
+  "id": "Q39054",
+  "slug": "leaning-tower-of-pisa",
+  "name": "Leaning Tower of Pisa",
+  "wikipedia": "Leaning Tower of Pisa",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1173,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 115,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Campanile Dôme - Pise (IT52) - 2022-08-31 - 20.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q892084",
+        "name": "Bonanno Pisano"
+      },
+      {
+        "id": "Q95950894",
+        "name": "Guglielmo"
+      },
+      {
+        "id": "Q763522",
+        "name": "Diotisalvi"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Diotisalvi Bonanno Pisano"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1365493",
+      "name": "Republic of Pisa",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1173",
+        "place:near capital Pisa"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

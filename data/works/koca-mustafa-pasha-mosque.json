@@ -1,0 +1,50 @@
+{
+  "id": "Q608787",
+  "slug": "koca-mustafa-pasha-mosque",
+  "name": "Koça Mustafa Pasha Mosque",
+  "wikipedia": "Koca Mustafa Pasha Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1201,
+    1284
+  ],
+  "date_source": "wikidata",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "KocaMustafaPashaMosque20072812 03.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "patron": "Koca Mustafa Pasha"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q178897",
+      "name": "Latin Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Constantinople"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q12560",
+      "name": "Ottoman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Constantinople",
+        "style-name:Byzantine architecture; Ottoman architecture"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

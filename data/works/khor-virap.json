@@ -1,0 +1,46 @@
+{
+  "id": "Q1144626",
+  "slug": "khor-virap",
+  "name": "Khor Virap",
+  "wikipedia": "Khor Virap",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    601,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 39,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Monasterio Khor Virap, Armenia, 2016-10-01, DD 25.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q6730596",
+        "name": "Nerses III the Builder"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Original chapel by Nerses III the Builder"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q83891",
+      "name": "Sasanian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 601"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

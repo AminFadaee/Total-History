@@ -1,0 +1,37 @@
+{
+  "id": "Q256931",
+  "slug": "fort-fisher",
+  "name": "Fort Fisher",
+  "wikipedia": "Fort Fisher",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1861,
+    null
+  ],
+  "date_source": "both",
+  "editions": 5,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Fort Fisher State Recreation Area.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q81931",
+      "name": "Confederate States of America",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1861",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

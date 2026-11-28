@@ -1,0 +1,38 @@
+{
+  "id": "Q1262226",
+  "slug": "jvari-monastery",
+  "name": "Jvari",
+  "wikipedia": "Jvari Monastery",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    501,
+    605
+  ],
+  "date_source": "wikidata",
+  "editions": 36,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Georgia Jvari monastery IMG 9345 2070.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q19083",
+      "name": "Caucasian Iberia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 501",
+        "place:near capital Armazi"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

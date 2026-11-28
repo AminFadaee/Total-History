@@ -1,0 +1,40 @@
+{
+  "id": "Q45949",
+  "slug": "preah-vihear",
+  "name": "Preah Vihear Temple",
+  "wikipedia": "Preah Vihear",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    893,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 47,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "03 Prasat Preah Vihear-nX-06478.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "creator": "Suryavarman I and Suryavarman II"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q201705",
+      "name": "Khmer Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 893"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

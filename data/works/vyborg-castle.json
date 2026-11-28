@@ -1,0 +1,38 @@
+{
+  "id": "Q2272243",
+  "slug": "vyborg-castle",
+  "name": "Vyborg Castle",
+  "wikipedia": "Vyborg Castle",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1293,
+    null
+  ],
+  "date_source": "both",
+  "editions": 27,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Vyborg 06-2012 Castle 06.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "built_for": "Torkel Knutsson"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q151536",
+      "name": "Novgorod Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1293"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

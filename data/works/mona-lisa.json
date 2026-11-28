@@ -1,0 +1,54 @@
+{
+  "id": "Q12418",
+  "slug": "mona-lisa",
+  "name": "Mona Lisa",
+  "wikipedia": "Mona Lisa",
+  "kinds": [
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    1503,
+    1517
+  ],
+  "date_source": "both",
+  "editions": 134,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q762",
+        "name": "Leonardo da Vinci"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q1395822",
+        "name": "Francesco del Giocondo"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Leonardo da Vinci"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q148540",
+      "name": "Republic of Florence",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "figure:creator:Leonardo da Vinci",
+        "place:within borders in 1503",
+        "place:near capital Florence"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

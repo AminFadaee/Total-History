@@ -1,0 +1,41 @@
+{
+  "id": "Q4294004",
+  "slug": "kaltaminor",
+  "name": "Kalta Minor",
+  "wikipedia": "Kaltaminor",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1852,
+    null
+  ],
+  "date_source": "both",
+  "editions": 14,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Kalta Minar.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Muhammad Amin Khan"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q491106",
+      "name": "Khanate of Khiva",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1852",
+        "place:near capital Khiva"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

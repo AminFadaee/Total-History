@@ -1,0 +1,40 @@
+{
+  "id": "Q2671118",
+  "slug": "wat-xieng-thong",
+  "name": "Wat Xieng Thong",
+  "wikipedia": "Wat Xieng Thong",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1560,
+    1560
+  ],
+  "date_source": "wikidata",
+  "editions": 20,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wat Xieng Thong Laos I.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "1559"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q853477",
+      "name": "Lan Xang",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1560",
+        "place:near capital Luang Prabang"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

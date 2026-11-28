@@ -1,0 +1,36 @@
+{
+  "id": "Q2487545",
+  "slug": "gwalior-fort",
+  "name": "Gwalior Fort",
+  "wikipedia": "Gwalior Fort",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    501,
+    600
+  ],
+  "date_source": "infobox",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Gwalior Fort - Morning View.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q11774",
+      "name": "Gupta Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 501"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "Q226103",
+  "slug": "frederiksborg-castle",
+  "name": "Frederiksborg Palace",
+  "wikipedia": "Frederiksborg Castle",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1620,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Frederiksborg Slot i sol.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q499669",
+        "name": "Hans van Steenwinckel the Younger"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q154041",
+        "name": "Frederick II of Denmark"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q62651",
+      "name": "Denmark-Norway",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1620"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

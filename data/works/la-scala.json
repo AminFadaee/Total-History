@@ -1,0 +1,57 @@
+{
+  "id": "Q5471",
+  "slug": "la-scala",
+  "name": "La Scala",
+  "wikipedia": "La Scala",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1778,
+    1778
+  ],
+  "date_source": "wikidata",
+  "editions": 70,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "20110725 Milano La Scala 5507.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q647911",
+        "name": "Giuseppe Piermarini"
+      },
+      {
+        "id": "Q3610289",
+        "name": "Alessandro Sanquirico"
+      },
+      {
+        "id": "Q17329022",
+        "name": "Luigi Lorenzo Secchi"
+      },
+      {
+        "id": "Q122363",
+        "name": "Mario Botta"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Giuseppe Piermarini"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q153136",
+      "name": "Habsburg Monarchy",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1778"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

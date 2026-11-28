@@ -1,0 +1,38 @@
+{
+  "id": "Q490497",
+  "slug": "jongmyo",
+  "name": "Jongmyo",
+  "wikipedia": "Jongmyo",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1394,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 45,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Jongmyo-Jeongjeon.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28179",
+      "name": "Joseon",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Hanseongbu",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

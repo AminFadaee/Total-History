@@ -1,0 +1,44 @@
+{
+  "id": "Q10285",
+  "slug": "colosseum",
+  "name": "Colosseum",
+  "wikipedia": "Colosseum",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "structure"
+  ],
+  "years": [
+    70,
+    81
+  ],
+  "date_source": "both",
+  "editions": 143,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Colosseo 2020.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Vespasian, Titus"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Vespasian",
+        "figure:infobox builder:Titus",
+        "place:within borders in 70",
+        "place:near capital Rome",
+        "mutual",
+        "style-name:ancient Roman architecture; Ancient Rome"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

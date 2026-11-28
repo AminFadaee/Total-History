@@ -1,0 +1,56 @@
+{
+  "id": "Q671602",
+  "slug": "uss-maine-1890",
+  "name": "USS Maine",
+  "wikipedia": "USS Maine (1890)",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    1889,
+    1889
+  ],
+  "date_source": "",
+  "editions": 33,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "USS Maine entering Havana harbor HD-SN-99-01929.JPEG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q29",
+      "name": "Kingdom of Spain",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1889"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q80702",
+      "name": "Spanish Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1889",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 5
+    },
+    {
+      "id": "Q30",
+      "name": "United States of America",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin"
+      ],
+      "nested": true,
+      "rank": null
+    }
+  ]
+}

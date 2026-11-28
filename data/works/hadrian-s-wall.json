@@ -1,0 +1,47 @@
+{
+  "id": "Q57357",
+  "slug": "hadrian-s-wall",
+  "name": "Hadrian's Wall",
+  "wikipedia": "Hadrian's Wall",
+  "kinds": [
+    "archaeological site",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    122,
+    null
+  ],
+  "date_source": "both",
+  "editions": 75,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Section of Hadrian's Wall 1.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q1427",
+        "name": "Hadrian"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "built_for": "Hadrian"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:creator:Hadrian",
+        "place:within borders in 122"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

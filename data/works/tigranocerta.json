@@ -1,0 +1,41 @@
+{
+  "id": "Q720583",
+  "slug": "tigranocerta",
+  "name": "Tigranocerta",
+  "wikipedia": "Tigranocerta",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -78,
+    null
+  ],
+  "date_source": "both",
+  "editions": 37,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Location of Tigranocerta within the Kingdom Armenia.png",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Tigranes the Great"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q208404",
+      "name": "Kingdom of Armenia",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Tigranes the Great",
+        "place:within borders in -78",
+        "place:near capital Tigranocerta",
+        "infobox:location",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

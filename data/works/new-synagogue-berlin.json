@@ -1,0 +1,54 @@
+{
+  "id": "Q246474",
+  "slug": "new-synagogue-berlin",
+  "name": "New Synagogue Berlin",
+  "wikipedia": "New Synagogue (Berlin)",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1859,
+    1866
+  ],
+  "date_source": "wikidata",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Neue Synagoge, Berlin-Mitte, 160328, ako.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q67976",
+        "name": "Eduard Knoblauch"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q150981",
+      "name": "North German Confederation",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Berlin"
+      ],
+      "nested": true,
+      "rank": 1
+    },
+    {
+      "id": "Q38872",
+      "name": "Prussia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Berlin"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

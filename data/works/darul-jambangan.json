@@ -1,0 +1,40 @@
+{
+  "id": "Q86752806",
+  "slug": "darul-jambangan",
+  "name": "Darul Jambangan",
+  "wikipedia": "Darul Jambangan",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 3,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Daru Jambangan.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "client": "Sultanate of Sulu"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q422065",
+      "name": "Sultanate of Sulu",
+      "claim": "made by",
+      "evidence": [
+        "infobox:client",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "Q830054",
+  "slug": "saint-sophia-cathedral-kyiv",
+  "name": "Saint Sophia Cathedral",
+  "wikipedia": "Saint Sophia Cathedral, Kyiv",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1011,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 62,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "80-391-0151 Kyiv St.Sophia's Cathedral RB 18 2 (cropped).jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q14974",
+        "name": "Vladimir the Great"
+      },
+      {
+        "id": "Q188943",
+        "name": "Yaroslav the Wise"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1108445",
+      "name": "Kievan Rus'",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Vladimir the Great",
+        "figure:commissioned by:Yaroslav the Wise",
+        "place:within borders in 1011",
+        "place:near capital Kyiv"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

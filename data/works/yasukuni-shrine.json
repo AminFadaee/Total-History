@@ -1,0 +1,55 @@
+{
+  "id": "Q242803",
+  "slug": "yasukuni-shrine",
+  "name": "Yasukuni Shrine",
+  "wikipedia": "Yasukuni Shrine",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1869,
+    null
+  ],
+  "date_source": "both",
+  "editions": 51,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "2018 Haiden (Yasukuni Shrine).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q17193360",
+        "name": "Itō Heizaemon IX"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q385551",
+        "name": "Ōmura Masujirō"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Emperor Meiji"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q188712",
+      "name": "Empire of Japan",
+      "claim": "weak",
+      "evidence": [
+        "mutual",
+        "demoted(figure:infobox founded_by:Emperor Meiji)"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

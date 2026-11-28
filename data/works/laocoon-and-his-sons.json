@@ -1,0 +1,52 @@
+{
+  "id": "Q465762",
+  "slug": "laocoon-and-his-sons",
+  "name": "Laocoön and His Sons",
+  "wikipedia": "Laocoön and His Sons",
+  "kinds": [
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    -100,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 44,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Laocoön and his sons group.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q983432",
+        "name": "Agesander of Rhodes"
+      },
+      {
+        "id": "Q182235",
+        "name": "Athanadoros"
+      },
+      {
+        "id": "Q2102799",
+        "name": "Polydoros"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q17167",
+      "name": "Roman Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -100",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

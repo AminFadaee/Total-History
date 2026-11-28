@@ -1,0 +1,39 @@
+{
+  "id": "Q2983384",
+  "slug": "hazrat-nizamuddin-dargah",
+  "name": "Hazrat Nizamuddin Dargah",
+  "wikipedia": "Hazrat Nizamuddin Dargah",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1325,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Nezamaldin complex 11-2010 (3).JPG",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Sunni Khilji"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q229411",
+      "name": "Delhi Sultanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Delhi"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

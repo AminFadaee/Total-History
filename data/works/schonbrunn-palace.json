@@ -1,0 +1,54 @@
+{
+  "id": "Q131330",
+  "slug": "schonbrunn-palace",
+  "name": "Schönbrunn Palace",
+  "wikipedia": "Schönbrunn Palace",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1638,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 65,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wien - Schloss Schönbrunn.JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q84305",
+        "name": "Johann Bernhard Fischer von Erlach"
+      },
+      {
+        "id": "Q78775",
+        "name": "Nicolò Pacassi"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q150494",
+        "name": "Leopold I, Holy Roman Emperor"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q153136",
+      "name": "Habsburg Monarchy",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1638",
+        "place:near capital Vienna"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

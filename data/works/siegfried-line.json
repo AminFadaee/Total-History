@@ -1,0 +1,46 @@
+{
+  "id": "Q154504",
+  "slug": "siegfried-line",
+  "name": "Siegfried Line",
+  "wikipedia": "Siegfried Line",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1936,
+    null
+  ],
+  "date_source": "both",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bundesarchiv Bild 146-1984-051-27, Westwall, Straßensperre (Kampfwagenschranke).jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q352",
+        "name": "Adolf Hitler"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "German Army"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7318",
+      "name": "Nazi Germany",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "figure:commissioned by:Adolf Hitler"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

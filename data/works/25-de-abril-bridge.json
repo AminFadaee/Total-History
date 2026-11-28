@@ -1,0 +1,39 @@
+{
+  "id": "Q721152",
+  "slug": "25-de-abril-bridge",
+  "name": "25 de Abril Bridge",
+  "wikipedia": "25 de Abril Bridge",
+  "kinds": [
+    "bridge",
+    "structure"
+  ],
+  "years": [
+    1966,
+    1966
+  ],
+  "date_source": "wikidata",
+  "editions": 33,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "25 De Abril Bridge (226290561).jpeg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "American Bridge Company"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q824489",
+      "name": "Estado Novo",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1966",
+        "place:near capital Lisbon"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "Q20645774",
+  "slug": "dome-of-soltaniyeh",
+  "name": "Soltaniyeh Dome",
+  "wikipedia": "Dome of Soltaniyeh",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1312,
+    1313
+  ],
+  "date_source": "",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Gonbad Soltaniye.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q297065",
+        "name": "Öljaitü"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q178084",
+      "name": "Ilkhanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1312",
+        "place:near capital Soltaniyeh",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

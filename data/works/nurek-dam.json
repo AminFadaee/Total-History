@@ -1,0 +1,36 @@
+{
+  "id": "Q913334",
+  "slug": "nurek-dam",
+  "name": "Norak Dam",
+  "wikipedia": "Nurek Dam",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1961,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 39,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Nurek Dam.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q15180",
+      "name": "Union of Soviet Socialist Republics",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1961"
+      ],
+      "nested": false,
+      "rank": 7
+    }
+  ]
+}

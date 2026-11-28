@@ -1,0 +1,58 @@
+{
+  "id": "Q37200",
+  "slug": "great-pyramid-of-giza",
+  "name": "Great Pyramid of Giza",
+  "wikipedia": "Great Pyramid of Giza",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "monument",
+    "structure",
+    "tomb",
+    "work of art"
+  ],
+  "years": [
+    -2600,
+    null
+  ],
+  "date_source": "both",
+  "editions": 122,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Kheops-Pyramid.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q59087",
+        "name": "Hemiunu"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q161904",
+        "name": "Khufu"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Hemiunu"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q177819",
+      "name": "Old Kingdom of Egypt",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Khufu",
+        "place:near capital Memphis",
+        "infobox:date",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

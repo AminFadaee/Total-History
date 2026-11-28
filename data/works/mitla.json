@@ -1,0 +1,37 @@
+{
+  "id": "Q1366027",
+  "slug": "mitla",
+  "name": "Mitla",
+  "wikipedia": "Mitla",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 26,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "BestConservedBuilding-Mitla-Oaxaca-Mexico.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q844750",
+      "name": "Zapotec Civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:cultures",
+        "style-name:Zapotec"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

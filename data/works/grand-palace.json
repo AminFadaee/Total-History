@@ -1,0 +1,47 @@
+{
+  "id": "Q873769",
+  "slug": "grand-palace",
+  "name": "Grand Palace",
+  "wikipedia": "Grand Palace",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1782,
+    1925
+  ],
+  "date_source": "both",
+  "editions": 47,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "0005574-พระบรมมหาราชวังและวัดพระศรีรัตนราศดาราม.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q310992",
+        "name": "Phutthayotfa Chulalok"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1155700",
+      "name": "Rattanakosin Kingdom",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "figure:commissioned by:Phutthayotfa Chulalok",
+        "place:near capital Bangkok"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

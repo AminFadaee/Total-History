@@ -1,0 +1,39 @@
+{
+  "id": "Q1949129",
+  "slug": "ho-chi-minh-city-opera-house",
+  "name": "Saigon Opera House",
+  "wikipedia": "Ho Chi Minh City Opera House",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1898,
+    null
+  ],
+  "date_source": "both",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Municipal Theatre of Ho Chi Minh City, 2023 (01).jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Félix Olivier"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q185682",
+      "name": "French Indochina",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1898",
+        "place:near capital Saigon"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

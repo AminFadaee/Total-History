@@ -1,0 +1,39 @@
+{
+  "id": "Q2308606",
+  "slug": "obelisk-of-axum",
+  "name": "Obelisk of Axum",
+  "wikipedia": "Obelisk of Axum",
+  "kinds": [
+    "monument",
+    "stele",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    300,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 26,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Rome Stele.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q139377",
+      "name": "Kingdom of Axum",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 300",
+        "place:near capital Axum"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

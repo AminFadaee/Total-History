@@ -1,0 +1,39 @@
+{
+  "id": "Q586468",
+  "slug": "temple-of-jupiter-optimus-maximus",
+  "name": "Temple of Jupiter Optimus Maximus",
+  "wikipedia": "Temple of Jupiter Optimus Maximus",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -509,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 31,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "TempleofCapitoliumRome.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q201038",
+      "name": "Roman Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -509",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

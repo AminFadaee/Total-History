@@ -1,0 +1,95 @@
+{
+  "id": "Q4152",
+  "slug": "neuschwanstein-castle",
+  "name": "Neuschwanstein Castle",
+  "wikipedia": "Neuschwanstein Castle",
+  "kinds": [
+    "building",
+    "fortification",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1869,
+    1886
+  ],
+  "date_source": "both",
+  "editions": 90,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Neuschwanstein Castle 2024-02.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q573740",
+        "name": "Christian Jank"
+      },
+      {
+        "id": "Q106679",
+        "name": "Eduard Riedel"
+      },
+      {
+        "id": "Q77138",
+        "name": "Georg von Dollmann"
+      },
+      {
+        "id": "Q1712698",
+        "name": "Julius Hofmann"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q44039",
+        "name": "Ludwig II of Bavaria"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Eduard Riedel"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q28513",
+      "name": "Austria-Hungary",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1869"
+      ],
+      "nested": true,
+      "rank": 1
+    },
+    {
+      "id": "Q131964",
+      "name": "Austrian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1867"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q43287",
+      "name": "German Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1871"
+      ],
+      "nested": true,
+      "rank": 1
+    },
+    {
+      "id": "Q154195",
+      "name": "Kingdom of Bavaria",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1869"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

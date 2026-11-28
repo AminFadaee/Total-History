@@ -1,0 +1,39 @@
+{
+  "id": "Q2491478",
+  "slug": "penataran",
+  "name": "Penataran",
+  "wikipedia": "Penataran",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1401,
+    1500
+  ],
+  "date_source": "infobox",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Candi Panataran 34200113.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q49326",
+      "name": "Majapahit",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1401",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

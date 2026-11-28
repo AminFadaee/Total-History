@@ -1,0 +1,38 @@
+{
+  "id": "Q756824",
+  "slug": "temple-of-hephaestus",
+  "name": "Temple of Hephaestus",
+  "wikipedia": "Temple of Hephaestus",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -449,
+    -415
+  ],
+  "date_source": "both",
+  "editions": 37,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Greece-0176 (2215880732).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q844930",
+      "name": "Classical Athens",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Athens"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "Q2398791",
+  "slug": "teatro-degollado",
+  "name": "Teatro Degollado",
+  "wikipedia": "Teatro Degollado",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1866,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 5,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Teatro Degollado.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q371334",
+      "name": "Second Mexican Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1866"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

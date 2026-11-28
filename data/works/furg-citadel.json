@@ -1,0 +1,38 @@
+{
+  "id": "Q5509526",
+  "slug": "furg-citadel",
+  "name": "Furg Citadel",
+  "wikipedia": "Furg Citadel",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1747,
+    1747
+  ],
+  "date_source": "",
+  "editions": 6,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "قلعه.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q63149558",
+      "name": "Afsharid Iran",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1747",
+        "infobox:epochs",
+        "style-name:Afsharid architecture"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

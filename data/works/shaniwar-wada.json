@@ -1,0 +1,40 @@
+{
+  "id": "Q1351060",
+  "slug": "shaniwar-wada",
+  "name": "Shaniwar Wada",
+  "wikipedia": "Shaniwar Wada",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1732,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "The entrance of Shaniwar Wada..JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q83618",
+      "name": "Maratha Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1732",
+        "place:near capital Pune",
+        "infobox:architecture",
+        "infobox:owner",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

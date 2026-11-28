@@ -1,0 +1,41 @@
+{
+  "id": "Q121536983",
+  "slug": "odina-mosque",
+  "name": "Odina Mosque",
+  "wikipedia": "Odina Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1301,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 12,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Adina mosque.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founder": "Timur",
+    "built_for": "Mosque"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q487829",
+      "name": "Chagatai Khanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1301",
+        "place:near capital Qarshi"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

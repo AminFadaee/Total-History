@@ -1,0 +1,45 @@
+{
+  "id": "Q61638119",
+  "slug": "alai-darwaza",
+  "name": "Alai Darwaza",
+  "wikipedia": "Alai Darwaza",
+  "kinds": [
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1311,
+    null
+  ],
+  "date_source": "both",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Alai Darwaza.JPG",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q335362",
+        "name": "Alauddin Khalji"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q229411",
+      "name": "Delhi Sultanate",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Alauddin Khalji",
+        "place:near capital Delhi"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "Q565521",
+  "slug": "clarence-house",
+  "name": "Clarence House",
+  "wikipedia": "Clarence House",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1825,
+    1827
+  ],
+  "date_source": "both",
+  "editions": 35,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Clarence house.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q309905",
+        "name": "John Nash"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q130822",
+        "name": "William IV"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "John Nash"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q164079",
+      "name": "Kingdom of Hanover",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:William IV"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "Q1302971",
+  "slug": "gundeshapur",
+  "name": "Gundeshapur",
+  "wikipedia": "Gundeshapur",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    201,
+    300
+  ],
+  "date_source": "both",
+  "editions": 29,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ancient City of Gandhi Shapour 02.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q83891",
+      "name": "Sasanian Empire",
+      "claim": "weak",
+      "evidence": [
+        "infobox:part_of",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

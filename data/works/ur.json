@@ -1,0 +1,37 @@
+{
+  "id": "Q5699",
+  "slug": "ur",
+  "name": "Ur",
+  "wikipedia": "Ur",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -3800,
+    null
+  ],
+  "date_source": "both",
+  "editions": 83,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ur-Nassiriyah.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q35355",
+      "name": "Sumerian City-States",
+      "claim": "weak",
+      "evidence": [
+        "infobox:cultures",
+        "mutual",
+        "style-name:Sumerians; Old Babylonian Period; Kassite dynasty"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

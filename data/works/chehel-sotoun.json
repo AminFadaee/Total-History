@@ -1,0 +1,56 @@
+{
+  "id": "Q16566",
+  "slug": "chehel-sotoun",
+  "name": "Chehel Sotun",
+  "wikipedia": "Chehel Sotoun",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1647,
+    1706
+  ],
+  "date_source": "",
+  "editions": 32,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Chehelsotun1.JPG",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q171349",
+        "name": "Abbas the Great"
+      },
+      {
+        "id": "Q287081",
+        "name": "Abbas II of Persia"
+      },
+      {
+        "id": "Q446965",
+        "name": "Sultan Husayn"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q18234383",
+      "name": "Safavid Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Abbas II of Persia",
+        "figure:commissioned by:Sultan Husayn",
+        "place:within borders in 1647",
+        "place:near capital Isfahan",
+        "style-name:Safavid architecture"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

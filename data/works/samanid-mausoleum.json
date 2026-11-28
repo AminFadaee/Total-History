@@ -1,0 +1,40 @@
+{
+  "id": "Q1268850",
+  "slug": "samanid-mausoleum",
+  "name": "Samanid Mausoleum",
+  "wikipedia": "Samanid Mausoleum",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    892,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 31,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Samanid mausoleum bukhara.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12150341",
+      "name": "Samanid Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 892",
+        "place:near capital Bukhara",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

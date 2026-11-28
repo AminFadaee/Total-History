@@ -1,0 +1,59 @@
+{
+  "id": "Q734834",
+  "slug": "ghent-altarpiece",
+  "name": "Ghent Altarpiece",
+  "wikipedia": "Ghent Altarpiece",
+  "kinds": [
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    1432,
+    null
+  ],
+  "date_source": "both",
+  "editions": 38,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ghent Altarpiece by Jan van Eyck ALL.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q102272",
+        "name": "Jan van Eyck"
+      },
+      {
+        "id": "Q364350",
+        "name": "Hubert van Eyck"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q1841289",
+        "name": "Joos Vijd"
+      },
+      {
+        "id": "Q79409093",
+        "name": "Elisabeth Borluut"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Jan van Eyck, Hubert van Eyck"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q4712",
+      "name": "Duchy of Burgundy",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1432"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

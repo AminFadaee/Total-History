@@ -1,0 +1,43 @@
+{
+  "id": "Q16869",
+  "slug": "constantinople",
+  "name": "Constantinople",
+  "wikipedia": "Constantinople",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    330,
+    null
+  ],
+  "date_source": "both",
+  "editions": 122,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Byzantine Constantinople-en.png",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Constantine the Great"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Emperor Constantine the Great",
+        "place:within borders in 330",
+        "place:near capital Constantinople",
+        "wikidata:country",
+        "infobox:part_of",
+        "infobox:cultures",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

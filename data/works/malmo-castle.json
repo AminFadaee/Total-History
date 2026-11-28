@@ -1,0 +1,54 @@
+{
+  "id": "Q1810918",
+  "slug": "malmo-castle",
+  "name": "Malmö Castle",
+  "wikipedia": "Malmö Castle",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1434,
+    1537
+  ],
+  "date_source": "both",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Malmöhus slott 2022.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q5965758",
+        "name": "Erik Lundberg"
+      },
+      {
+        "id": "Q6191290",
+        "name": "Carl-Axel Stoltz"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q157789",
+        "name": "Frederick I of Denmark"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q62623",
+      "name": "Kalmar Union",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Frederick I of Denmark",
+        "place:within borders in 1434"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

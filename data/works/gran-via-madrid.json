@@ -1,0 +1,49 @@
+{
+  "id": "Q1324163",
+  "slug": "gran-via-madrid",
+  "name": "Gran Vía",
+  "wikipedia": "Gran Vía, Madrid",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1924,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 27,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Gran Vía (Madrid) 1.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q29",
+      "name": "Kingdom of Spain",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1924",
+        "place:near capital Madrid",
+        "wikidata:country",
+        "infobox:location"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q80702",
+      "name": "Spanish Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1924",
+        "place:near capital Madrid"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

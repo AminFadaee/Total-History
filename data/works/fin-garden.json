@@ -1,0 +1,53 @@
+{
+  "id": "Q1415856",
+  "slug": "fin-garden",
+  "name": "Fin Garden",
+  "wikipedia": "Fin Garden",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1600,
+    1700
+  ],
+  "date_source": "",
+  "editions": 32,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bagh-e-fin kashan.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q171349",
+        "name": "Abbas the Great"
+      },
+      {
+        "id": "Q355327",
+        "name": "Safi of Persia"
+      },
+      {
+        "id": "Q175299",
+        "name": "Fath-Ali Shah Qajar"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q18234383",
+      "name": "Safavid Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Abbas the Great",
+        "figure:commissioned by:Safi of Persia",
+        "place:within borders in 1600",
+        "style-name:Safavid architecture; Zand architecture; Qajar architecture"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

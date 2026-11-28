@@ -1,0 +1,40 @@
+{
+  "id": "Q2942888",
+  "slug": "holy-trinity-cathedral-chernihiv",
+  "name": "Holy Trinity Cathedral",
+  "wikipedia": "Holy Trinity Cathedral, Chernihiv",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1679,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 8,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Chernigov Holy Trinity Cathedral.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founder": "Ivan Mazepa",
+    "architect": "Ivan Baptista, Lazar Baranovych"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q212439",
+      "name": "Cossack Hetmanate",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founder:Ivan Mazepa"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

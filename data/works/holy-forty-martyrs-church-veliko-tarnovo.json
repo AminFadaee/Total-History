@@ -1,0 +1,39 @@
+{
+  "id": "Q2654627",
+  "slug": "holy-forty-martyrs-church-veliko-tarnovo",
+  "name": "Holy Forty Martyrs Church",
+  "wikipedia": "Holy Forty Martyrs Church, Veliko Tarnovo",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1230,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "SS.Forty Martyrs Church (Veliko Tarnovo) E3.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q420759",
+      "name": "Second Bulgarian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1230",
+        "place:near capital Veliko Tarnovo",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

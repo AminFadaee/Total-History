@@ -1,0 +1,41 @@
+{
+  "id": "Q1144279",
+  "slug": "shore-temple",
+  "name": "Shore Temple",
+  "wikipedia": "Shore Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    732,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 20,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Mamallapuram.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "creator": "Narasimhavarman II, Pallava dynasty"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q466803",
+      "name": "Late Pallava Empire",
+      "claim": "made by",
+      "evidence": [
+        "infobox:creator",
+        "place:within borders in 732",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

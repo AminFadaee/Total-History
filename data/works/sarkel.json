@@ -1,0 +1,49 @@
+{
+  "id": "Q1068190",
+  "slug": "sarkel",
+  "name": "Sarkel",
+  "wikipedia": "Sarkel",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    830,
+    null
+  ],
+  "date_source": "both",
+  "editions": 29,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Sarkel.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Khazars, Byzantine Empire"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q173282",
+      "name": "Khazaria",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder",
+        "place:within borders in 830",
+        "mutual"
+      ],
+      "nested": true,
+      "rank": 1
+    }
+  ]
+}

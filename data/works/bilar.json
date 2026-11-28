@@ -1,0 +1,37 @@
+{
+  "id": "Q2603563",
+  "slug": "bilar",
+  "name": "Bilär",
+  "wikipedia": "Bilär",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    901,
+    1000
+  ],
+  "date_source": "infobox",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bilyar gorodizshe - panorama.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q185488",
+      "name": "Volga Bulgaria",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 901",
+        "place:near capital Bilär",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

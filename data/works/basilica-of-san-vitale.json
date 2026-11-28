@@ -1,0 +1,38 @@
+{
+  "id": "Q721817",
+  "slug": "basilica-of-san-vitale",
+  "name": "Basilica of San Vitale",
+  "wikipedia": "Basilica of San Vitale",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    501,
+    547
+  ],
+  "date_source": "wikidata",
+  "editions": 48,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Basilica of San Vitale.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q583038",
+      "name": "Ostrogothic Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 501",
+        "place:near capital Ravenna"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

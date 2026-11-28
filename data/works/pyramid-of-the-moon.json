@@ -1,0 +1,38 @@
+{
+  "id": "Q29240",
+  "slug": "pyramid-of-the-moon",
+  "name": "Pyramid of the Moon",
+  "wikipedia": "Pyramid of the Moon",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "structure"
+  ],
+  "years": [
+    450,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Pirámide de la Luna, 2020.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q172613",
+      "name": "Teotihuacan",
+      "claim": "weak",
+      "evidence": [
+        "infobox:part_of",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

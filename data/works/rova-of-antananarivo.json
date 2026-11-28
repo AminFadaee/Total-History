@@ -1,0 +1,46 @@
+{
+  "id": "Q1290337",
+  "slug": "rova-of-antananarivo",
+  "name": "Rova of Antananarivo",
+  "wikipedia": "Rova of Antananarivo",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1610,
+    1625
+  ],
+  "date_source": "infobox",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Palais royal Rova Manjakamiadana 2.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q3160968",
+        "name": "James Cameron"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1071439",
+      "name": "Merina Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Antananarivo",
+        "infobox:occupants",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

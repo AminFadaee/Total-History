@@ -1,0 +1,42 @@
+{
+  "id": "Q216243",
+  "slug": "nalanda-mahavihara",
+  "name": "Nalanda Mahavihara",
+  "wikipedia": "Nalanda mahavihara",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    427,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 71,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Nalanda The Great Stupa.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "King Kumaragupta I"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q11774",
+      "name": "Gupta Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Kumaragupta I",
+        "place:within borders in 427",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

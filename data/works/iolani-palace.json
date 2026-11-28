@@ -1,0 +1,41 @@
+{
+  "id": "Q423525",
+  "slug": "iolani-palace",
+  "name": "ʻIolani Palace",
+  "wikipedia": "ʻIolani Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1845,
+    1879
+  ],
+  "date_source": "both",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Iolani Palace (51872681413).jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Thomas J. Baker, Charles J. Wall, Isaac Moore"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q156418",
+      "name": "Kingdom of Hawaï'i",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1845",
+        "place:near capital Waikīkī",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

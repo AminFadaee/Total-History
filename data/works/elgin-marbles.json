@@ -1,0 +1,45 @@
+{
+  "id": "Q606662",
+  "slug": "elgin-marbles",
+  "name": "Elgin Marbles",
+  "wikipedia": "Elgin Marbles",
+  "kinds": [
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    -438,
+    null
+  ],
+  "date_source": "both",
+  "editions": 46,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": true,
+  "notable": true,
+  "image": "Elgin Marbles British Museum.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q177302",
+        "name": "Phidias"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Phidias"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q844930",
+      "name": "Classical Athens",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Athens"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

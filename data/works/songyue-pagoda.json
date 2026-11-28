@@ -1,0 +1,39 @@
+{
+  "id": "Q2046262",
+  "slug": "songyue-pagoda",
+  "name": "Songyue Pagoda",
+  "wikipedia": "Songyue Pagoda",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    523,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Pagoda of Songyue Temple, 2015-09-25 20.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q875305",
+      "name": "Northern Wei",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 523",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "Q1427503",
+  "slug": "golden-gate-kyiv",
+  "name": "Golden Gate",
+  "wikipedia": "Golden Gate, Kyiv",
+  "kinds": [
+    "fortification",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1017,
+    1024
+  ],
+  "date_source": "both",
+  "editions": 38,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Golden Gate Kiev 2018 G1.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1108445",
+      "name": "Kievan Rus'",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1017",
+        "place:near capital Kyiv",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

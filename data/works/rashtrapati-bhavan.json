@@ -1,0 +1,58 @@
+{
+  "id": "Q677555",
+  "slug": "rashtrapati-bhavan",
+  "name": "Rashtrapati Bhavan",
+  "wikipedia": "Rashtrapati Bhavan",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1912,
+    1929
+  ],
+  "date_source": "both",
+  "editions": 50,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Rashtrapati Bhavan, New Delhi (29473872940).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q378157",
+        "name": "Edwin Lutyens"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q335903",
+        "name": "Charles Hardinge, 1st Baron Hardinge of Penshurst"
+      }
+    ],
+    "main building contractor": [
+      {
+        "id": "Q335903",
+        "name": "Charles Hardinge, 1st Baron Hardinge of Penshurst"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Herbert Baker"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q129286",
+      "name": "British Raj",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1912",
+        "place:near capital New Delhi"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

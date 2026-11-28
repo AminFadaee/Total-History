@@ -1,0 +1,39 @@
+{
+  "id": "Q2942824",
+  "slug": "siguenza-cathedral",
+  "name": "Sigüenza Cathedral",
+  "wikipedia": "Sigüenza Cathedral",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1144,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 20,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Sigüenza Cathedral 2022 - west façade.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q179293",
+      "name": "Kingdom of Castile",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1144"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

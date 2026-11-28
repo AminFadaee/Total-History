@@ -1,0 +1,38 @@
+{
+  "id": "Q1514860",
+  "slug": "romanian-patriarchal-cathedral",
+  "name": "Romanian Patriarchal Cathedral",
+  "wikipedia": "Romanian Patriarchal Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1658,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Catedrala Patriarhală, București (2023) - IMG 02.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q171393",
+      "name": "Principality of Wallachia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1658",
+        "place:near capital Bucharest"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

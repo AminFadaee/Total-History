@@ -1,0 +1,48 @@
+{
+  "id": "Q1430119",
+  "slug": "mosque-madrasa-of-sultan-hasan",
+  "name": "Mosque-Madrassa of Sultan Hassan",
+  "wikipedia": "Mosque-Madrasa of Sultan Hasan",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1363,
+    1363
+  ],
+  "date_source": "wikidata",
+  "editions": 28,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "مسجدى الرفاعى والسلطان القاهرة.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q288557",
+        "name": "An-Nàssir Hàssan"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Sultan an-Nasir Hassan"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q282428",
+      "name": "Mamluk Sultanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1363",
+        "place:near capital Cairo",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

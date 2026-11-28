@@ -1,0 +1,53 @@
+{
+  "id": "Q167605",
+  "slug": "the-milkmaid-vermeer",
+  "name": "The Milkmaid",
+  "wikipedia": "The Milkmaid (Vermeer)",
+  "kinds": [
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    1657,
+    1658
+  ],
+  "date_source": "both",
+  "editions": 43,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Johannes Vermeer - Het melkmeisje - Google Art Project.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q41264",
+        "name": "Johannes Vermeer"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q2615527",
+        "name": "Pieter van Ruijven"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Johannes Vermeer"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q170072",
+      "name": "Dutch Republic",
+      "claim": "made by",
+      "evidence": [
+        "figure:creator:Johannes Vermeer",
+        "place:within borders in 1657",
+        "place:near capital The Hague"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

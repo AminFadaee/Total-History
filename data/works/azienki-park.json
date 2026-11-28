@@ -1,0 +1,35 @@
+{
+  "id": "Q345279",
+  "slug": "azienki-park",
+  "name": "Łazienki Park",
+  "wikipedia": "Łazienki Park",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1918,
+    null
+  ],
+  "date_source": "both",
+  "editions": 26,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Warszawa - Pałac Łazienkowski (13).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q207272",
+      "name": "Second Polish Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Warsaw"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

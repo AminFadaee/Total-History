@@ -1,0 +1,52 @@
+{
+  "id": "Q2088381",
+  "slug": "notre-dame-d-afrique",
+  "name": "Basilica of Notre-Dame-d'Afrique",
+  "wikipedia": "Notre-Dame d'Afrique",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1872,
+    1872
+  ],
+  "date_source": "wikidata",
+  "editions": 24,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Notre Dame d'Afrique 2010.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q15969730",
+        "name": "Jean-Eugène Fromageau"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q586063",
+        "name": "Antoine-Adolphe Dupuch"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Jean-Eugène Fromageau"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q218272",
+      "name": "French Algeria",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Algiers"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

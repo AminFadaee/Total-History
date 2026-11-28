@@ -1,0 +1,46 @@
+{
+  "id": "Q47476",
+  "slug": "alhambra",
+  "name": "Alhambra",
+  "wikipedia": "Alhambra",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1239,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 91,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Alhambra detail.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q238445",
+        "name": "Emirate of Granada"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q238445",
+      "name": "Emirate of Granada",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:commissioned by",
+        "place:near capital Granada",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

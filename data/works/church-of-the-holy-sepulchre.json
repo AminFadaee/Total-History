@@ -1,0 +1,41 @@
+{
+  "id": "Q187702",
+  "slug": "church-of-the-holy-sepulchre",
+  "name": "Church of the Holy Sepulchre",
+  "wikipedia": "Church of the Holy Sepulchre",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    335,
+    335
+  ],
+  "date_source": "wikidata",
+  "editions": 74,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "The Church of the Holy Sepulchre-Jerusalem.JPG",
+  "makers": {},
+  "infobox_makers": {
+    "founder": "Helena, mother of Constantine I",
+    "architect": "Nikolaos Ch. Komnenos"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 335",
+        "style-name:Early Christian architecture; Romanesque architecture; Gothic architecture"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

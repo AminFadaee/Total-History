@@ -1,0 +1,46 @@
+{
+  "id": "Q321242",
+  "slug": "osaka-castle",
+  "name": "Osaka Castle",
+  "wikipedia": "Osaka Castle",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1583,
+    null
+  ],
+  "date_source": "both",
+  "editions": 47,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Osaka Castle 02bs3200.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q187550",
+        "name": "Toyotomi Hideyoshi"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Toyotomi Hideyoshi"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q204023",
+      "name": "Warring States Japan",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Toyotomi Hideyoshi",
+        "place:within borders in 1583"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

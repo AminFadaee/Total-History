@@ -1,0 +1,47 @@
+{
+  "id": "Q42798",
+  "slug": "borobudur",
+  "name": "Borobudur Temple",
+  "wikipedia": "Borobudur",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    801,
+    900
+  ],
+  "date_source": "both",
+  "editions": 89,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": true,
+  "notable": true,
+  "image": "Borobudur-Nothwest-view.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q3610838",
+        "name": "Gunadharma"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Gunadharma"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q402580",
+      "name": "Mataram Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 801"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

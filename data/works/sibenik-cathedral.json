@@ -1,0 +1,46 @@
+{
+  "id": "Q391973",
+  "slug": "sibenik-cathedral",
+  "name": "Šibenik Cathedral",
+  "wikipedia": "Šibenik Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1431,
+    1536
+  ],
+  "date_source": "wikidata",
+  "editions": 39,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "HR-Sibenik-Kathedrale-01.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q510203",
+        "name": "Giorgio da Sebenico"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Juraj DalmatinacNikola FirentinacLorenzo Pincino"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q4948",
+      "name": "Republic of Venice",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1431"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

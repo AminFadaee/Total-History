@@ -1,0 +1,35 @@
+{
+  "id": "Q1874533",
+  "slug": "canggal-inscription",
+  "name": "Canggal inscription",
+  "wikipedia": "Canggal inscription",
+  "kinds": [
+    "artifact"
+  ],
+  "years": [
+    732,
+    null
+  ],
+  "date_source": "both",
+  "editions": 10,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Canggal inscription.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1469742",
+      "name": "Sunda Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 732"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

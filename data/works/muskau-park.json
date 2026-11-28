@@ -1,0 +1,35 @@
+{
+  "id": "Q156308",
+  "slug": "muskau-park",
+  "name": "Muskau Park",
+  "wikipedia": "Muskau Park",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1815,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 43,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "1024 2012-1-sept-5088.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q151624",
+      "name": "German Confederation",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1815"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

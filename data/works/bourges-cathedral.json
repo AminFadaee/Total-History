@@ -1,0 +1,56 @@
+{
+  "id": "Q207985",
+  "slug": "bourges-cathedral",
+  "name": "Bourges Cathedral",
+  "wikipedia": "Bourges Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1195,
+    1230
+  ],
+  "date_source": "wikidata",
+  "editions": 50,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bourges-Kathedrale-110-2008-gje.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2853539",
+        "name": "Antoine-Nicolas Bailly"
+      },
+      {
+        "id": "Q47011188",
+        "name": "Colin Biard"
+      },
+      {
+        "id": "Q3370673",
+        "name": "Paul Boeswillwald"
+      },
+      {
+        "id": "Q15967049",
+        "name": "Guillaume Pelvoysin"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q538677",
+      "name": "Angevin Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1195"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

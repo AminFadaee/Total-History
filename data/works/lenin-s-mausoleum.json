@@ -1,0 +1,49 @@
+{
+  "id": "Q191414",
+  "slug": "lenin-s-mausoleum",
+  "name": "Lenin's Mausoleum",
+  "wikipedia": "Lenin's Mausoleum",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1930,
+    1930
+  ],
+  "date_source": "wikidata",
+  "editions": 61,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "0 234 Roter Platz (Lenin-Mausoleum.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q380282",
+        "name": "Alexey Shchusev"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Alexei Shchusev"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q15180",
+      "name": "Union of Soviet Socialist Republics",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1930",
+        "place:near capital Moscow",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

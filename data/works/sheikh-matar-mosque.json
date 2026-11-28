@@ -1,0 +1,46 @@
+{
+  "id": "Q6993506",
+  "slug": "sheikh-matar-mosque",
+  "name": "Şeyh Muhtar Mosque",
+  "wikipedia": "Sheikh Matar Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1500,
+    1500
+  ],
+  "date_source": "wikidata",
+  "editions": 11,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Minareya Çarling Amed 2010.JPG",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q555994",
+        "name": "Aq Qoyunlu"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q555994",
+      "name": "Aq Qoyunlu",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:commissioned by",
+        "place:within borders in 1500",
+        "place:near capital Diyarbakır"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

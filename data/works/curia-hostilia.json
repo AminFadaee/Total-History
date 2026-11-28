@@ -1,0 +1,40 @@
+{
+  "id": "Q1144512",
+  "slug": "curia-hostilia",
+  "name": "Curia Hostilia",
+  "wikipedia": "Curia Hostilia",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "structure"
+  ],
+  "years": [
+    -700,
+    -601
+  ],
+  "date_source": "infobox",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "RomeViaSacra01.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Tullus Hostilius"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q201038",
+      "name": "Roman Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -700",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

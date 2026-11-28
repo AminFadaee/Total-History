@@ -1,0 +1,96 @@
+{
+  "id": "Q12512",
+  "slug": "st-peter-s-basilica",
+  "name": "St. Peter's Basilica",
+  "wikipedia": "St. Peter's Basilica",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1506,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 131,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q5592",
+        "name": "Michelangelo"
+      },
+      {
+        "id": "Q312365",
+        "name": "Giuliano da Sangallo"
+      },
+      {
+        "id": "Q7793",
+        "name": "Donato Bramante"
+      },
+      {
+        "id": "Q5597",
+        "name": "Raphael"
+      },
+      {
+        "id": "Q5585",
+        "name": "Giovanni Giocondo"
+      },
+      {
+        "id": "Q357276",
+        "name": "Antonio da Sangallo the Younger"
+      },
+      {
+        "id": "Q177213",
+        "name": "Baldassare Peruzzi"
+      },
+      {
+        "id": "Q325930",
+        "name": "Bernardo Rossellino"
+      },
+      {
+        "id": "Q175566",
+        "name": "Giacomo della Porta"
+      },
+      {
+        "id": "Q297565",
+        "name": "Giacomo Barozzi da Vignola"
+      },
+      {
+        "id": "Q736090",
+        "name": "Pirro Ligorio"
+      },
+      {
+        "id": "Q122328",
+        "name": "Carlo Maderno"
+      },
+      {
+        "id": "Q160538",
+        "name": "Gian Lorenzo Bernini"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Bernardo Rossellino, Giuliano da Sangallo, Donato Bramante, Raphael, Giovanni Giocondo, Antonio da Sangallo the Younger, Baldassare Peruzzi, Michelangelo, Domenico Fontana, Giacomo della Porta, Giacomo Barozzi da Vignola, Pirro Ligorio, Carlo Maderno, Gian Lorenzo Bernini, Francesco Borromini"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q170174",
+      "name": "Papal States",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Raphael",
+        "place:within borders in 1506",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

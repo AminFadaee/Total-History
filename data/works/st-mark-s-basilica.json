@@ -1,0 +1,46 @@
+{
+  "id": "Q172988",
+  "slug": "st-mark-s-basilica",
+  "name": "St Mark's Basilica",
+  "wikipedia": "St Mark's Basilica",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    828,
+    836
+  ],
+  "date_source": "wikidata",
+  "editions": 62,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Venice - St. Marc's Basilica 01.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q522675",
+        "name": "Domenico I Contarini"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "patron": "Mark the Evangelist"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q4948",
+      "name": "Republic of Venice",
+      "claim": "weak",
+      "evidence": [
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

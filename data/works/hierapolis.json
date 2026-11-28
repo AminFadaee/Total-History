@@ -1,0 +1,35 @@
+{
+  "id": "Q7428276",
+  "slug": "hierapolis",
+  "name": "Hierapolis",
+  "wikipedia": "Hierapolis",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -200,
+    -101
+  ],
+  "date_source": "infobox",
+  "editions": 53,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "The Roman theatre, built in the 2nd century AD under Hadrian on the ruins of an earlier theatre, later renovated under Septimius Severus, Hierapolis, Turkey - 17033895960.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q93180",
+      "name": "Seleucid Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -200"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

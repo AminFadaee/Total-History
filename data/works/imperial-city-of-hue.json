@@ -1,0 +1,38 @@
+{
+  "id": "Q10769129",
+  "slug": "imperial-city-of-hue",
+  "name": "Imperial City of Hue",
+  "wikipedia": "Imperial City of Huế",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1833,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Citadel Hue.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q6500483",
+      "name": "Nguyễn dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1833",
+        "place:near capital Huế"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

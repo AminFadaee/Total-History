@@ -1,0 +1,49 @@
+{
+  "id": "Q733610",
+  "slug": "erebuni-fortress",
+  "name": "Erebuni Fortress",
+  "wikipedia": "Erebuni Fortress",
+  "kinds": [
+    "archaeological site",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 40,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Erebuni.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q317030",
+        "name": "Argishti I of Urartu"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "King Argishti I"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q185068",
+      "name": "Kingdom of Urartu",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Argishti I of Urartu",
+        "wikidata:country",
+        "infobox:cultures",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

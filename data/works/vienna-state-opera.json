@@ -1,0 +1,51 @@
+{
+  "id": "Q209937",
+  "slug": "vienna-state-opera",
+  "name": "Vienna State Opera house",
+  "wikipedia": "Vienna State Opera",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1869,
+    1869
+  ],
+  "date_source": "wikidata",
+  "editions": 53,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Staatsoper Wien DSC 5273w.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q78968",
+        "name": "August Sicard von Sicardsburg"
+      },
+      {
+        "id": "Q78979",
+        "name": "Eduard van der Nüll"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "August Sicard von SicardsburgEduard van der Nüll",
+    "builder": "Josef Hlávka"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28513",
+      "name": "Austria-Hungary",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1869",
+        "place:near capital Vienna"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

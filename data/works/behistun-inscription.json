@@ -1,0 +1,58 @@
+{
+  "id": "Q180012",
+  "slug": "behistun-inscription",
+  "name": "Behistun inscription",
+  "wikipedia": "Behistun inscription",
+  "kinds": [
+    "inscription",
+    "monument",
+    "relief",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -600,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 68,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "کتیبه داریوش ( بیستون(.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q44387",
+        "name": "Darius I"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q389688",
+      "name": "Achaemenid Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -550",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    },
+    {
+      "id": "Q20437507",
+      "name": "Median Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -600"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

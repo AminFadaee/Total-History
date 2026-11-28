@@ -1,0 +1,57 @@
+{
+  "id": "Q1577652",
+  "slug": "presidential-palace-vilnius",
+  "name": "Presidential Palace of Lithuania",
+  "wikipedia": "Presidential Palace, Vilnius",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1301,
+    1400
+  ],
+  "date_source": "both",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Vilnius presidential palace.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q552476",
+        "name": "Vasily Stasov"
+      },
+      {
+        "id": "Q1808445",
+        "name": "Laurynas Gucevičius"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q1392270",
+        "name": "Mikhail Muravyov-Vilensky"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Vasily Stasov, author of last major reconstruction"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q49683",
+      "name": "Grand Duchy of Lithuania",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1301",
+        "place:near capital Vilnius"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

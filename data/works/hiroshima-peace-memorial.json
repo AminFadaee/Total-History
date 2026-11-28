@@ -1,0 +1,39 @@
+{
+  "id": "Q231140",
+  "slug": "hiroshima-peace-memorial",
+  "name": "Hiroshima Peace Memorial",
+  "wikipedia": "Hiroshima Peace Memorial",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1915,
+    1915
+  ],
+  "date_source": "wikidata",
+  "editions": 68,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Genbaku Dome04-r.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q188712",
+      "name": "Empire of Japan",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1915"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

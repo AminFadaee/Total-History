@@ -1,0 +1,46 @@
+{
+  "id": "Q22720",
+  "slug": "speyer-cathedral",
+  "name": "Speyer Cathedral",
+  "wikipedia": "Speyer Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1030,
+    null
+  ],
+  "date_source": "both",
+  "editions": 55,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Aerial image of the Speyer Cathedral (view from the southwest) (cropped).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q77259",
+        "name": "Otto of Bamberg"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founder": "Conrad II"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12548",
+      "name": "Holy Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1030"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

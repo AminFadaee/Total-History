@@ -1,0 +1,37 @@
+{
+  "id": "Q303756",
+  "slug": "cathedral-of-saint-sophia-novgorod",
+  "name": "Saint Sophia Cathedral",
+  "wikipedia": "Cathedral of Saint Sophia, Novgorod",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1001,
+    1050
+  ],
+  "date_source": "wikidata",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Великий Новгород (50).JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1108445",
+      "name": "Kievan Rus'",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1001"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

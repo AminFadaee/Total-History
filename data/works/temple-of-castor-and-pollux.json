@@ -1,0 +1,41 @@
+{
+  "id": "Q380530",
+  "slug": "temple-of-castor-and-pollux",
+  "name": "Temple of Castor and Pollux",
+  "wikipedia": "Temple of Castor and Pollux",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -495,
+    null
+  ],
+  "date_source": "both",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "RomaForoRomanoTempioCastori.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Roman Republic"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q17167",
+      "name": "Roman Republic",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder",
+        "style-name:Roman civilization"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

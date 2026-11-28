@@ -1,0 +1,41 @@
+{
+  "id": "Q1139728",
+  "slug": "merdeka-palace",
+  "name": "Merdeka Palace",
+  "wikipedia": "Merdeka Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1873,
+    1879
+  ],
+  "date_source": "infobox",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Merdeka Palace Changing Guard 1.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "client": "Governor-General of the Dutch East Indies",
+    "architect": "Jacobus Bartholomeus Drossaers"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q188161",
+      "name": "Dutch East Indies",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1873",
+        "place:near capital Batavia"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

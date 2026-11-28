@@ -1,0 +1,37 @@
+{
+  "id": "Q1255269",
+  "slug": "great-mosque-of-kairouan",
+  "name": "Great Mosque of Kairouan",
+  "wikipedia": "Great Mosque of Kairouan",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    670,
+    null
+  ],
+  "date_source": "both",
+  "editions": 44,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Grande Mosquée de Kairouan, vue d'ensemble.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 670"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "Q132564",
+  "slug": "mycenae",
+  "name": "Mycenae",
+  "wikipedia": "Mycenae",
+  "kinds": [
+    "archaeological site",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 83,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Lions-Gate-Mycenae.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q181264",
+      "name": "Mycenaean Greece",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:cultures",
+        "mutual",
+        "style-name:Mycenaean Greece"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

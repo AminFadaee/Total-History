@@ -1,0 +1,36 @@
+{
+  "id": "Q1552900",
+  "slug": "treasure-of-guarrazar",
+  "name": "Treasure of Guarrazar",
+  "wikipedia": "Treasure of Guarrazar",
+  "kinds": [
+    "artifact"
+  ],
+  "years": [
+    601,
+    700
+  ],
+  "date_source": "infobox",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Tesoro de Guarrazar (M.A.N. Inv. 71207 & 71211) 01a.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q126936",
+      "name": "Visigothic Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 601",
+        "place:near capital Toledo"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "Q211818",
+  "slug": "belvedere-vienna",
+  "name": "Belvedere",
+  "wikipedia": "Belvedere, Vienna",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1723,
+    null
+  ],
+  "date_source": "both",
+  "editions": 61,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wien - Schloss Belvedere, oberes (2).JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q84507",
+        "name": "Johann Lukas von Hildebrandt"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "built_for": "Prince Eugene of Savoy",
+    "architect": "Johann Lukas von Hildebrandt"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q153136",
+      "name": "Habsburg Monarchy",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1723",
+        "place:near capital Vienna"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

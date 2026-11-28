@@ -1,0 +1,42 @@
+{
+  "id": "Q1137533",
+  "slug": "kutubiyya-mosque",
+  "name": "Koutoubia Mosque",
+  "wikipedia": "Kutubiyya Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1147,
+    1195
+  ],
+  "date_source": "wikidata",
+  "editions": 41,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Mosquée de la Koutoubia - marakesh.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Abd al-Mu'min"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q75613",
+      "name": "Almoravid Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founded_by:Abd al-Mu'min",
+        "place:within borders in 1147",
+        "place:near capital Marrakesh",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

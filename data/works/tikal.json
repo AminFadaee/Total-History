@@ -1,0 +1,38 @@
+{
+  "id": "Q181172",
+  "slug": "tikal",
+  "name": "Tikal",
+  "wikipedia": "Tikal",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -400,
+    -301
+  ],
+  "date_source": "infobox",
+  "editions": 69,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Tikal 3.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28567",
+      "name": "Maya civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:cultures",
+        "mutual",
+        "style-name:Maya civilization"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "Q310799",
+  "slug": "al-hira",
+  "name": "Al-Hirah",
+  "wikipedia": "Al-Hira",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    201,
+    300
+  ],
+  "date_source": "infobox",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Kamal-ud-din Bihzad - Construction of the fort of Kharnaq.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q943191",
+      "name": "Lakhmid Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 293",
+        "place:near capital Al-Hira",
+        "infobox:caption",
+        "infobox:built",
+        "infobox:cultures",
+        "infobox:occupants",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

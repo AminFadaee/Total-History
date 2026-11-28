@@ -1,0 +1,47 @@
+{
+  "id": "Q604921",
+  "slug": "palace-of-zarzuela",
+  "name": "Palace of Zarzuela",
+  "wikipedia": "Palace of Zarzuela",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1627,
+    1635
+  ],
+  "date_source": "both",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Palacio de la Zarzuela (Anónimo madrileño, s. XVII).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2613012",
+        "name": "Juan Gómez de Mora"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Juan Gómez de MoraAlonso Carbonel"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q377350",
+      "name": "Iberian Union",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1627",
+        "place:near capital Madrid"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

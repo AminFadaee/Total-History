@@ -1,0 +1,47 @@
+{
+  "id": "Q505617",
+  "slug": "villa-romana-del-casale",
+  "name": "Villa Romana del Casale",
+  "wikipedia": "Villa Romana del Casale",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "structure"
+  ],
+  "years": [
+    301,
+    400
+  ],
+  "date_source": "infobox",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Villa Romana del Casale BW 2025-04-28 11-11-12.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 301"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q42834",
+      "name": "Western Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 395"
+      ],
+      "nested": true,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "Q1303856",
+  "slug": "monreale-cathedral",
+  "name": "Cattedrale di Monreale",
+  "wikipedia": "Monreale Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1172,
+    1267
+  ],
+  "date_source": "wikidata",
+  "editions": 32,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Monreale Cathedral 009 6388.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q188586",
+      "name": "Kingdom of Sicily",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1172",
+        "place:near capital Palermo"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

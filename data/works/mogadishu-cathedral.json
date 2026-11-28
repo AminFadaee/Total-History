@@ -1,0 +1,37 @@
+{
+  "id": "Q962672",
+  "slug": "mogadishu-cathedral",
+  "name": "Mogadishu Cathedral",
+  "wikipedia": "Mogadishu Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1928,
+    1928
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Cattedrale di Mogadiscio.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q926295",
+      "name": "Italian Africa",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1928"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

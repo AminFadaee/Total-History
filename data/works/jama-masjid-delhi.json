@@ -1,0 +1,46 @@
+{
+  "id": "Q233678",
+  "slug": "jama-masjid-delhi",
+  "name": "Jama Masjid, Delhi",
+  "wikipedia": "Jama Masjid, Delhi",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1656,
+    1656
+  ],
+  "date_source": "wikidata",
+  "editions": 58,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Jama Masjid, Delhi.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q83672",
+        "name": "Shah Jahan"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33296",
+      "name": "Mughal Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Shah Jahan",
+        "place:within borders in 1656",
+        "place:near capital Delhi"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

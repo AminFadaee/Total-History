@@ -1,0 +1,48 @@
+{
+  "id": "Q209705",
+  "slug": "roskilde-cathedral",
+  "name": "Roskilde Cathedral",
+  "wikipedia": "Roskilde Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1201,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 48,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Roskilde Cathedral aerial crop.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q313548",
+        "name": "Absalon"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Absalon, Peder Sunesen"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q756617",
+      "name": "Kingdom of Denmark",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Absalon",
+        "place:within borders in 1201",
+        "place:near capital Roskilde"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "Q12506",
+  "slug": "hagia-sophia",
+  "name": "Hagia Sophia",
+  "wikipedia": "Hagia Sophia",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    532,
+    537
+  ],
+  "date_source": "wikidata",
+  "editions": 141,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Hagia Sophia Mars 2013.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q310028",
+        "name": "Isidore of Miletus"
+      },
+      {
+        "id": "Q298226",
+        "name": "Anthemius of Tralles"
+      },
+      {
+        "id": "Q29761",
+        "name": "Trdat the Architect"
+      },
+      {
+        "id": "Q5600",
+        "name": "Mimar Sinan"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q41866",
+        "name": "Justinian I"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Anthemius of Tralles",
+    "founded_by": "Justinian I"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Justinian I",
+        "place:near capital Constantinople",
+        "mutual",
+        "style-name:Byzantine architecture; basilica; Byzantine architecture; Ottoman architecture"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

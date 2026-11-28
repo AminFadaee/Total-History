@@ -1,0 +1,55 @@
+{
+  "id": "Q206101",
+  "slug": "rosenborg-castle",
+  "name": "Rosenborg Castle",
+  "wikipedia": "Rosenborg Castle",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1606,
+    1624
+  ],
+  "date_source": "both",
+  "editions": 38,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Rosenborg Castle Copenhagen 1.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q499669",
+        "name": "Hans van Steenwinckel the Younger"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q153586",
+        "name": "Christian IV of Denmark"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Hans van Steenwinckel the Younger, Bertel Lange",
+    "client": "Christian IV"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q62651",
+      "name": "Denmark-Norway",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Christian IV of Denmark",
+        "place:within borders in 1606",
+        "place:near capital Copenhagen"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

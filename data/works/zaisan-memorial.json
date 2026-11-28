@@ -1,0 +1,40 @@
+{
+  "id": "Q144444",
+  "slug": "zaisan-memorial",
+  "name": "Zaisan Memorial",
+  "wikipedia": "Zaisan Memorial",
+  "kinds": [
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1971,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 11,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Zaisan Memorial in Ulaanbaatar, Mongolia.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "designer": "A. Khishigt"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q212056",
+      "name": "Mongolian People's Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1971",
+        "place:near capital Ulaanbaatar"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

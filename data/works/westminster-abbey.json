@@ -1,0 +1,48 @@
+{
+  "id": "Q5933",
+  "slug": "westminster-abbey",
+  "name": "Westminster Abbey",
+  "wikipedia": "Westminster Abbey",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    959,
+    null
+  ],
+  "date_source": "both",
+  "editions": 86,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Westminster-Abbey.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q179876",
+      "name": "Kingdom of England",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 959",
+        "place:near capital London"
+      ],
+      "nested": false,
+      "rank": 2
+    },
+    {
+      "id": "Q105313",
+      "name": "Kingdom of Wessex",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 927"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

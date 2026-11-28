@@ -1,0 +1,40 @@
+{
+  "id": "Q4155168",
+  "slug": "daxingshan-temple",
+  "name": "Daxingshan Temple",
+  "wikipedia": "Daxingshan Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    266,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 5,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Xingshan Temple.JPG",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Emperor Wu of Jin"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7352",
+      "name": "Jin dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founded_by:Emperor Wu of Jin",
+        "place:near capital Chang'an"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

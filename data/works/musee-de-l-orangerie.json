@@ -1,0 +1,37 @@
+{
+  "id": "Q726781",
+  "slug": "musee-de-l-orangerie",
+  "name": "Musée de l'Orangerie",
+  "wikipedia": "Musée de l'Orangerie",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1852,
+    1927
+  ],
+  "date_source": "both",
+  "editions": 35,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "2011-12-Musee de lorangerie.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q58326",
+      "name": "French Second Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1852",
+        "place:near capital Paris"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "Q3626515",
+  "slug": "raigad-fort",
+  "name": "Raigad Fort",
+  "wikipedia": "Raigad Fort",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1656,
+    1674
+  ],
+  "date_source": "infobox",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Raigad Fort-Rigad.JPG",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Sardar Hiroji Indulkar"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q83618",
+      "name": "Maratha Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Raigad Fort",
+        "wikidata:country",
+        "infobox:controlled_by",
+        "infobox:built"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

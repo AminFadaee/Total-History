@@ -1,0 +1,44 @@
+{
+  "id": "Q3536222",
+  "slug": "chennakeshava-temple-belur",
+  "name": "Chennakesava Temple",
+  "wikipedia": "Chennakeshava Temple, Belur",
+  "kinds": [
+    "building",
+    "inscription",
+    "religious building",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1117,
+    1200
+  ],
+  "date_source": "wikidata",
+  "editions": 22,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Chennakeshava Temple at Belur.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "creator": "Hoysala Vishnuvardhana"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q466581",
+      "name": "Hoysala Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1117",
+        "place:near capital Halebidu",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

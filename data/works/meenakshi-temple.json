@@ -1,0 +1,39 @@
+{
+  "id": "Q1424358",
+  "slug": "meenakshi-temple",
+  "name": "Meenakshi Temple",
+  "wikipedia": "Meenakshi Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1200,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 44,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Meenakshi Temple, Gopuram, Madurai, India.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q844910",
+      "name": "Pandya dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Madurai",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

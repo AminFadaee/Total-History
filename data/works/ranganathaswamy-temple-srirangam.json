@@ -1,0 +1,49 @@
+{
+  "id": "Q2671548",
+  "slug": "ranganathaswamy-temple-srirangam",
+  "name": "Ranganathaswamy Temple, Srirangam",
+  "wikipedia": "Ranganathaswamy Temple, Srirangam",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Srirangam1.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "creator": "Early Cholas, Medieval Cholas, Later Cholas, Pandyas, Hoysala, Vijayanagara Empire"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q844910",
+      "name": "Pandya dynasty",
+      "claim": "made by",
+      "evidence": [
+        "infobox:creator"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q167639",
+      "name": "Vijayanagara Empire",
+      "claim": "made by",
+      "evidence": [
+        "infobox:creator"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

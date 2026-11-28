@@ -1,0 +1,51 @@
+{
+  "id": "Q242741",
+  "slug": "erechtheion",
+  "name": "Erechtheion",
+  "wikipedia": "Erechtheion",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -421,
+    -406
+  ],
+  "date_source": "both",
+  "editions": 49,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Erechtheion Acropolis Athens.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q347153",
+        "name": "Mnesikles"
+      },
+      {
+        "id": "Q177302",
+        "name": "Phidias"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Possibly Mnesikles"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q844930",
+      "name": "Classical Athens",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Athens"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

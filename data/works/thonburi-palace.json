@@ -1,0 +1,38 @@
+{
+  "id": "Q3890749",
+  "slug": "thonburi-palace",
+  "name": "Phra Racha Wang Derm",
+  "wikipedia": "Thonburi Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1768,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 4,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "(2023) พระราชวังเดิม เขตบางกอกใหญ่ กรุงเทพมหานคร (3).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1115291",
+      "name": "Thonburi Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Thonburi",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

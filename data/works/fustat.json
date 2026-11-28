@@ -1,0 +1,39 @@
+{
+  "id": "Q839456",
+  "slug": "fustat",
+  "name": "El-Fustat",
+  "wikipedia": "Fustat",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    641,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 41,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Fostat-329.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founder": "'Amr ibn al-'As"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12490507",
+      "name": "Rashidun Caliphate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 641",
+        "infobox:subdivision_type1",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

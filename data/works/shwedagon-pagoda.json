@@ -1,0 +1,45 @@
+{
+  "id": "Q464535",
+  "slug": "shwedagon-pagoda",
+  "name": "Shwedagon Pagoda",
+  "wikipedia": "Shwedagon Pagoda",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1775,
+    1775
+  ],
+  "date_source": "",
+  "editions": 53,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Yangon - Shwedagon Pagoda 03.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1395046",
+        "name": "Hsinbyushin"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1062422",
+      "name": "Konbaung Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Hsinbyushin",
+        "place:within borders in 1775"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

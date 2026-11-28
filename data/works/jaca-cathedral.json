@@ -1,0 +1,37 @@
+{
+  "id": "Q2410105",
+  "slug": "jaca-cathedral",
+  "name": "Cathedral of Jaca",
+  "wikipedia": "Jaca Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1001,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 22,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Jaca, Catedral de San Pedro-PM 32162.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q199442",
+      "name": "Kingdom of Aragon",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Jaca City"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

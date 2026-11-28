@@ -1,0 +1,43 @@
+{
+  "id": "Q593115",
+  "slug": "great-mosque-of-samarra",
+  "name": "Great Mosque of Samarra",
+  "wikipedia": "Great Mosque of Samarra",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    848,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 42,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Samara spiralovity minaret rijen1973.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Al-Mutawakkil"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12536",
+      "name": "Abbasid Caliphate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 848",
+        "place:near capital Samarra",
+        "mutual",
+        "style-name:Abbasid architecture"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

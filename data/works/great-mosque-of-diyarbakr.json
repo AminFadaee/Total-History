@@ -1,0 +1,37 @@
+{
+  "id": "Q3675546",
+  "slug": "great-mosque-of-diyarbakr",
+  "name": "Great Mosque of Diyarbakır",
+  "wikipedia": "Great Mosque of Diyarbakır",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1091,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Great Mosque, Diyarbakir.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q3708094",
+      "name": "Great Seljuk Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1091"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

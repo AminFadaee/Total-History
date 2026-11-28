@@ -1,0 +1,37 @@
+{
+  "id": "Q1583181",
+  "slug": "sigeion",
+  "name": "Sigeion",
+  "wikipedia": "Sigeion",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -700,
+    -601
+  ],
+  "date_source": "infobox",
+  "editions": 9,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Troade-sigeo.svg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Colonists from Mytilene"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q22647",
+      "name": "Troy",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Troy"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

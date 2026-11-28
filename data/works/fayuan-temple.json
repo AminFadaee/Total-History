@@ -1,0 +1,37 @@
+{
+  "id": "Q1399104",
+  "slug": "fayuan-temple",
+  "name": "Fayuan Temple",
+  "wikipedia": "Fayuan Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    645,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Fa yuan temple02.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q9683",
+      "name": "Tang Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 645"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

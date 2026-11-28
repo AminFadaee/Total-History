@@ -1,0 +1,44 @@
+{
+  "id": "Q205136",
+  "slug": "santiago-de-compostela-cathedral",
+  "name": "Cathedral of Santiago de Compostela",
+  "wikipedia": "Santiago de Compostela Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    801,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 65,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Santiago cathedral 2021.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q3395095",
+        "name": "Fernando de Casas Novoa"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q231392",
+      "name": "Kingdom of Asturias",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 801"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "Q1268562",
+  "slug": "kailasa-temple-ellora",
+  "name": "Kailasa Temple, Ellora",
+  "wikipedia": "Kailasa Temple, Ellora",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    773,
+    800
+  ],
+  "date_source": "wikidata",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ellora Cave 16 si0308.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "creator": "Krishna I , Rashtrakuta Empire"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q856691",
+      "name": "Rashtrakuta Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "infobox:creator",
+        "place:within borders in 773",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

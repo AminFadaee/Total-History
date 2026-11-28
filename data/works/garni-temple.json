@@ -1,0 +1,41 @@
+{
+  "id": "Q684072",
+  "slug": "garni-temple",
+  "name": "Garni Temple",
+  "wikipedia": "Garni Temple",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 42,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ancient temple in Garni.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Alexander Sahinian"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q208404",
+      "name": "Kingdom of Armenia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1",
+        "place:near capital Dvin"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "Q17155",
+  "slug": "barcelona-cathedral",
+  "name": "Cathedral of the Holy Cross and Saint Eulalia",
+  "wikipedia": "Barcelona Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1298,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 42,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Barcelona Cathedral Saint Eulalia.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q9010585",
+        "name": "Jaume Fabre"
+      },
+      {
+        "id": "Q20107734",
+        "name": "Bertran Riquer"
+      },
+      {
+        "id": "Q11680209",
+        "name": "Bernat Roca"
+      },
+      {
+        "id": "Q8204714",
+        "name": "Arnau Bargués"
+      },
+      {
+        "id": "Q20108248",
+        "name": "Jaume Solà"
+      },
+      {
+        "id": "Q8243142",
+        "name": "Bartolomé Gual"
+      },
+      {
+        "id": "Q8199336",
+        "name": "Andreu Escuder"
+      },
+      {
+        "id": "Q9013290",
+        "name": "Josep Oriol Mestres i Esplugas"
+      },
+      {
+        "id": "Q892611",
+        "name": "August Font i Carreras"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Jaume Fabre"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q204920",
+      "name": "Crown of Aragon",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1298",
+        "place:near capital Barcelona"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

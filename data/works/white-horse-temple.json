@@ -1,0 +1,39 @@
+{
+  "id": "Q1264618",
+  "slug": "white-horse-temple",
+  "name": "White Horse Temple",
+  "wikipedia": "White Horse Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    68,
+    68
+  ],
+  "date_source": "wikidata",
+  "editions": 29,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "27467-Luoyang (49085730123).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7209",
+      "name": "Han Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 68",
+        "place:near capital Luoyang",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

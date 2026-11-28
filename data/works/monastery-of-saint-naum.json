@@ -1,0 +1,52 @@
+{
+  "id": "Q164216",
+  "slug": "monastery-of-saint-naum",
+  "name": "Monastery of Saint Naum",
+  "wikipedia": "Monastery of Saint Naum",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    905,
+    null
+  ],
+  "date_source": "both",
+  "editions": 28,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Svetinaum.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founder": "Saint Naum"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "style-name:Byzantine architecture; Byzantine Empire"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q203817",
+      "name": "First Bulgarian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 905",
+        "place:near capital Ohrid",
+        "mutual"
+      ],
+      "nested": true,
+      "rank": 2
+    }
+  ]
+}

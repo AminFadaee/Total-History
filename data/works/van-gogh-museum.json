@@ -1,0 +1,58 @@
+{
+  "id": "Q224124",
+  "slug": "van-gogh-museum",
+  "name": "Van Gogh Museum",
+  "wikipedia": "Van Gogh Museum",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1973,
+    1973
+  ],
+  "date_source": "wikidata",
+  "editions": 61,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Van Gogh Museum.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q160435",
+        "name": "Gerrit Rietveld"
+      },
+      {
+        "id": "Q358502",
+        "name": "Kisho Kurokawa"
+      },
+      {
+        "id": "Q29109825",
+        "name": "Rietveld, Van Dillen & Van Tricht"
+      },
+      {
+        "id": "Q1982791",
+        "name": "Hans van Heeswijk"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q55",
+      "name": "Netherlands",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1973",
+        "place:near capital Amsterdam",
+        "wikidata:country",
+        "infobox:location"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

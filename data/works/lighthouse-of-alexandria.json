@@ -1,0 +1,51 @@
+{
+  "id": "Q43244",
+  "slug": "lighthouse-of-alexandria",
+  "name": "Lighthouse of Alexandria",
+  "wikipedia": "Lighthouse of Alexandria",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    -279,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 94,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Lighthouse - Thiersch.png",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q445793",
+        "name": "Sostratus of Cnidus"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q168261",
+        "name": "Ptolemy I Soter"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2320005",
+      "name": "Ptolemaic Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -279",
+        "place:near capital Alexandria",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

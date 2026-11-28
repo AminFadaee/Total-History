@@ -1,0 +1,49 @@
+{
+  "id": "Q1706629",
+  "slug": "stalin-monument-prague",
+  "name": "Stalin Monument",
+  "wikipedia": "Stalin Monument (Prague)",
+  "kinds": [
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1955,
+    1955
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Letna-park. Európa legnagyobb, 30 méteres Sztálin szobra volt (állt 1962-ig). Ma egy 25 méteres, működő metronóm van a helyén. Fortepan 7365 (cropped).jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q2031751",
+        "name": "Otakar Švec"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Otakar Švec"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33946",
+      "name": "Czechoslovakia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1955",
+        "place:near capital Prague",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

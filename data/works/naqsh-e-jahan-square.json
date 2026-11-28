@@ -1,0 +1,46 @@
+{
+  "id": "Q4519",
+  "slug": "naqsh-e-jahan-square",
+  "name": "Naqsh-e Jahan Square",
+  "wikipedia": "Naqsh-e Jahan Square",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1591,
+    1602
+  ],
+  "date_source": "wikidata",
+  "editions": 65,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Naghshe Jahan Square Isfahan modified2.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q171349",
+        "name": "Abbas the Great"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q18234383",
+      "name": "Safavid Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Abbas the Great",
+        "place:within borders in 1591",
+        "place:near capital Isfahan",
+        "mutual",
+        "style-name:Safavid architecture"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

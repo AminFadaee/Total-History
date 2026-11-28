@@ -1,0 +1,40 @@
+{
+  "id": "Q309484",
+  "slug": "al-askari-shrine",
+  "name": "Al-Askari Shrine",
+  "wikipedia": "Al-Askari Shrine",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    945,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 38,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Samarra - Oct 2018 01.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12536",
+      "name": "Abbasid Caliphate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 945",
+        "place:near capital Samarra"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

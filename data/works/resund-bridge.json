@@ -1,0 +1,66 @@
+{
+  "id": "Q297871",
+  "slug": "resund-bridge",
+  "name": "Øresund Bridge",
+  "wikipedia": "Øresund Bridge",
+  "kinds": [
+    "bridge",
+    "structure"
+  ],
+  "years": [
+    1995,
+    2000
+  ],
+  "date_source": "both",
+  "editions": 70,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Øresund Bridge from the air in September 2015.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1229307",
+        "name": "Dissing+Weitling"
+      },
+      {
+        "id": "Q136447947",
+        "name": "Georg Rotne"
+      }
+    ],
+    "main building contractor": [
+      {
+        "id": "Q136542",
+        "name": "Hochtief"
+      },
+      {
+        "id": "Q1537811",
+        "name": "Skanska"
+      },
+      {
+        "id": "Q12325556",
+        "name": "MT Højgaard"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Jørgen Nissen, Klaus Falbe Hansen, Niels Gimsing and Georg Rotne",
+    "builder": "Hochtief, Skanska, Højgaard & Schultz and Monberg & Thorsen"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q34",
+      "name": "Kingdom of Sweden",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1995",
+        "wikidata:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

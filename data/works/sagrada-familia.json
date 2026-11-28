@@ -1,0 +1,60 @@
+{
+  "id": "Q48435",
+  "slug": "sagrada-familia",
+  "name": "Basilica and Expiatory Church of the Holy Family",
+  "wikipedia": "Sagrada Família",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1882,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 104,
+  "vital_level": 4,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "SF maig 2026.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q2242694",
+        "name": "Francisco de Paula del Villar y Lozano"
+      }
+    ],
+    "architect": [
+      {
+        "id": "Q25328",
+        "name": "Antoni Gaudí"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q140170318",
+        "name": "Q140170318"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Antoni Gaudí and Francisco de Paula del Villar y Lozano"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q29",
+      "name": "Kingdom of Spain",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Antoni Gaudí",
+        "place:within borders in 1882",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

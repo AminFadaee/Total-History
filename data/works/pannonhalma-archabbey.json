@@ -1,0 +1,37 @@
+{
+  "id": "Q936285",
+  "slug": "pannonhalma-archabbey",
+  "name": "Pannonhalma Archabbey",
+  "wikipedia": "Pannonhalma Archabbey",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    901,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 39,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Pannonhalma - Bencés apátság.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2899771",
+      "name": "Principality of Hungary",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 901"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "Q542070",
+  "slug": "san-pietro-in-vincoli",
+  "name": "San Pietro in Vincoli",
+  "wikipedia": "San Pietro in Vincoli",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    401,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 41,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "San Pietro in Vincoli - Roma, facciata.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Giuliano da Sangallo"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q42834",
+      "name": "Western Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 401",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

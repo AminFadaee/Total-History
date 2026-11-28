@@ -1,0 +1,53 @@
+{
+  "id": "Q151330",
+  "slug": "sanssouci",
+  "name": "Sanssouci Palace",
+  "wikipedia": "Sanssouci",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1745,
+    1747
+  ],
+  "date_source": "both",
+  "editions": 51,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": ".00 2522 Schloss Sanssouci in Potsdam.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q65901",
+        "name": "Georg Wenzeslaus von Knobelsdorff"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q33550",
+        "name": "Frederick II of Prussia"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "client": "Frederick the Great",
+    "architect": "Georg Wenzeslaus von Knobelsdorff"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q38872",
+      "name": "Prussia",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Frederick II of Prussia"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

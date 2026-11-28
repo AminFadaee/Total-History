@@ -1,0 +1,37 @@
+{
+  "id": "Q1018648",
+  "slug": "byrsa",
+  "name": "Byrsa",
+  "wikipedia": "Byrsa",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Punic Ruins, Carthage.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2429397",
+      "name": "Carthage",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "mutual",
+        "style-name:Ancient Carthage"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

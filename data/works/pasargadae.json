@@ -1,0 +1,41 @@
+{
+  "id": "Q230025",
+  "slug": "pasargadae",
+  "name": "Pasargadae",
+  "wikipedia": "Pasargadae",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -600,
+    -501
+  ],
+  "date_source": "infobox",
+  "editions": 65,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Pasargadae, Marv Dasht, near Shiraz - 4-8-2013.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Cyrus the Great"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q389688",
+      "name": "Achaemenid Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Cyrus the Great",
+        "place:within borders in -550",
+        "place:near capital Pasargadae",
+        "infobox:epochs",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

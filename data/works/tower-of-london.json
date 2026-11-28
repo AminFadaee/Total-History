@@ -1,0 +1,44 @@
+{
+  "id": "Q62378",
+  "slug": "tower-of-london",
+  "name": "Tower of London",
+  "wikipedia": "Tower of London",
+  "kinds": [
+    "archaeological site",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 86,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Tower of London viewed from the River Thames.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q37594",
+        "name": "William the Conqueror"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q179876",
+      "name": "Kingdom of England",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:William the Conqueror"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

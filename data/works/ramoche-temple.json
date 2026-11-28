@@ -1,0 +1,38 @@
+{
+  "id": "Q1853679",
+  "slug": "ramoche-temple",
+  "name": "Ramoche Temple",
+  "wikipedia": "Ramoche Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    650,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ramoche-Tempel Schuh 2007.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2431480",
+      "name": "Tibetan Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 650",
+        "place:near capital Lhasa"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "Q194504",
+  "slug": "church-of-the-nativity",
+  "name": "Church of the Nativity",
+  "wikipedia": "Church of the Nativity",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    327,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 61,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Church of the Nativity (7703592746).jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q8413",
+        "name": "Constantine the Great"
+      },
+      {
+        "id": "Q170164",
+        "name": "Helena Augusta"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Constantine the Great",
+        "figure:commissioned by:Helena Augusta",
+        "place:within borders in 327",
+        "style-name:Early Christian architecture; Romanesque architecture"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

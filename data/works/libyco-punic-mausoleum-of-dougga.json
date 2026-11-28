@@ -1,0 +1,93 @@
+{
+  "id": "Q1146714",
+  "slug": "libyco-punic-mausoleum-of-dougga",
+  "name": "Libyco-Punic Mausoleum of Dougga",
+  "wikipedia": "Libyco-Punic Mausoleum of Dougga",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -200,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 13,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "TUNISIA DOUGGA MAUSOLEE LIBYCO PUNIQUE 001.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q794929",
+        "name": "Atban"
+      },
+      {
+        "id": "Q423606",
+        "name": "Abdarisch"
+      },
+      {
+        "id": "Q203495",
+        "name": "Zimer"
+      },
+      {
+        "id": "Q1888558",
+        "name": "Managai"
+      },
+      {
+        "id": "Q167865",
+        "name": "Zazai"
+      },
+      {
+        "id": "Q2391890",
+        "name": "Tamôn"
+      },
+      {
+        "id": "Q2549839",
+        "name": "Warsakan"
+      },
+      {
+        "id": "Q1907075",
+        "name": "Masidil"
+      },
+      {
+        "id": "Q556302",
+        "name": "Ankan"
+      },
+      {
+        "id": "Q2230134",
+        "name": "Schafot"
+      },
+      {
+        "id": "Q1537138",
+        "name": "Papai"
+      }
+    ],
+    "architect": [
+      {
+        "id": "Q794929",
+        "name": "Atban"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q102679",
+      "name": "Kingdom of Numidia",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "mutual",
+        "style-name:Kingdom of Numidia"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

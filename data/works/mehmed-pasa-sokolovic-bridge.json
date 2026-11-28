@@ -1,0 +1,56 @@
+{
+  "id": "Q210055",
+  "slug": "mehmed-pasa-sokolovic-bridge",
+  "name": "Mehmed Paša Sokolović Bridge",
+  "wikipedia": "Mehmed Paša Sokolović Bridge",
+  "kinds": [
+    "bridge",
+    "building",
+    "structure"
+  ],
+  "years": [
+    1577,
+    1577
+  ],
+  "date_source": "",
+  "editions": 51,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Visegrad Drina Bridge 1.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q5600",
+        "name": "Mimar Sinan"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q298419",
+        "name": "Sokollu Mehmed Paşa"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Mimar Sinan",
+    "builder": "Sokollu Mehmed Pasha"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12560",
+      "name": "Ottoman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Mimar Sinan",
+        "figure:commissioned by:Sokollu Mehmed Paşa",
+        "place:within borders in 1577",
+        "style-name:Ottoman architecture"
+      ],
+      "nested": false,
+      "rank": 7
+    }
+  ]
+}

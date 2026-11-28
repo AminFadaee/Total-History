@@ -1,0 +1,47 @@
+{
+  "id": "Q2511605",
+  "slug": "tughlaqabad-fort",
+  "name": "Tughlaqabad Fort",
+  "wikipedia": "Tughlaqabad Fort",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1321,
+    null
+  ],
+  "date_source": "both",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "A King's View.JPG",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q229411",
+        "name": "Delhi Sultanate"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Ghiyath al-Din Tughluq"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q229411",
+      "name": "Delhi Sultanate",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:commissioned by",
+        "place:near capital Delhi",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

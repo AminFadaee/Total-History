@@ -1,0 +1,64 @@
+{
+  "id": "Q128910",
+  "slug": "the-last-supper-leonardo",
+  "name": "The Last Supper",
+  "wikipedia": "The Last Supper (Leonardo)",
+  "kinds": [
+    "mural",
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    1495,
+    1498
+  ],
+  "date_source": "both",
+  "editions": 85,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q762",
+        "name": "Leonardo da Vinci"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q236853",
+        "name": "Ludovico Sforza"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Leonardo da Vinci"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q153529",
+      "name": "Duchy of Milan",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1495",
+        "place:near capital Milan"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q148540",
+      "name": "Republic of Florence",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "demoted(figure:creator:Leonardo da Vinci)"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

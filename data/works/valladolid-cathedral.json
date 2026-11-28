@@ -1,0 +1,48 @@
+{
+  "id": "Q2722123",
+  "slug": "valladolid-cathedral",
+  "name": "Cathedral of Valladolid",
+  "wikipedia": "Valladolid Cathedral",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1595,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Valladolid Cathedral 2023 - Main Façade with Sunstar.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q363914",
+        "name": "Juan de Herrera"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Juan de Herrera"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q217196",
+      "name": "Crown of Castile",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Valladolid"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

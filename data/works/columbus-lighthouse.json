@@ -1,0 +1,44 @@
+{
+  "id": "Q2983646",
+  "slug": "columbus-lighthouse",
+  "name": "Columbus Lighthouse",
+  "wikipedia": "Columbus Lighthouse",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1992,
+    1992
+  ],
+  "date_source": "wikidata",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Faro colon.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Teófilo CarbonellJ. L. Gleave"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q786",
+      "name": "Dominican Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1992",
+        "place:near capital Santo Domingo",
+        "wikidata:country",
+        "infobox:location",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

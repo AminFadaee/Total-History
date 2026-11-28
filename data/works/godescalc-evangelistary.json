@@ -1,0 +1,43 @@
+{
+  "id": "Q571603",
+  "slug": "godescalc-evangelistary",
+  "name": "Godescalc Evangelistary",
+  "wikipedia": "Godescalc Evangelistary",
+  "kinds": [
+    "manuscript",
+    "work of art"
+  ],
+  "years": [
+    780,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Evangeliarium - évangéliaire dit de Charlemagne ou de Godescalc - Jésus-Christ - BNF Gallica.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q3044",
+        "name": "Charlemagne"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q146246",
+      "name": "Francia",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Charlemagne"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

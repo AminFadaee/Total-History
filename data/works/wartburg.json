@@ -1,0 +1,37 @@
+{
+  "id": "Q151545",
+  "slug": "wartburg",
+  "name": "Wartburg",
+  "wikipedia": "Wartburg",
+  "kinds": [
+    "building",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1067,
+    null
+  ],
+  "date_source": "both",
+  "editions": 56,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Thuringia Eisenach asv2020-07 img23 Wartburg Castle.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12548",
+      "name": "Holy Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1067"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

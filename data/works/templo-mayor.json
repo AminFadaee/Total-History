@@ -1,0 +1,39 @@
+{
+  "id": "Q774021",
+  "slug": "templo-mayor",
+  "name": "Templo Mayor",
+  "wikipedia": "Templo Mayor",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1325,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Templo Mayor 50.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q13695",
+      "name": "Tenochtitlan",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Tenochtitlan",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

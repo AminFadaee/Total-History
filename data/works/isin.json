@@ -1,0 +1,35 @@
+{
+  "id": "Q501259",
+  "slug": "isin",
+  "name": "Isin",
+  "wikipedia": "Isin",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -4000,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Papiermuseum Basel 2008 (1).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q35355",
+      "name": "Sumerian City-States",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

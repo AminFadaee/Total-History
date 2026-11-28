@@ -1,0 +1,39 @@
+{
+  "id": "Q849489",
+  "slug": "the-chora",
+  "name": "Chora Church",
+  "wikipedia": "The Chora",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1001,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 44,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Chora Church 2024.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1001",
+        "place:near capital Constantinople",
+        "style-name:Byzantine architecture; Ottoman architecture"
+      ],
+      "nested": false,
+      "rank": 7
+    }
+  ]
+}

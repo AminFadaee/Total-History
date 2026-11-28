@@ -1,0 +1,39 @@
+{
+  "id": "Q17402059",
+  "slug": "hellevoetsluis-dry-dock",
+  "name": "Hellevoetsluis",
+  "wikipedia": "Hellevoetsluis Dry Dock",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1802,
+    1806
+  ],
+  "date_source": "infobox",
+  "editions": 2,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Hellevoetsluis - Droogdok Jan Blanken - schip in achterste dok 2.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "client": "Dutch Navy",
+    "architect": "Jan Blanken"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q188553",
+      "name": "Batavian Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1802"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

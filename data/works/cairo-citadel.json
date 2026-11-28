@@ -1,0 +1,47 @@
+{
+  "id": "Q1988240",
+  "slug": "cairo-citadel",
+  "name": "Cairo Citadel",
+  "wikipedia": "Cairo Citadel",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1176,
+    1183
+  ],
+  "date_source": "both",
+  "editions": 35,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Flickr - HuTect ShOts - Citadel of Salah El.Din and Masjid Muhammad Ali قلعة صلاح الدين الأيوبي ومسجد محمد علي - Cairo - Egypt - 17 04 2010 (4).jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q8581",
+        "name": "Saladin"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "* Saladin"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q180114",
+      "name": "Ayyubid Sultanate",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Saladin",
+        "place:near capital Cairo",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

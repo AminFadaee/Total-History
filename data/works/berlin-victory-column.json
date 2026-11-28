@@ -1,0 +1,83 @@
+{
+  "id": "Q154987",
+  "slug": "berlin-victory-column",
+  "name": "Siegessäule",
+  "wikipedia": "Berlin Victory Column",
+  "kinds": [
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1864,
+    null
+  ],
+  "date_source": "both",
+  "editions": 44,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Siegessaeule Berlin09072023.png",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q1427334",
+        "name": "Moritz Schulz"
+      },
+      {
+        "id": "Q569182",
+        "name": "Alexander Calandrelli"
+      },
+      {
+        "id": "Q286318",
+        "name": "Albert Wolff"
+      },
+      {
+        "id": "Q514178",
+        "name": "Friedrich Drake"
+      },
+      {
+        "id": "Q1104808",
+        "name": "Karl Philipp Franz Keil"
+      },
+      {
+        "id": "Q77324",
+        "name": "Anton von Werner"
+      }
+    ],
+    "architect": [
+      {
+        "id": "Q72120",
+        "name": "Heinrich Strack"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q150652",
+        "name": "Wilhelm I"
+      }
+    ],
+    "main building contractor": [
+      {
+        "id": "Q11326203",
+        "name": "Heinrich Herrmann"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q38872",
+      "name": "Prussia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Berlin"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

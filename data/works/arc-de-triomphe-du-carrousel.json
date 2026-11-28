@@ -1,0 +1,54 @@
+{
+  "id": "Q631104",
+  "slug": "arc-de-triomphe-du-carrousel",
+  "name": "arc de triomphe du Carrousel",
+  "wikipedia": "Arc de Triomphe du Carrousel",
+  "kinds": [
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1806,
+    1808
+  ],
+  "date_source": "both",
+  "editions": 39,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Paris - Jardin des Tuileries - Arc de Triomphe du Carrousel - PA00085992 - 003.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q652952",
+        "name": "Pierre-François-Léonard Fontaine"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q517",
+        "name": "Napoleon"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Charles Percier, Pierre François Léonard Fontaine"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q71084",
+      "name": "First French Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Napoleon",
+        "place:within borders in 1806",
+        "place:near capital Paris"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

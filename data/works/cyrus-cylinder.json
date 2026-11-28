@@ -1,0 +1,41 @@
+{
+  "id": "Q405008",
+  "slug": "cyrus-cylinder",
+  "name": "Cyrus cylinder",
+  "wikipedia": "Cyrus Cylinder",
+  "kinds": [
+    "artifact",
+    "inscription",
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 53,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Cyrus Cylinder.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q389688",
+      "name": "Achaemenid Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:period",
+        "mutual",
+        "style-name:Achaemenid Empire"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

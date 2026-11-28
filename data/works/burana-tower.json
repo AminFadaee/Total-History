@@ -1,0 +1,42 @@
+{
+  "id": "Q852032",
+  "slug": "burana-tower",
+  "name": "Burana Tower",
+  "wikipedia": "Burana Tower",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 37,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Burana Tower, Kyrgyzstan.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Karakhanids"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q494354",
+      "name": "Kara-Khanid Khanate",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder",
+        "wikidata:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

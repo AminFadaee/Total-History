@@ -1,0 +1,38 @@
+{
+  "id": "Q910189",
+  "slug": "castillo-de-san-pedro-de-la-roca",
+  "name": "Castillo de San Pedro de la Roca",
+  "wikipedia": "Castillo de San Pedro de la Roca",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1638,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 35,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Castillo del Morro by Glogg 4.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Giovanni Battista Antonelli"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q80702",
+      "name": "Spanish Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1638"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

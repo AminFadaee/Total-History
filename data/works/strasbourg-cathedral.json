@@ -1,0 +1,104 @@
+{
+  "id": "Q745460",
+  "slug": "strasbourg-cathedral",
+  "name": "Cathedral of Our Lady of Strasbourg",
+  "wikipedia": "Strasbourg Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1015,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 48,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Strasbourg Cathedral Exterior - Diliff.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q68243",
+        "name": "Erwin von Steinbach"
+      },
+      {
+        "id": "Q93327434",
+        "name": "Johannes von Steinbach"
+      },
+      {
+        "id": "Q98974116",
+        "name": "Johannes Gerlach"
+      },
+      {
+        "id": "Q106091814",
+        "name": "Maître Konrad"
+      },
+      {
+        "id": "Q94758338",
+        "name": "Michael Parler"
+      },
+      {
+        "id": "Q106091884",
+        "name": "Claus de Lohre"
+      },
+      {
+        "id": "Q85897",
+        "name": "Ulrich Ensingen"
+      },
+      {
+        "id": "Q19959930",
+        "name": "Johannes Hültz"
+      },
+      {
+        "id": "Q99138",
+        "name": "Matthäus Ensinger"
+      },
+      {
+        "id": "Q18715175",
+        "name": "Jost Dotzinger"
+      },
+      {
+        "id": "Q106092888",
+        "name": "Konrad Vogt"
+      },
+      {
+        "id": "Q20827865",
+        "name": "Hans Meiger von Werde"
+      },
+      {
+        "id": "Q17522106",
+        "name": "Conrat Seyfer"
+      },
+      {
+        "id": "Q106092956",
+        "name": "Lorentz de Vendenheim"
+      },
+      {
+        "id": "Q1679466",
+        "name": "Jacob von Landshut"
+      },
+      {
+        "id": "Q1309398",
+        "name": "Gustave Klotz"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12548",
+      "name": "Holy Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1015"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

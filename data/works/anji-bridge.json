@@ -1,0 +1,45 @@
+{
+  "id": "Q551446",
+  "slug": "anji-bridge",
+  "name": "Zhaozhou Bridge",
+  "wikipedia": "Anji Bridge",
+  "kinds": [
+    "bridge",
+    "building",
+    "structure"
+  ],
+  "years": [
+    595,
+    null
+  ],
+  "date_source": "both",
+  "editions": 18,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Anji Bridge, Zhao County, 2020-09-06 05.jpg",
+  "makers": {
+    "designed by": [
+      {
+        "id": "Q11096818",
+        "name": "Li Chun"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7405",
+      "name": "Sui Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 595",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

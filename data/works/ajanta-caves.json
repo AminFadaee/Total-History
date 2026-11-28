@@ -1,0 +1,37 @@
+{
+  "id": "Q184427",
+  "slug": "ajanta-caves",
+  "name": "Ajanta Caves",
+  "wikipedia": "Ajanta Caves",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -200,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 80,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ajanta (63).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q5257",
+      "name": "Satavahana Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -200"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

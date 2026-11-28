@@ -1,0 +1,49 @@
+{
+  "id": "Q23308",
+  "slug": "british-library",
+  "name": "British Library",
+  "wikipedia": "British Library",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1973,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 76,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "British Library + St Pancras 7527-31hug.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Colin St John WilsonMary Jane Long"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q8680",
+      "name": "British Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital London"
+      ],
+      "nested": false,
+      "rank": 2
+    },
+    {
+      "id": "Q145",
+      "name": "United Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital London",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

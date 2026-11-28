@@ -1,0 +1,46 @@
+{
+  "id": "Q748910",
+  "slug": "dormition-cathedral-moscow",
+  "name": "Dormition Cathedral",
+  "wikipedia": "Dormition Cathedral, Moscow",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1475,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 40,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Dormition (Kremlin).JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q548256",
+        "name": "Aristotile Fioravanti"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q170770",
+      "name": "Grand Principality of Moscow",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1475",
+        "place:near capital Moscow",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

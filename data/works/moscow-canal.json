@@ -1,0 +1,35 @@
+{
+  "id": "Q741351",
+  "slug": "moscow-canal",
+  "name": "Moscow Canal",
+  "wikipedia": "Moscow Canal",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1932,
+    1937
+  ],
+  "date_source": "wikidata",
+  "editions": 41,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Lock 3 of Moscow Canal 2018-09 1538220823.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q15180",
+      "name": "Union of Soviet Socialist Republics",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1932"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

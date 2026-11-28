@@ -1,0 +1,40 @@
+{
+  "id": "Q2878705",
+  "slug": "palais-de-la-nation-kinshasa",
+  "name": "Palace of the Nation",
+  "wikipedia": "Palais de la Nation (Kinshasa)",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1924,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 9,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Palais de la nation.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Marcel Lambrichs"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q213510",
+      "name": "Belgian Congo",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1924",
+        "place:near capital Kinshasa"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

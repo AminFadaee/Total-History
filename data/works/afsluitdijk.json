@@ -1,0 +1,37 @@
+{
+  "id": "Q240960",
+  "slug": "afsluitdijk",
+  "name": "Afsluitdijk",
+  "wikipedia": "Afsluitdijk",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1932,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 41,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Afsluitdijk 1031.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q55",
+      "name": "Netherlands",
+      "claim": "weak",
+      "evidence": [
+        "wikidata:country",
+        "infobox:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "Q208177",
+  "slug": "birka",
+  "name": "Birka",
+  "wikipedia": "Birka",
+  "kinds": [
+    "archaeological site",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    701,
+    800
+  ],
+  "date_source": "infobox",
+  "editions": 50,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "BirkaExcavation1.png",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q213649",
+      "name": "Scandinavian minor kingdoms",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 793",
+        "infobox:epochs",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

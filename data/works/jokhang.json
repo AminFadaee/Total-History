@@ -1,0 +1,40 @@
+{
+  "id": "Q735914",
+  "slug": "jokhang",
+  "name": "Jokhang",
+  "wikipedia": "Jokhang",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    652,
+    null
+  ],
+  "date_source": "both",
+  "editions": 39,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Jokhang Temple in Tibet.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Songtsen Gampo"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2431480",
+      "name": "Tibetan Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 652",
+        "place:near capital Lhasa"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

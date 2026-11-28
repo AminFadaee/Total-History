@@ -1,0 +1,53 @@
+{
+  "id": "Q182147",
+  "slug": "winter-palace",
+  "name": "Winter Palace",
+  "wikipedia": "Winter Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1754,
+    1762
+  ],
+  "date_source": "wikidata",
+  "editions": 74,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Winter Palace Panorama 3.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q299687",
+        "name": "Francesco Bartolomeo Rastrelli"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q8479",
+        "name": "Peter the Great"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q34266",
+      "name": "Russian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1754",
+        "place:near capital Saint Petersburg",
+        "wikidata:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

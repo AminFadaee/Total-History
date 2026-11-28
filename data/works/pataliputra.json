@@ -1,0 +1,38 @@
+{
+  "id": "Q389755",
+  "slug": "pataliputra",
+  "name": "Pataliputra",
+  "wikipedia": "Pataliputra",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -490,
+    null
+  ],
+  "date_source": "both",
+  "editions": 46,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Pataliputra6.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Ajatashatru"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q234009",
+      "name": "Janapada of Magadha",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Ajatashatru",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

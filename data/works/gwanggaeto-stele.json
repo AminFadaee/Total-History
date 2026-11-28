@@ -1,0 +1,48 @@
+{
+  "id": "Q701096",
+  "slug": "gwanggaeto-stele",
+  "name": "Gwanggaeto Stele",
+  "wikipedia": "Gwanggaeto Stele",
+  "kinds": [
+    "monument",
+    "stele",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    414,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 18,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "20230605 Stela for Gwanggaeto.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q498810",
+        "name": "Jangsu"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28370",
+      "name": "Goguryeo",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "place:within borders in 414",
+        "place:near capital Gungnae",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

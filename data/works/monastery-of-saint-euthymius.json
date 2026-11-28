@@ -1,0 +1,37 @@
+{
+  "id": "Q1050324",
+  "slug": "monastery-of-saint-euthymius",
+  "name": "Monastery of Saint Euthymius",
+  "wikipedia": "Monastery of Saint Euthymius",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1352,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Suzdal Spaso-YevfimiyevMonastery Cathedral 9535.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q83546",
+      "name": "Principality of Rostov-Suzdal",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Suzdal"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

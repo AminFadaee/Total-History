@@ -1,0 +1,41 @@
+{
+  "id": "Q907894",
+  "slug": "old-summer-palace",
+  "name": "Old Summer Palace",
+  "wikipedia": "Old Summer Palace",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1707,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 32,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": true,
+  "notable": true,
+  "image": "Yuanmingyuan Haiyantang 20130126.JPG",
+  "makers": {},
+  "infobox_makers": {
+    "built_for": "Yongzheng Emperor"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q8733",
+      "name": "Qing Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox built_for:Yongzheng Emperor",
+        "place:within borders in 1707",
+        "place:near capital Beijing",
+        "wikidata:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

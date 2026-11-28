@@ -1,0 +1,44 @@
+{
+  "id": "Q7350",
+  "slug": "panama-canal",
+  "name": "Panama Canal",
+  "wikipedia": "Panama Canal",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1914,
+    1914
+  ],
+  "date_source": "",
+  "editions": 154,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Panama Canal Gatun Locks.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q17625883",
+        "name": "Compagnie universelle du canal interocéanique de Panama"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "engineer": "Armand Reclus and Gaston Blanchet , Jules Dingler , Maurice Hutin , Philippe Bunau-Varilla , Léo Boyer , M. Nouailhac-Pioch , M. Jacquier , Philippe Bunau-Varilla , John Findley Wallace , John Frank Stevens , George Washington Goethals"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q30",
+      "name": "United States of America",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1914"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

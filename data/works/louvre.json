@@ -1,0 +1,56 @@
+{
+  "id": "Q19675",
+  "slug": "louvre",
+  "name": "Louvre Museum",
+  "wikipedia": "Louvre",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1793,
+    1793
+  ],
+  "date_source": "wikidata",
+  "editions": 159,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Cour Napoléon at night - Louvre.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q381724",
+        "name": "Pierre Lescot"
+      },
+      {
+        "id": "Q347699",
+        "name": "Claude Perrault"
+      },
+      {
+        "id": "Q271676",
+        "name": "Charles Le Brun"
+      },
+      {
+        "id": "Q46868",
+        "name": "I. M. Pei"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q58296",
+      "name": "French First Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1793",
+        "place:near capital Paris"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

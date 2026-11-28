@@ -1,0 +1,40 @@
+{
+  "id": "Q1258275",
+  "slug": "avala-tower",
+  "name": "Avala Tower",
+  "wikipedia": "Avala Tower",
+  "kinds": [
+    "building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1961,
+    2010
+  ],
+  "date_source": "both",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Avala Tower.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Uglješa Bogunović and Slobodan Janjić"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q36704",
+      "name": "Yugoslavia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1961",
+        "place:near capital Belgrade"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

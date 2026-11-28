@@ -1,0 +1,57 @@
+{
+  "id": "Q1548318",
+  "slug": "baiturrahman-grand-mosque",
+  "name": "Baiturrahman Grand Mosque",
+  "wikipedia": "Baiturrahman Grand Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1879,
+    1881
+  ],
+  "date_source": "wikidata",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Meuseujid Raya Bayturrahman.JPG",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q188161",
+        "name": "Dutch East Indies"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "G. Bruins"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q188161",
+      "name": "Dutch East Indies",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:commissioned by"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q1061057",
+      "name": "Sultanate of Aceh",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1879",
+        "place:near capital Banda Aceh"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

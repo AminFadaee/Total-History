@@ -1,0 +1,40 @@
+{
+  "id": "Q133423",
+  "slug": "valley-of-the-kings",
+  "name": "Valley of the Kings",
+  "wikipedia": "Valley of the Kings",
+  "kinds": [
+    "archaeological site",
+    "structure"
+  ],
+  "years": [
+    -1600,
+    -1501
+  ],
+  "date_source": "both",
+  "editions": 81,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Luxor, Tal der Könige (1995, 860x605).jpg",
+  "makers": {},
+  "infobox_makers": {
+    "built_for": "Egyptian New Kingdom"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q180568",
+      "name": "New Kingdom of Egypt",
+      "claim": "made by",
+      "evidence": [
+        "infobox:built_for",
+        "place:near capital Thebes",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

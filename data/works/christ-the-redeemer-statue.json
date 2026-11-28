@@ -1,0 +1,69 @@
+{
+  "id": "Q79961",
+  "slug": "christ-the-redeemer-statue",
+  "name": "Christ the Redeemer",
+  "wikipedia": "Christ the Redeemer (statue)",
+  "kinds": [
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1920,
+    1931
+  ],
+  "date_source": "wikidata",
+  "editions": 93,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Christ the Redeemer - Cristo Redentor.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q710530",
+        "name": "Paul Landowski"
+      },
+      {
+        "id": "Q9697270",
+        "name": "Carlos Oswald"
+      }
+    ],
+    "architect": [
+      {
+        "id": "Q364292",
+        "name": "Albert Caquot"
+      },
+      {
+        "id": "Q710530",
+        "name": "Paul Landowski"
+      },
+      {
+        "id": "Q17479338",
+        "name": "Gheorghe Leonida"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Designed by sculptors Paul Landowski and Heitor da Silva Costa and built by engineer Heitor da Silva Costa in collaboration with Albert Caquot. Sculptor Gheorghe Leonida created the face."
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q155",
+      "name": "Brazilian Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1920",
+        "place:near capital Rio de Janeiro",
+        "wikidata:country",
+        "infobox:location",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

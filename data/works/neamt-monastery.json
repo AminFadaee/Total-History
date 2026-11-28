@@ -1,0 +1,38 @@
+{
+  "id": "Q598550",
+  "slug": "neamt-monastery",
+  "name": "Neamț Monastery",
+  "wikipedia": "Neamț Monastery",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1301,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Neamt Monastery.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q10957559",
+      "name": "Principality of Moldavia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Baia",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "Q944814",
+  "slug": "theatre-of-pompey",
+  "name": "Theatre of Pompey",
+  "wikipedia": "Theatre of Pompey",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "structure"
+  ],
+  "years": [
+    -52,
+    56
+  ],
+  "date_source": "both",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Theatre of Pompey 3D cut out.png",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q125414",
+        "name": "Pompey"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Gnaeus Pompeius Magnus"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q17167",
+      "name": "Roman Republic",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Pompey",
+        "place:within borders in -52",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 7
+    }
+  ]
+}

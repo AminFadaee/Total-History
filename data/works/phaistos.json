@@ -1,0 +1,38 @@
+{
+  "id": "Q249707",
+  "slug": "phaistos",
+  "name": "Phaistos",
+  "wikipedia": "Phaistos",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -3000,
+    null
+  ],
+  "date_source": "both",
+  "editions": 38,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Festos1(js).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q134178",
+      "name": "Minoan civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:embedded",
+        "mutual",
+        "style-name:Minoan civilization"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

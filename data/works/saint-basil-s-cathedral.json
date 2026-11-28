@@ -1,0 +1,48 @@
+{
+  "id": "Q129846",
+  "slug": "saint-basil-s-cathedral",
+  "name": "St. Basil's Cathedral",
+  "wikipedia": "Saint Basil's Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1555,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 76,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "00 0568 Saint Basil's Cathedral - Moscow.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2106252",
+        "name": "Postnik Yakovlev"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Ivan Barma and Postnik Yakovlev"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q186096",
+      "name": "Tsardom of Russia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1555",
+        "place:near capital Moscow",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

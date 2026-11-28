@@ -1,0 +1,37 @@
+{
+  "id": "Q166523",
+  "slug": "utica-tunisia",
+  "name": "Utica",
+  "wikipedia": "Utica, Tunisia",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -1101,
+    null
+  ],
+  "date_source": "both",
+  "editions": 32,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "TUNISIE UTIQUE 05.JPG",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Phoenician colonists"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q41642",
+      "name": "Phoenicia",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

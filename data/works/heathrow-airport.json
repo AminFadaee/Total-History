@@ -1,0 +1,36 @@
+{
+  "id": "Q8691",
+  "slug": "heathrow-airport",
+  "name": "London Heathrow Airport",
+  "wikipedia": "Heathrow Airport",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1946,
+    1946
+  ],
+  "date_source": "",
+  "editions": 89,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "London - Heathrow (LHR - EGLL) AN1572653.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q145",
+      "name": "United Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital London",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

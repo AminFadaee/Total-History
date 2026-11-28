@@ -1,0 +1,37 @@
+{
+  "id": "Q4399",
+  "slug": "bazaar-of-tabriz",
+  "name": "Tabriz Bazaar",
+  "wikipedia": "Bazaar of Tabriz",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1800,
+    1800
+  ],
+  "date_source": "",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "GRAND BAZAR OF TABRIZ.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q63158027",
+      "name": "Qajar Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1800",
+        "style-name:Safavid architecture; Zand architecture; Qajar architecture"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

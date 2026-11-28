@@ -1,0 +1,50 @@
+{
+  "id": "Q1047061",
+  "slug": "giant-wild-goose-pagoda",
+  "name": "Giant Wild Goose Pagoda",
+  "wikipedia": "Giant Wild Goose Pagoda",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    648,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 36,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Giant Wild Goose Pagoda.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q7405",
+      "name": "Sui Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 618",
+        "place:near capital Chang'an"
+      ],
+      "nested": false,
+      "rank": 2
+    },
+    {
+      "id": "Q9683",
+      "name": "Tang Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 648",
+        "place:near capital Chang'an"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

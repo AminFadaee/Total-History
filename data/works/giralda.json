@@ -1,0 +1,48 @@
+{
+  "id": "Q834479",
+  "slug": "giralda",
+  "name": "Giralda",
+  "wikipedia": "Giralda",
+  "kinds": [
+    "building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1198,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 43,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Giralda de Sevilla (3).jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q335489",
+        "name": "Abu Yaqub Yusuf I"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q199688",
+      "name": "Almohad Caliphate",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in 1198",
+        "place:near capital Seville",
+        "mutual",
+        "style-name:Gothic architecture; art of Almoravides and Almohades; Art of Al-Andalus; Islamic architecture; Mughal architecture; Almohad Caliphate"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

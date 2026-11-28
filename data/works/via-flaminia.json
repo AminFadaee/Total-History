@@ -1,0 +1,38 @@
+{
+  "id": "Q374149",
+  "slug": "via-flaminia",
+  "name": "Via Flaminia",
+  "wikipedia": "Via Flaminia",
+  "kinds": [
+    "archaeological site",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 36,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Via Flaminia.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Roman Republic, Gaius Flaminius, Roman censor"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q17167",
+      "name": "Roman Republic",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

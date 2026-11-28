@@ -1,0 +1,58 @@
+{
+  "id": "Q1774129",
+  "slug": "abbey-church-of-saint-savin-sur-gartempe",
+  "name": "Abbey Church of Saint-Savin-sur-Gartempe",
+  "wikipedia": "Abbey Church of Saint-Savin-sur-Gartempe",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1001,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Saint-Savin abbaye (3).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2959468",
+        "name": "Charles Joly-Leterme"
+      },
+      {
+        "id": "Q32194600",
+        "name": "Charles Dorian"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7703611",
+      "name": "Duchy of Aquitaine",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1001"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q46370",
+      "name": "West Franks",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 987"
+      ],
+      "nested": true,
+      "rank": 1
+    }
+  ]
+}

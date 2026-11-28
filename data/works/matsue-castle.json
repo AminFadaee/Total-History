@@ -1,0 +1,45 @@
+{
+  "id": "Q151776",
+  "slug": "matsue-castle",
+  "name": "Matsue Castle",
+  "wikipedia": "Matsue Castle",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1607,
+    1611
+  ],
+  "date_source": "both",
+  "editions": 33,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Matsue castle01bs4592.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q6561776",
+        "name": "Oze Hoan"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Horio Yoshiharu"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q205662",
+      "name": "Tokugawa Shogunate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1607"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

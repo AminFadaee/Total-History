@@ -1,0 +1,35 @@
+{
+  "id": "Q471765",
+  "slug": "shangdu",
+  "name": "Xanadu",
+  "wikipedia": "Shangdu",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    1250,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 47,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Xanadu (54565367991).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12557",
+      "name": "Mongol Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1250"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

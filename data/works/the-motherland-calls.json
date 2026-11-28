@@ -1,0 +1,62 @@
+{
+  "id": "Q1601986",
+  "slug": "the-motherland-calls",
+  "name": "The Motherland Calls",
+  "wikipedia": "The Motherland Calls",
+  "kinds": [
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1959,
+    1967
+  ],
+  "date_source": "wikidata",
+  "editions": 52,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Волгоград. Мамев курган. Родина-мать зовет.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q557355",
+        "name": "Yevgeny Vuchetich"
+      },
+      {
+        "id": "Q1372731",
+        "name": "Nikolai Nikitin"
+      }
+    ],
+    "architect": [
+      {
+        "id": "Q3147208",
+        "name": "Yakov Belopolsky"
+      },
+      {
+        "id": "Q84723799",
+        "name": "Q84723799"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Yevgeny Vuchetich, Yakov Belopolsky, Nikolai Nikitin"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q15180",
+      "name": "Union of Soviet Socialist Republics",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1959",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

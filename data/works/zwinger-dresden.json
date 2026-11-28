@@ -1,0 +1,54 @@
+{
+  "id": "Q155107",
+  "slug": "zwinger-dresden",
+  "name": "Zwinger",
+  "wikipedia": "Zwinger (Dresden)",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1710,
+    1728
+  ],
+  "date_source": "both",
+  "editions": 41,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Zwinger Dresden Innenhof.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q62637",
+        "name": "Matthäus Daniel Pöppelmann"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q53437",
+        "name": "Augustus II the Strong"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Matthäus Daniel Pöppelmann",
+    "client": "Augustus II the Strong"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q172107",
+      "name": "Polish-Lithuanian Commonwealth",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Augustus II the Strong",
+        "place:within borders in 1710"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "Q1195993",
+  "slug": "teisebaini",
+  "name": "Teishebaini",
+  "wikipedia": "Teišebaini",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -600,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Karmir Blur Hill.JPG",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Rusa II"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q185068",
+      "name": "Kingdom of Urartu",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -600",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

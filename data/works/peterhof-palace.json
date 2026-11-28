@@ -1,0 +1,43 @@
+{
+  "id": "Q1258473",
+  "slug": "peterhof-palace",
+  "name": "Peterhof Palaces and complex",
+  "wikipedia": "Peterhof Palace",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1711,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 48,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Grand Cascade in Peterhof 01.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q618237",
+        "name": "Jean-Baptiste Alexandre Le Blond"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q186096",
+      "name": "Tsardom of Russia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1711",
+        "place:near capital Saint Petersburg"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

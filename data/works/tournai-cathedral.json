@@ -1,0 +1,39 @@
+{
+  "id": "Q391229",
+  "slug": "tournai-cathedral",
+  "name": "Tournai Cathedral",
+  "wikipedia": "Tournai Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1101,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 48,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Tournai pan.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Building: unknownSacristy: G. HersecapHoly Spirit chapel: Simon Vollant"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q157070",
+      "name": "County of Flanders",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1101"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

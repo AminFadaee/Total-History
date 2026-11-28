@@ -1,0 +1,41 @@
+{
+  "id": "Q734539",
+  "slug": "house-of-flowers-mausoleum",
+  "name": "House of Flowers",
+  "wikipedia": "House of Flowers (mausoleum)",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1975,
+    1975
+  ],
+  "date_source": "wikidata",
+  "editions": 29,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Grob Josipa Broza Tita.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Stjepan Kralj"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q36704",
+      "name": "Yugoslavia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1975",
+        "place:near capital Belgrade"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

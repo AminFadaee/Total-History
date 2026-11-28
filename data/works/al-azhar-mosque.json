@@ -1,0 +1,48 @@
+{
+  "id": "Q312342",
+  "slug": "al-azhar-mosque",
+  "name": "al-Azhar Mosque",
+  "wikipedia": "Al-Azhar Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    970,
+    972
+  ],
+  "date_source": "both",
+  "editions": 40,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Cairo - Islamic district - Al Azhar Mosque and University.JPG",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q335443",
+        "name": "Al-Mu'izz li-Din Allah"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q160307",
+      "name": "Fatimid Caliphate",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Al-Mu'izz li-Din Allah",
+        "place:within borders in 970",
+        "place:near capital Cairo",
+        "mutual",
+        "style-name:Islamic architecture; Fatimid architecture"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

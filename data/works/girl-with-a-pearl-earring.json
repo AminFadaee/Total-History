@@ -1,0 +1,47 @@
+{
+  "id": "Q185372",
+  "slug": "girl-with-a-pearl-earring",
+  "name": "Girl with a Pearl Earring",
+  "wikipedia": "Girl with a Pearl Earring",
+  "kinds": [
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    1665,
+    null
+  ],
+  "date_source": "both",
+  "editions": 71,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "1665 Girl with a Pearl Earring.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q41264",
+        "name": "Johannes Vermeer"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Johannes Vermeer"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q170072",
+      "name": "Dutch Republic",
+      "claim": "made by",
+      "evidence": [
+        "figure:creator:Johannes Vermeer",
+        "place:within borders in 1665",
+        "place:near capital The Hague"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

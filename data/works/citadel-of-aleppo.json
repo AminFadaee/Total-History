@@ -1,0 +1,39 @@
+{
+  "id": "Q206231",
+  "slug": "citadel-of-aleppo",
+  "name": "Citadel of Aleppo",
+  "wikipedia": "Citadel of Aleppo",
+  "kinds": [
+    "archaeological site",
+    "fortification",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1101,
+    1200
+  ],
+  "date_source": "both",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Citadel of Aleppo.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q282428",
+      "name": "Mamluk Sultanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1250"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "Q217796",
+  "slug": "lewis-chessmen",
+  "name": "Lewis chessmen",
+  "wikipedia": "Lewis chessmen",
+  "kinds": [
+    "artifact"
+  ],
+  "years": [
+    1101,
+    1200
+  ],
+  "date_source": "both",
+  "editions": 37,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": true,
+  "notable": true,
+  "image": "NMSLewisChessmen28.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q20",
+      "name": "Old Kingdom of Norway",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1101"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q12567",
+      "name": "Viking settlements",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1066"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

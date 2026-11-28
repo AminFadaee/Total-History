@@ -1,0 +1,66 @@
+{
+  "id": "Q3671990",
+  "slug": "nicolaus-copernicus-monument-warsaw",
+  "name": "Nicolaus Copernicus Monument in Warsaw",
+  "wikipedia": "Nicolaus Copernicus Monument, Warsaw",
+  "kinds": [
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1828,
+    1830
+  ],
+  "date_source": "both",
+  "editions": 13,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Copernicus by Thorwaldsen Warsaw 02.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q47812",
+        "name": "Bertel Thorvaldsen"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Bertel Thorvaldsen"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q152115",
+      "name": "Duchy of Warsaw",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Warsaw"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q8890160",
+      "name": "Kingdom of Poland",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Warsaw"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q172107",
+      "name": "Polish-Lithuanian Commonwealth",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Warsaw"
+      ],
+      "nested": true,
+      "rank": null
+    }
+  ]
+}

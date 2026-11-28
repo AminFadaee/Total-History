@@ -1,0 +1,49 @@
+{
+  "id": "Q3412514",
+  "slug": "almoravid-qubba",
+  "name": "Almoravid Koubba",
+  "wikipedia": "Almoravid Qubba",
+  "kinds": [
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1117,
+    1125
+  ],
+  "date_source": "both",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Koubba Ba'Adiyn.JPG",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q75613",
+        "name": "Almoravid dynasty"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founder": "Ali ibn Yusuf"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q75613",
+      "name": "Almoravid Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:commissioned by",
+        "place:within borders in 1117",
+        "place:near capital Marrakesh",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

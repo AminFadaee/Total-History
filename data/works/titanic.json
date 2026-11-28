@@ -1,0 +1,36 @@
+{
+  "id": "Q25173",
+  "slug": "titanic",
+  "name": "Titanic",
+  "wikipedia": "Titanic",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    1909,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 142,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "RMS Titanic 3.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q174193",
+      "name": "United Kingdom of Great Britain and Ireland",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "infobox:section3"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

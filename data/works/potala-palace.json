@@ -1,0 +1,41 @@
+{
+  "id": "Q71229",
+  "slug": "potala-palace",
+  "name": "Potala Palace",
+  "wikipedia": "Potala Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 82,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Potala.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Songtsen Gampo"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2431480",
+      "name": "Tibetan Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founded_by:Songtsen Gampo",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

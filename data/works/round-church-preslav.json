@@ -1,0 +1,39 @@
+{
+  "id": "Q7371012",
+  "slug": "round-church-preslav",
+  "name": "Round Church, Preslav",
+  "wikipedia": "Round Church, Preslav",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    901,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Round Church, Preslav.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q203817",
+      "name": "First Bulgarian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 901",
+        "place:near capital Veliki Preslav",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

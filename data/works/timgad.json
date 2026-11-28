@@ -1,0 +1,36 @@
+{
+  "id": "Q459629",
+  "slug": "timgad",
+  "name": "Timgad",
+  "wikipedia": "Timgad",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    100,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 57,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Timgad Ruins Panorama.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 100",
+        "infobox:epochs"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "Q5472741",
+  "slug": "seoul-city-wall",
+  "name": "Seoul City Wall",
+  "wikipedia": "Seoul City Wall",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1395,
+    1396
+  ],
+  "date_source": "infobox",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Downtown Seoul and Seoul City Wall.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "built_for": "Defense of Joseon's capital city, Hanseongbu"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q28208",
+      "name": "Goryeo",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1392",
+        "place:near capital Seoul"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q28179",
+      "name": "Joseon",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1395",
+        "place:near capital Hanseongbu"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

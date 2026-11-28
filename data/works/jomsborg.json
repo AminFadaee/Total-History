@@ -1,0 +1,36 @@
+{
+  "id": "Q1702716",
+  "slug": "jomsborg",
+  "name": "Jomsborg",
+  "wikipedia": "Jomsborg",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    801,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": null,
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12567",
+      "name": "Viking settlements",
+      "claim": "weak",
+      "evidence": [
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

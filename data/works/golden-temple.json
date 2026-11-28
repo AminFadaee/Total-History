@@ -1,0 +1,40 @@
+{
+  "id": "Q180422",
+  "slug": "golden-temple",
+  "name": "Harmandir Sahib",
+  "wikipedia": "Golden Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1589,
+    1604
+  ],
+  "date_source": "wikidata",
+  "editions": 85,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Hamandir Sahib (Golden Temple).jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Guru Arjan"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33296",
+      "name": "Mughal Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founded_by:Guru Arjan",
+        "place:within borders in 1589"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

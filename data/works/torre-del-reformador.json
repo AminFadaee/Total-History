@@ -1,0 +1,41 @@
+{
+  "id": "Q1753887",
+  "slug": "torre-del-reformador",
+  "name": "Torre del Reformador",
+  "wikipedia": "Torre del Reformador",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1935,
+    1935
+  ],
+  "date_source": "wikidata",
+  "editions": 14,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "LaTorreDelReformador2.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Arturo Bickford"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q774",
+      "name": "Guatemala",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1935",
+        "place:near capital Guatemala City",
+        "wikidata:country",
+        "infobox:location",
+        "infobox:owner"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

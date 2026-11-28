@@ -1,0 +1,45 @@
+{
+  "id": "Q384813",
+  "slug": "temple-of-athena-nike",
+  "name": "Temple of Athena Nike",
+  "wikipedia": "Temple of Athena Nike",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -434,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 42,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Temple of Athena Nikè from Propylaea, Acropolis, Athens, Greece.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q114112",
+        "name": "Callicrates"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q844930",
+      "name": "Classical Athens",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Athens"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

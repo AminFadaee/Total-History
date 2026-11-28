@@ -1,0 +1,46 @@
+{
+  "id": "Q2288132",
+  "slug": "stari-dvor",
+  "name": "Stari Dvor",
+  "wikipedia": "Stari dvor",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1882,
+    1884
+  ],
+  "date_source": "both",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Beograd - Stari Dvor (29994124437) (crop).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2832490",
+        "name": "Aleksandar Bugarski"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Aleksandar BugarskiJovan Ilkić"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q241748",
+      "name": "Kingdom of Serbia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1882",
+        "place:near capital Belgrade"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

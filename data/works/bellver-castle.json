@@ -1,0 +1,38 @@
+{
+  "id": "Q261707",
+  "slug": "bellver-castle",
+  "name": "Bellver Castle",
+  "wikipedia": "Bellver Castle",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1311,
+    null
+  ],
+  "date_source": "both",
+  "editions": 27,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Castillo de Bellver.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Pere Salvà"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q204920",
+      "name": "Crown of Aragon",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1311"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

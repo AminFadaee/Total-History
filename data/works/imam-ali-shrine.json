@@ -1,0 +1,39 @@
+{
+  "id": "Q838359",
+  "slug": "imam-ali-shrine",
+  "name": "Imam Ali Mosque",
+  "wikipedia": "Imam Ali Shrine",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    977,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 51,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Meshed ali usnavy (PD).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q273874",
+      "name": "Buyid Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 977"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

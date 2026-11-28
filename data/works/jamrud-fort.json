@@ -1,0 +1,38 @@
+{
+  "id": "Q6148167",
+  "slug": "jamrud-fort",
+  "name": "Jamrud Fort",
+  "wikipedia": "Jamrud Fort",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1836,
+    1837
+  ],
+  "date_source": "both",
+  "editions": 9,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Jamrud Fort 01.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Sardar Hari Singh Nalwa"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q83572",
+      "name": "Sikh Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1836"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

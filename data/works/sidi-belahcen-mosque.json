@@ -1,0 +1,40 @@
+{
+  "id": "Q3324913",
+  "slug": "sidi-belahcen-mosque",
+  "name": "Sidi Bel Hasan Mosque",
+  "wikipedia": "Sidi Belahcen Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1296,
+    1296
+  ],
+  "date_source": "wikidata",
+  "editions": 11,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Mosquee Abi El Hassen Tlemcen.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Abi Ibrahim ibn Yahya"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q307697",
+      "name": "Zayyanid dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1296",
+        "place:near capital Tlemcen"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

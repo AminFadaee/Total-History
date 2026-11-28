@@ -1,0 +1,38 @@
+{
+  "id": "Q641447",
+  "slug": "st-george-s-cathedral-addis-ababa",
+  "name": "St. George's Cathedral",
+  "wikipedia": "St. George's Cathedral, Addis Ababa",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1896,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Cathédrale Saint Georges Addis Abeba1.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q207521",
+      "name": "Ethiopian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1896",
+        "place:near capital Addis Ababa"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

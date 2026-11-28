@@ -1,0 +1,46 @@
+{
+  "id": "Q192981",
+  "slug": "minaret-of-jam",
+  "name": "Minaret of Jam",
+  "wikipedia": "Minaret of Jam",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1190,
+    null
+  ],
+  "date_source": "both",
+  "editions": 73,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Minaret of jam 2009 ghor.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q3918363",
+        "name": "Ghiyath al-Din Muhammad"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q199443",
+      "name": "Ghurid Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1190"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

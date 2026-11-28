@@ -1,0 +1,38 @@
+{
+  "id": "Q213232",
+  "slug": "uxmal",
+  "name": "Uxmal",
+  "wikipedia": "Uxmal",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    700,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 58,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Panoramica Uxmal.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28567",
+      "name": "Maya civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:cultures",
+        "mutual",
+        "style-name:Maya civilization"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

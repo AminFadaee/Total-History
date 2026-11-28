@@ -1,0 +1,48 @@
+{
+  "id": "Q466614",
+  "slug": "hatra",
+  "name": "Hatra",
+  "wikipedia": "Hatra",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -200,
+    -101
+  ],
+  "date_source": "infobox",
+  "editions": 62,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Hatra ruins.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q1986139",
+      "name": "Parthian Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:dependency_of",
+        "mutual",
+        "style-name:Assyrian Empire; Parthian Empire"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q93180",
+      "name": "Seleucid Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -200"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

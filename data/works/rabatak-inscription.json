@@ -1,0 +1,36 @@
+{
+  "id": "Q2382049",
+  "slug": "rabatak-inscription",
+  "name": "Rabatak inscription",
+  "wikipedia": "Rabatak inscription",
+  "kinds": [
+    "artifact"
+  ],
+  "years": [
+    101,
+    200
+  ],
+  "date_source": "infobox",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Surkh Kotal inscription.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q25979",
+      "name": "Kushan Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 101",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

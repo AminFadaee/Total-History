@@ -1,0 +1,54 @@
+{
+  "id": "Q187840",
+  "slug": "palais-garnier",
+  "name": "Palais Garnier",
+  "wikipedia": "Palais Garnier",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1861,
+    1875
+  ],
+  "date_source": "wikidata",
+  "editions": 61,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Paris Palais Garnier 2010-04-06 16.55.07.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q313556",
+        "name": "Charles Garnier"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q7721",
+        "name": "Napoleon III"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Charles Garnier"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q71092",
+      "name": "Second French Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Napoleon III",
+        "place:within borders in 1861",
+        "place:near capital Paris",
+        "style-name:Second Empire style; Beaux-Arts; eclectic architecture"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

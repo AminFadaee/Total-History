@@ -1,0 +1,56 @@
+{
+  "id": "Q131631",
+  "slug": "nymphenburg-palace",
+  "name": "Nymphenburg Palace",
+  "wikipedia": "Nymphenburg Palace",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1664,
+    1675
+  ],
+  "date_source": "both",
+  "editions": 51,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Schloss Nymphenburg, Weitwinkelansicht.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q395578",
+        "name": "Agostino Barelli"
+      },
+      {
+        "id": "Q55761504",
+        "name": "Lorenzo Perti"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q60438",
+        "name": "Ferdinand Maria, Elector of Bavaria"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Agostino Barelli"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q47261",
+      "name": "Duchy of Bavaria",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1664",
+        "place:near capital Munich"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

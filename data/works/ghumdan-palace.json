@@ -1,0 +1,39 @@
+{
+  "id": "Q1521987",
+  "slug": "ghumdan-palace",
+  "name": "Ghumdan Palace",
+  "wikipedia": "Ghumdan Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    -800,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 10,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Old sanaa.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q216068",
+      "name": "Sabaeans",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -800",
+        "place:near capital Sanaa",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

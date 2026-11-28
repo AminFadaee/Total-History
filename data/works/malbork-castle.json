@@ -1,0 +1,36 @@
+{
+  "id": "Q71279",
+  "slug": "malbork-castle",
+  "name": "Malbork Castle",
+  "wikipedia": "Malbork Castle",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1201,
+    1300
+  ],
+  "date_source": "both",
+  "editions": 56,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Panorama of Malbork Castle, part 4.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q156020",
+      "name": "Teutonic Order",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Malbork"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "Q3814353",
+  "slug": "bidar-fort",
+  "name": "Bidar Fort",
+  "wikipedia": "Bidar Fort",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1401,
+    1500
+  ],
+  "date_source": "infobox",
+  "editions": 13,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Panaromic Entrance View.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Ahmad Shah I of the Bahamani dynasty from 1429 to 1432"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q374521",
+      "name": "Bahmani Sultanate",
+      "claim": "made by",
+      "evidence": [
+        "infobox:builder",
+        "place:within borders in 1401",
+        "place:near capital Bidar",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

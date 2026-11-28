@@ -1,0 +1,45 @@
+{
+  "id": "Q706846",
+  "slug": "dwelling-in-the-fuchun-mountains",
+  "name": "Dwelling in the Fuchun Mountains",
+  "wikipedia": "Dwelling in the Fuchun Mountains",
+  "kinds": [
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    1348,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "富春山居圖(無用師卷).jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q702525",
+        "name": "Huang Gongwang"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7313",
+      "name": "Yuan Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in 1348",
+        "style-name:Yuan dynasty; Song dynasty"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "Q290549",
+  "slug": "museo-di-capodimonte",
+  "name": "Museo di Capodimonte",
+  "wikipedia": "Museo di Capodimonte",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1757,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Reggia di Capodimonte 1.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q173065",
+      "name": "Kingdom of Naples",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Naples"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

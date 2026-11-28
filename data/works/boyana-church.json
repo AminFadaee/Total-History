@@ -1,0 +1,37 @@
+{
+  "id": "Q276553",
+  "slug": "boyana-church",
+  "name": "Boyana Church",
+  "wikipedia": "Boyana Church",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    901,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 49,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Boyana Church 2 TB.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q203817",
+      "name": "First Bulgarian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 901"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

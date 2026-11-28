@@ -1,0 +1,61 @@
+{
+  "id": "Q175036",
+  "slug": "guernica-picasso",
+  "name": "Guernica",
+  "wikipedia": "Guernica (Picasso)",
+  "kinds": [
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    1937,
+    null
+  ],
+  "date_source": "both",
+  "editions": 67,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Mural del \"Guernica\" de Picasso.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q5593",
+        "name": "Pablo Picasso"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q178038",
+        "name": "Second Spanish Republic"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Pablo Picasso"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q29",
+      "name": "Kingdom of Spain",
+      "claim": "made by",
+      "evidence": [
+        "figure:creator:Pablo Picasso"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q178038",
+      "name": "Second Spanish Republic",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:commissioned by"
+      ],
+      "nested": true,
+      "rank": 1
+    }
+  ]
+}

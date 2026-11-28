@@ -1,0 +1,35 @@
+{
+  "id": "Q1153371",
+  "slug": "pillars-of-ashoka",
+  "name": "pillars of Ashoka",
+  "wikipedia": "Pillars of Ashoka",
+  "kinds": [
+    "artifact"
+  ],
+  "years": [
+    -300,
+    -201
+  ],
+  "date_source": "infobox",
+  "editions": 36,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": true,
+  "notable": true,
+  "image": "Ashoka pillar at Vaishali, Bihar, India.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q62943",
+      "name": "Maurya Empire",
+      "claim": "weak",
+      "evidence": [
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

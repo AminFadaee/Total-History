@@ -1,0 +1,41 @@
+{
+  "id": "Q753791",
+  "slug": "temple-of-vesta",
+  "name": "Temple of Vesta",
+  "wikipedia": "Temple of Vesta",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -700,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 38,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Temple of Vesta 3D.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Numa Pompilius Julia Domna"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q201038",
+      "name": "Roman Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -700",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

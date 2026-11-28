@@ -1,0 +1,46 @@
+{
+  "id": "Q462160",
+  "slug": "pyramid-of-amenemhat-i",
+  "name": "Pyramid of Amenemhet I",
+  "wikipedia": "Pyramid of Amenemhat I",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "structure"
+  ],
+  "years": [
+    -1990,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "AmenemhetIPyramid.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q18771",
+        "name": "Amenemhat I"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q191324",
+      "name": "Middle Kingdom of Egypt",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Amenemhat I",
+        "place:within borders in -1990",
+        "place:near capital Itjtawy"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

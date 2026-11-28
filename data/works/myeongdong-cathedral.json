@@ -1,0 +1,38 @@
+{
+  "id": "Q487036",
+  "slug": "myeongdong-cathedral",
+  "name": "Myeongdong Cathedral",
+  "wikipedia": "Myeongdong Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1898,
+    1898
+  ],
+  "date_source": "wikidata",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Myeongdong Cathedral 6.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28233",
+      "name": "Korean Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1898",
+        "place:near capital Hanseongbu"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

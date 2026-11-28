@@ -1,0 +1,36 @@
+{
+  "id": "Q1972397",
+  "slug": "ahiram-sarcophagus",
+  "name": "Ahiram sarcophagus",
+  "wikipedia": "Ahiram sarcophagus",
+  "kinds": [
+    "artifact"
+  ],
+  "years": [
+    -1000,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ahiram sarcophag from Biblos XIII-XBC.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q41642",
+      "name": "Phoenicia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -1000",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

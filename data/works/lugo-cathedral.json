@@ -1,0 +1,51 @@
+{
+  "id": "Q2942708",
+  "slug": "lugo-cathedral",
+  "name": "Lugo Cathedral",
+  "wikipedia": "Lugo Cathedral",
+  "kinds": [
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1129,
+    1273
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Lugo Cathedral 2023 - West Façade.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Raimundo"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q217196",
+      "name": "Crown of Castile",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1230"
+      ],
+      "nested": false,
+      "rank": 3
+    },
+    {
+      "id": "Q175276",
+      "name": "Kingdom of León",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1129"
+      ],
+      "nested": true,
+      "rank": null
+    }
+  ]
+}

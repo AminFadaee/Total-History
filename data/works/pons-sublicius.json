@@ -1,0 +1,49 @@
+{
+  "id": "Q1466700",
+  "slug": "pons-sublicius",
+  "name": "Pons Sublicius",
+  "wikipedia": "Pons Sublicius",
+  "kinds": [
+    "archaeological site",
+    "bridge",
+    "structure"
+  ],
+  "years": [
+    -700,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Pons Sublicius - Project Gutenberg eText 19694.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q17161",
+      "name": "Etruscans",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -700",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q201038",
+      "name": "Roman Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -700",
+        "place:near capital Rome"
+      ],
+      "nested": true,
+      "rank": 6
+    }
+  ]
+}

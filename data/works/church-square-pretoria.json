@@ -1,0 +1,35 @@
+{
+  "id": "Q2749491",
+  "slug": "church-square-pretoria",
+  "name": "Church Square, Pretoria",
+  "wikipedia": "Church Square, Pretoria",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1855,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 9,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Church Square.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q550374",
+      "name": "South African Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Pretoria"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

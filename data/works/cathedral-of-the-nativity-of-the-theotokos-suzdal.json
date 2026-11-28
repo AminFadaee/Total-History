@@ -1,0 +1,48 @@
+{
+  "id": "Q2494499",
+  "slug": "cathedral-of-the-nativity-of-the-theotokos-suzdal",
+  "name": "Cathedral of the Nativity in Suzdal",
+  "wikipedia": "Cathedral of the Nativity of the Theotokos, Suzdal",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1222,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 14,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Suzdal asv2019-01 img39 Kremlin Cathedral.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q1108445",
+      "name": "Kievan Rus'",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1222"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q83546",
+      "name": "Principality of Rostov-Suzdal",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1222",
+        "place:near capital Suzdal"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

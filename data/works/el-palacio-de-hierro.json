@@ -1,0 +1,38 @@
+{
+  "id": "Q5351735",
+  "slug": "el-palacio-de-hierro",
+  "name": "El Palacio de Hierro",
+  "wikipedia": "El Palacio de Hierro",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1850,
+    1891
+  ],
+  "date_source": "both",
+  "editions": 7,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Outside store.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founder": "Victor Gassier"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7443295",
+      "name": "Second Federal Republic of Mexico",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Mexico City"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

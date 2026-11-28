@@ -1,0 +1,45 @@
+{
+  "id": "Q28092249",
+  "slug": "night-shining-white",
+  "name": "Night-Shining White",
+  "wikipedia": "Night-Shining White",
+  "kinds": [
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    750,
+    null
+  ],
+  "date_source": "both",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "唐 韓幹 照夜白圖 卷-Night-Shining White MET DP153679.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q561952",
+        "name": "Han Gan"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Han Gan"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q9683",
+      "name": "Tang Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 750"
+      ],
+      "nested": false,
+      "rank": 7
+    }
+  ]
+}

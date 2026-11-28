@@ -1,0 +1,42 @@
+{
+  "id": "Q1151535",
+  "slug": "curtea-de-arges-cathedral",
+  "name": "Curtea de Argeș Monastery",
+  "wikipedia": "Curtea de Argeș Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1515,
+    1517
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Church of the Dormition, Argeș monastery (by Pudelek) 01.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "patron": "Dormition of the Mother of God",
+    "architect": "André Lecomte du NoüyNicolae Gabrielescu",
+    "founded_by": "Neagoe Basarab"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q171393",
+      "name": "Principality of Wallachia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1515",
+        "place:near capital Curtea de Argeș"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

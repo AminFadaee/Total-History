@@ -1,0 +1,39 @@
+{
+  "id": "Q125445",
+  "slug": "temple-of-heaven",
+  "name": "Temple of Heaven",
+  "wikipedia": "Temple of Heaven",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1406,
+    1420
+  ],
+  "date_source": "infobox",
+  "editions": 70,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Temple of Heaven 20160323 01.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q9903",
+      "name": "Ming Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1406",
+        "place:near capital Beijing",
+        "infobox:built"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

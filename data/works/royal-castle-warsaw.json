@@ -1,0 +1,57 @@
+{
+  "id": "Q756098",
+  "slug": "royal-castle-warsaw",
+  "name": "Royal Castle in Warsaw",
+  "wikipedia": "Royal Castle, Warsaw",
+  "kinds": [
+    "building",
+    "fortification",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1598,
+    null
+  ],
+  "date_source": "both",
+  "editions": 40,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Warszawa-Zamek Królewski.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2343132",
+        "name": "Giovanni Battista Trevano"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q52940",
+        "name": "Sigismund III Vasa"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "client": "Sigismund III Vasa",
+    "architect": "Matteo Castelli, Giovanni Battista Trevano, Gaetano Chiaveri"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q172107",
+      "name": "Polish-Lithuanian Commonwealth",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Sigismund III Vasa",
+        "place:within borders in 1598",
+        "place:near capital Warsaw",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

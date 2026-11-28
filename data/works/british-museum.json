@@ -1,0 +1,44 @@
+{
+  "id": "Q6373",
+  "slug": "british-museum",
+  "name": "British Museum",
+  "wikipedia": "British Museum",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1753,
+    1759
+  ],
+  "date_source": "wikidata",
+  "editions": 107,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": true,
+  "notable": true,
+  "image": "British Museum from NE 2 (cropped).JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q983719",
+        "name": "Robert Smirke"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q161885",
+      "name": "Kingdom of Great Britain",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1753",
+        "place:near capital London"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

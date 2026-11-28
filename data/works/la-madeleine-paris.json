@@ -1,0 +1,40 @@
+{
+  "id": "Q330564",
+  "slug": "la-madeleine-paris",
+  "name": "La Madeleine",
+  "wikipedia": "La Madeleine, Paris",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1845,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Eglise de la Madeleine 2024.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founder": "Napoleon",
+    "architect": "Pierre-Alexandre Vignon"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q179023",
+      "name": "French colonial empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Paris"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

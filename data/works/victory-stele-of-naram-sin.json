@@ -1,0 +1,47 @@
+{
+  "id": "Q897474",
+  "slug": "victory-stele-of-naram-sin",
+  "name": "Stele of Naram-Sim",
+  "wikipedia": "Victory Stele of Naram-Sin",
+  "kinds": [
+    "artifact",
+    "monument",
+    "stele",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 18,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Stèle de Naram-Sin - Musée du Louvre Antiquités orientales SB 4 ; AS 6065.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q297506",
+        "name": "Naram-Sin of Akkad"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q4461035",
+      "name": "Akkadian Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Naram-Sin of Akkad",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

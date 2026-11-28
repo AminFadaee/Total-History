@@ -1,0 +1,49 @@
+{
+  "id": "Q962410",
+  "slug": "trowulan",
+  "name": "Trowulan Temple",
+  "wikipedia": "Trowulan",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1401,
+    1500
+  ],
+  "date_source": "infobox",
+  "editions": 20,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bajang Ratu Gate Trowulan.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q49326",
+        "name": "Majapahit"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q49326",
+      "name": "Majapahit",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:commissioned by",
+        "place:within borders in 1401",
+        "place:near capital Trowulan",
+        "infobox:cultures",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

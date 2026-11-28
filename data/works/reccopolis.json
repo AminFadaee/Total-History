@@ -1,0 +1,38 @@
+{
+  "id": "Q1236430",
+  "slug": "reccopolis",
+  "name": "Reccopolis",
+  "wikipedia": "Reccopolis",
+  "kinds": [
+    "archaeological site",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    578,
+    null
+  ],
+  "date_source": "both",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Arco románico en la basílica de Recopolis.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q126936",
+      "name": "Visigothic Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 578",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

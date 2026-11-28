@@ -1,0 +1,39 @@
+{
+  "id": "Q221716",
+  "slug": "kiyomizu-dera",
+  "name": "Kiyomizu-dera",
+  "wikipedia": "Kiyomizu-dera",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    778,
+    null
+  ],
+  "date_source": "both",
+  "editions": 77,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Kiyomizu-dera, Kyoto, November 2016 -02.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Sakanoue no Tamuramaro"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q189178",
+      "name": "Nara Japan",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 778"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

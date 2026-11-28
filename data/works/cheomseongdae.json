@@ -1,0 +1,37 @@
+{
+  "id": "Q562765",
+  "slug": "cheomseongdae",
+  "name": "Cheomseongdae",
+  "wikipedia": "Cheomseongdae",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    601,
+    700
+  ],
+  "date_source": "wikidata",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Korea-Gyeongju-Cheomseongdae-04.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28456",
+      "name": "Silla",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 601",
+        "place:near capital Gyeongju",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

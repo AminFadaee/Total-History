@@ -1,0 +1,37 @@
+{
+  "id": "Q751987",
+  "slug": "al-masmak-palace",
+  "name": "Masmak Fort",
+  "wikipedia": "Al Masmak Palace",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1865,
+    1895
+  ],
+  "date_source": "both",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Masmak castle.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q146862",
+      "name": "Emirate of Nejd",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1865",
+        "place:near capital Riyadh"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

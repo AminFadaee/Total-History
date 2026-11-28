@@ -1,0 +1,50 @@
+{
+  "id": "Q864758",
+  "slug": "presidential-palace-hanoi",
+  "name": "Presidential Palace of Vietnam",
+  "wikipedia": "Presidential Palace, Hanoi",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1906,
+    1906
+  ],
+  "date_source": "",
+  "editions": 20,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Presidential Palace of Vietnam.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q4821056",
+        "name": "Auguste Henri Vildieu"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "built_for": "Governor-General of French Indochina",
+    "architect": "Auguste Henri Vildieu"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q185682",
+      "name": "French Indochina",
+      "claim": "made by",
+      "evidence": [
+        "infobox:built_for",
+        "place:within borders in 1906",
+        "place:near capital Hanoi",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

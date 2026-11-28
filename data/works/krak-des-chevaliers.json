@@ -1,0 +1,47 @@
+{
+  "id": "Q177549",
+  "slug": "krak-des-chevaliers",
+  "name": "Krak des Chevaliers",
+  "wikipedia": "Krak des Chevaliers",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1031,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 74,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Krak des Chevaliers 01.jpg",
+  "makers": {
+    "main building contractor": [
+      {
+        "id": "Q7496060",
+        "name": "Shibl al-Dawla Nasr"
+      },
+      {
+        "id": "Q187549",
+        "name": "Knights Hospitaller"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1031"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

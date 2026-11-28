@@ -1,0 +1,37 @@
+{
+  "id": "Q4517198",
+  "slug": "chor-minor",
+  "name": "Chor Minor",
+  "wikipedia": "Chor Minor",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1806,
+    1807
+  ],
+  "date_source": "wikidata",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Бухара, медресе Чор Минор (1).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q746558",
+      "name": "Emirate of Bukhara",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1806",
+        "place:near capital Bukhara"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

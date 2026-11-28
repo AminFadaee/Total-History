@@ -1,0 +1,54 @@
+{
+  "id": "Q274141",
+  "slug": "dolmabahce-palace",
+  "name": "Dolmabahçe Palace",
+  "wikipedia": "Dolmabahçe Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1843,
+    1856
+  ],
+  "date_source": "both",
+  "editions": 53,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Palacio de Dolmabahçe, Estambul, Turquía, 2024-09-29, DD 24.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q3072081",
+        "name": "Garabet Amira Balyan"
+      },
+      {
+        "id": "Q6007289",
+        "name": "Nigoğayos Balyan"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Garabet Balyan",
+    "client": "Ottoman sultans"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12560",
+      "name": "Ottoman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1843",
+        "place:near capital Constantinople",
+        "mutual",
+        "style-name:Baroque; Rococo; Neoclassical architecture; Ottoman architecture"
+      ],
+      "nested": false,
+      "rank": 6
+    }
+  ]
+}

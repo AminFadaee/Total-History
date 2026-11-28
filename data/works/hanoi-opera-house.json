@@ -1,0 +1,40 @@
+{
+  "id": "Q1186043",
+  "slug": "hanoi-opera-house",
+  "name": "Hanoi Opera House",
+  "wikipedia": "Hanoi Opera House",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1901,
+    null
+  ],
+  "date_source": "both",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Hanoi Opera House, 24 December 2016.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "François Lagisquet, Broyer, Victorin Harlay"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q185682",
+      "name": "French Indochina",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1901",
+        "place:near capital Hanoi",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

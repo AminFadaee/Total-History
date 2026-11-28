@@ -1,0 +1,50 @@
+{
+  "id": "Q134140",
+  "slug": "abu-simbel",
+  "name": "Abu Simbel",
+  "wikipedia": "Abu Simbel",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -1264,
+    null
+  ],
+  "date_source": "both",
+  "editions": 86,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Großer Tempel (Abu Simbel) 31.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q1523",
+        "name": "Ramesses II"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Ramesses II"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q180568",
+      "name": "New Kingdom of Egypt",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "figure:commissioned by:Ramesses II",
+        "place:within borders in -1264",
+        "infobox:epochs"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

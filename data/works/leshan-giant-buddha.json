@@ -1,0 +1,40 @@
+{
+  "id": "Q205131",
+  "slug": "leshan-giant-buddha",
+  "name": "Leshan Giant Buddha",
+  "wikipedia": "Leshan Giant Buddha",
+  "kinds": [
+    "archaeological site",
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    803,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 63,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Leshan Giant Buddha (1).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q9683",
+      "name": "Tang Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 803",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "Q737835",
+  "slug": "university-of-tehran",
+  "name": "University of Tehran",
+  "wikipedia": "University of Tehran",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 52,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "University of Tehran 1704.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q518977",
+        "name": "André Godard"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founders": "Reza ShahIsa Sedigh"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q63158027",
+      "name": "Qajar Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founders:Reza Shah Pahlavi"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

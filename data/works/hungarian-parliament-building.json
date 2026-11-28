@@ -1,0 +1,56 @@
+{
+  "id": "Q11819",
+  "slug": "hungarian-parliament-building",
+  "name": "Hungarian Parliament Building",
+  "wikipedia": "Hungarian Parliament Building",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1885,
+    1904
+  ],
+  "date_source": "both",
+  "editions": 56,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Budapest-Parliament-0001.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q337876",
+        "name": "Imre Steindl"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Imre Steindl"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q28513",
+      "name": "Austria-Hungary",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1885",
+        "place:near capital Budapest"
+      ],
+      "nested": false,
+      "rank": 2
+    },
+    {
+      "id": "Q131964",
+      "name": "Austrian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1867"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "Q4513",
+  "slug": "mahabodhi-temple",
+  "name": "Mahabodhi Temple",
+  "wikipedia": "Mahabodhi Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -300,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 69,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Mahabodhitemple.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Ashoka"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q62943",
+      "name": "Maurya Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Emperor Ashoka",
+        "place:within borders in -300",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

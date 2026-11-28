@@ -1,0 +1,52 @@
+{
+  "id": "Q2636724",
+  "slug": "alamo-mission",
+  "name": "Alamo Mission",
+  "wikipedia": "Alamo Mission",
+  "kinds": [
+    "building",
+    "fortification",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1718,
+    null
+  ],
+  "date_source": "both",
+  "editions": 28,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Alamo Mission, San Antonio, Texas, USA.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q80702",
+        "name": "Spanish Empire"
+      },
+      {
+        "id": "Q165005",
+        "name": "Franciscans"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Antonio de San Buenaventura y Olivare"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q80702",
+      "name": "Spanish Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:commissioned by",
+        "place:within borders in 1718"
+      ],
+      "nested": false,
+      "rank": 7
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "Q186282",
+  "slug": "santa-maria-maggiore",
+  "name": "Basilica di Santa Maria Maggiore",
+  "wikipedia": "Santa Maria Maggiore",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    401,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 54,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Basilica di Santa Maria Maggiore - Roma.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1357805",
+        "name": "Ferdinando Fuga"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Ferdinando Fuga"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q42834",
+      "name": "Western Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 401",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

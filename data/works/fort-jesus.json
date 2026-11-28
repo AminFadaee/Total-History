@@ -1,0 +1,49 @@
+{
+  "id": "Q379080",
+  "slug": "fort-jesus",
+  "name": "Fort Jesus Museum",
+  "wikipedia": "Fort Jesus",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1593,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 47,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Fort JesusMombasa.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q10289884",
+        "name": "Giovanni Battista Cairati"
+      }
+    ],
+    "main building contractor": [
+      {
+        "id": "Q34417",
+        "name": "Philip II of Spain"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q45670",
+      "name": "Kingdom of Portugal",
+      "claim": "made by",
+      "evidence": [
+        "figure:main building contractor:Philip II of Spain"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

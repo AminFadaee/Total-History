@@ -1,0 +1,38 @@
+{
+  "id": "Q334199",
+  "slug": "monastery-of-saint-paul-de-mausole",
+  "name": "Monastery of Saint-Paul-de-Mausole",
+  "wikipedia": "Monastery of Saint-Paul de Mausole",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1001,
+    1100
+  ],
+  "date_source": "both",
+  "editions": 11,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Chevet de Saint-Paul de Mausole.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q3271735",
+      "name": "Kingdom of Arles",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1001",
+        "place:near capital Arles"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

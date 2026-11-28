@@ -1,0 +1,56 @@
+{
+  "id": "Q184534",
+  "slug": "selimiye-mosque-edirne",
+  "name": "Selimiye Mosque",
+  "wikipedia": "Selimiye Mosque, Edirne",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1575,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 64,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Edirne 7333 Nevit.JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q5600",
+        "name": "Mimar Sinan"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q161872",
+        "name": "Selim II"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Mimar Sinan"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12560",
+      "name": "Ottoman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Mimar Sinan",
+        "place:within borders in 1575",
+        "place:near capital Edirne",
+        "mutual",
+        "style-name:Ottoman architecture"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

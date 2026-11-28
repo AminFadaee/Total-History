@@ -1,0 +1,54 @@
+{
+  "id": "Q153491",
+  "slug": "fuhrerbunker",
+  "name": "Führerbunker",
+  "wikipedia": "Führerbunker",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1943,
+    1944
+  ],
+  "date_source": "both",
+  "editions": 48,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bundesarchiv Bild 183-V04744, Berlin, Garten der zerstörte Reichskanzlei.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q60045",
+        "name": "Albert Speer"
+      },
+      {
+        "id": "Q136542",
+        "name": "Hochtief"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Albert Speer, Karl Piepenburg"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7318",
+      "name": "Nazi Germany",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Albert Speer",
+        "place:within borders in 1943",
+        "place:near capital Berlin",
+        "wikidata:country",
+        "wikidata:owned by",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

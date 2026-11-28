@@ -1,0 +1,40 @@
+{
+  "id": "Q827432",
+  "slug": "vilcabamba-peru",
+  "name": "Vilcabamba",
+  "wikipedia": "Vilcabamba, Peru",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    1539,
+    null
+  ],
+  "date_source": "both",
+  "editions": 32,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Espiritu Pampa Archaeological site - overgrown house.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Manco Inca Yupanqui"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q10715354",
+      "name": "Neo-Inca State",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Manco Inca Yupanqui",
+        "place:near capital Vilcabamba",
+        "infobox:cultures",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

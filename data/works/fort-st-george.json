@@ -1,0 +1,46 @@
+{
+  "id": "Q1438739",
+  "slug": "fort-st-george",
+  "name": "Fort St. George",
+  "wikipedia": "Fort St. George",
+  "kinds": [
+    "building",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1639,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Fort St. George, Chennai 2.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q83164",
+        "name": "East India Company"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "British East India Company"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q8680",
+      "name": "British Empire",
+      "claim": "weak",
+      "evidence": [
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

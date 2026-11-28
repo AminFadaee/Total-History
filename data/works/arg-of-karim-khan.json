@@ -1,0 +1,51 @@
+{
+  "id": "Q206220",
+  "slug": "arg-of-karim-khan",
+  "name": "Karim Khan Citadel",
+  "wikipedia": "Arg of Karim Khan",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1766,
+    1767
+  ],
+  "date_source": "infobox",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Arg of Karim Khan - outside view.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q332583",
+        "name": "Karim Khan zand"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Karim Khan Zand",
+    "engineer": "A team of engineers all from Zand territories"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q146597",
+      "name": "Zand Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Karim Khan zand",
+        "infobox:engineer",
+        "place:within borders in 1766",
+        "place:near capital Shiraz",
+        "mutual",
+        "style-name:Zand architecture"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

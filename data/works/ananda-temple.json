@@ -1,0 +1,42 @@
+{
+  "id": "Q485727",
+  "slug": "ananda-temple",
+  "name": "Ananda Temple",
+  "wikipedia": "Ananda Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1091,
+    1105
+  ],
+  "date_source": "wikidata",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bagan, Myanmar, Ananda Temple.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Kyansittha"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q888574",
+      "name": "Pagan Kingdom",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founded_by:Kyansittha",
+        "place:within borders in 1091",
+        "place:near capital Bagan",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

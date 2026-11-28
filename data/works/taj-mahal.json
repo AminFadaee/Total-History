@@ -1,0 +1,53 @@
+{
+  "id": "Q9141",
+  "slug": "taj-mahal",
+  "name": "Taj Mahal",
+  "wikipedia": "Taj Mahal",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "tomb",
+    "work of art"
+  ],
+  "years": [
+    1631,
+    1653
+  ],
+  "date_source": "infobox",
+  "editions": 176,
+  "vital_level": 4,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Taj Mahal, Agra, India edit3.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2551253",
+        "name": "Ahmad Lahori"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Ustad Ahmad Lahori",
+    "built_for": "Mumtaz Mahal"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33296",
+      "name": "Mughal Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox built_for:Mumtaz Mahal",
+        "place:within borders in 1631",
+        "place:near capital Agra",
+        "mutual",
+        "style-name:Islamic architecture; architecture of Iran; Mughal architecture"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

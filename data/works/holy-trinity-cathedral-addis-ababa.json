@@ -1,0 +1,38 @@
+{
+  "id": "Q2599114",
+  "slug": "holy-trinity-cathedral-addis-ababa",
+  "name": "Holy Trinity Cathedral",
+  "wikipedia": "Holy Trinity Cathedral, Addis Ababa",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1928,
+    1942
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Addis abeba, chiesa della trinità, esterno 02.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q207521",
+      "name": "Ethiopian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1928",
+        "place:near capital Addis Ababa"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

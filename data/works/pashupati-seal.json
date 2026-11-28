@@ -1,0 +1,38 @@
+{
+  "id": "Q1942840",
+  "slug": "pashupati-seal",
+  "name": "Pashupati seal",
+  "wikipedia": "Pashupati seal",
+  "kinds": [
+    "artifact",
+    "work of art"
+  ],
+  "years": [
+    -2200,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": null,
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q42534",
+      "name": "Indus Valley Civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "mutual",
+        "style-name:Indus Valley Civilization"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

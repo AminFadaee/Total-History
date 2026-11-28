@@ -1,0 +1,39 @@
+{
+  "id": "Q211252",
+  "slug": "madinat-al-zahra",
+  "name": "Madinat Al-Zahra",
+  "wikipedia": "Madinat al-Zahra",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "structure"
+  ],
+  "years": [
+    901,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 39,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Madinat al-Zahra (52019329474).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1337854",
+      "name": "Emirate of Córdoba",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 901",
+        "place:near capital Córdoba",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

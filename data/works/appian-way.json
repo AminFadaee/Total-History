@@ -1,0 +1,44 @@
+{
+  "id": "Q189417",
+  "slug": "appian-way",
+  "name": "Appian Way",
+  "wikipedia": "Appian Way",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 59,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Appian Way.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q297783",
+        "name": "Appius Claudius Caecus"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Appius Claudius Caecus, addition by Trajan"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Trajan"
+      ],
+      "nested": false,
+      "rank": 7
+    }
+  ]
+}

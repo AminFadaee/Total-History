@@ -1,0 +1,38 @@
+{
+  "id": "Q676203",
+  "slug": "machu-picchu",
+  "name": "Machu Picchu",
+  "wikipedia": "Machu Picchu",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    1450,
+    null
+  ],
+  "date_source": "both",
+  "editions": 132,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Machu Picchu, 2023 (012).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28573",
+      "name": "Inca Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1450",
+        "infobox:cultures",
+        "mutual",
+        "style-name:Inca culture"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

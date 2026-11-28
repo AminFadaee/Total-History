@@ -1,0 +1,43 @@
+{
+  "id": "Q1367609",
+  "slug": "kariba-dam",
+  "name": "Kariba Dam",
+  "wikipedia": "Kariba Dam",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1955,
+    1959
+  ],
+  "date_source": "wikidata",
+  "editions": 36,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "KaribaDam.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q518112",
+        "name": "André Coyne"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q8680",
+      "name": "British Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1955"
+      ],
+      "nested": false,
+      "rank": 4
+    }
+  ]
+}

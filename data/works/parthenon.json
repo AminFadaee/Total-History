@@ -1,0 +1,55 @@
+{
+  "id": "Q10288",
+  "slug": "parthenon",
+  "name": "Parthenon",
+  "wikipedia": "Parthenon",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -447,
+    -432
+  ],
+  "date_source": "both",
+  "editions": 135,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": true,
+  "notable": true,
+  "image": "The Parthenon in Athens.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q311502",
+        "name": "Ictinus"
+      },
+      {
+        "id": "Q114112",
+        "name": "Callicrates"
+      },
+      {
+        "id": "Q177302",
+        "name": "Phidias"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Iktinos, Callicrates"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q844930",
+      "name": "Classical Athens",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Athens"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "Q2997010",
+  "slug": "blue-quran",
+  "name": "Blue Qur'an",
+  "wikipedia": "Blue Quran",
+  "kinds": [
+    "manuscript",
+    "work of art"
+  ],
+  "years": [
+    901,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Folio Blue Quran Met 2004.88.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q207600",
+      "name": "Aghlabid Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 901",
+        "place:near capital Kairouan"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q160307",
+      "name": "Fatimid Caliphate",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "place:near capital Raqqada"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "Q500367",
+  "slug": "qal-at-bani-hammad",
+  "name": "Qal'at Bani Hammad",
+  "wikipedia": "Qal'at Bani Hammad",
+  "kinds": [
+    "archaeological site",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1007,
+    null
+  ],
+  "date_source": "both",
+  "editions": 50,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "28-2 Kalâa de Beni Hammad (3).jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Hammad ibn Buluggin"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q160307",
+      "name": "Fatimid Caliphate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1007"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

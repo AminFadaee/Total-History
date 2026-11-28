@@ -1,0 +1,52 @@
+{
+  "id": "Q1854330",
+  "slug": "heliodorus-pillar",
+  "name": "Heliodorus Pillar",
+  "wikipedia": "Heliodorus pillar",
+  "kinds": [
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -113,
+    null
+  ],
+  "date_source": "both",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Heliodorus pillar.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q215643",
+      "name": "Indo-Greeks",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:map",
+        "mutual",
+        "style-name:Indo-Greek Kingdoms"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q651377",
+      "name": "Shunga Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -113",
+        "infobox:map"
+      ],
+      "nested": true,
+      "rank": 1
+    }
+  ]
+}

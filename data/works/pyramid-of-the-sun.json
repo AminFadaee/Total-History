@@ -1,0 +1,39 @@
+{
+  "id": "Q29238",
+  "slug": "pyramid-of-the-sun",
+  "name": "Pyramid of the Sun",
+  "wikipedia": "Pyramid of the Sun",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    200,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 49,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "2020-02-11 Teotihuacan la Avenida de los Muertos y la Pirámide del Sol.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q172613",
+      "name": "Teotihuacan",
+      "claim": "weak",
+      "evidence": [
+        "infobox:part_of",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

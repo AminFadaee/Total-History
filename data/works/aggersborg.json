@@ -1,0 +1,48 @@
+{
+  "id": "Q393191",
+  "slug": "aggersborg",
+  "name": "Aggersborg",
+  "wikipedia": "Aggersborg",
+  "kinds": [
+    "archaeological site",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    980,
+    null
+  ],
+  "date_source": "both",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Aggersborg Viking Castle.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q756617",
+      "name": "Kingdom of Denmark",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 980"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q12567",
+      "name": "Viking settlements",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "style-name:Vikings"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "Q284794",
+  "slug": "black-pyramid",
+  "name": "Pyramid of Amenemhat III",
+  "wikipedia": "Black Pyramid",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "structure"
+  ],
+  "years": [
+    -1850,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "BlackPyramidOfAmenemhetIII.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q19244",
+        "name": "Amenemhat III"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q191324",
+      "name": "Middle Kingdom of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -1850",
+        "place:near capital Itjtawy"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

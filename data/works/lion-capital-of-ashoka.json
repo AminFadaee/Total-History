@@ -1,0 +1,40 @@
+{
+  "id": "Q3595955",
+  "slug": "lion-capital-of-ashoka",
+  "name": "Lion Capital of Asoka",
+  "wikipedia": "Lion Capital of Ashoka",
+  "kinds": [
+    "artifact",
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    -300,
+    -201
+  ],
+  "date_source": "both",
+  "editions": 24,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Sarnath capital.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q62943",
+      "name": "Maurya Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in -300",
+        "mutual",
+        "style-name:Maurya empire"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

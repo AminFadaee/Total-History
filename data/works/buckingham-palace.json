@@ -1,0 +1,55 @@
+{
+  "id": "Q42182",
+  "slug": "buckingham-palace",
+  "name": "Buckingham Palace",
+  "wikipedia": "Buckingham Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1703,
+    1849
+  ],
+  "date_source": "wikidata",
+  "editions": 93,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Buckingham Palace, London - April 2009.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q746043",
+        "name": "William Winde"
+      },
+      {
+        "id": "Q309905",
+        "name": "John Nash"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q2736244",
+        "name": "John Sheffield, 1st Duke of Buckingham and Normanby"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q179876",
+      "name": "Kingdom of England",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1703",
+        "place:near capital London"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

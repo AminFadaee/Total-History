@@ -1,0 +1,48 @@
+{
+  "id": "Q2620007",
+  "slug": "alaeddin-mosque",
+  "name": "Alâeddin Mosque",
+  "wikipedia": "Alâeddin Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1235,
+    1235
+  ],
+  "date_source": "wikidata",
+  "editions": 22,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Alaedin Camii.JPG",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q61593",
+        "name": "Kaykaus I"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Muhammad bin Khawlan al-Dimashqi"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q975405",
+      "name": "Sultanate of Rum",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1235",
+        "place:near capital Konya",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

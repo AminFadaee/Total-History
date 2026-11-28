@@ -1,0 +1,40 @@
+{
+  "id": "Q1256223",
+  "slug": "gur-e-amir",
+  "name": "Gur-e Amir",
+  "wikipedia": "Gur-e-Amir",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1403,
+    1404
+  ],
+  "date_source": "wikidata",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Вечерний Гур-Эмир.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q484195",
+      "name": "Timurid Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1403",
+        "place:near capital Samarkand",
+        "style-name:Timurid architecture; Islamic architecture"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

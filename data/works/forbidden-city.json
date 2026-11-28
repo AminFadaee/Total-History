@@ -1,0 +1,44 @@
+{
+  "id": "Q80290",
+  "slug": "forbidden-city",
+  "name": "Forbidden City",
+  "wikipedia": "Forbidden City",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    606,
+    null
+  ],
+  "date_source": "both",
+  "editions": 100,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Hall of Supreme Harmony (20241127120000).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q10513613",
+        "name": "Kuai Xiang"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7405",
+      "name": "Sui Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 606"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

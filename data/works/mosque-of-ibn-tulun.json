@@ -1,0 +1,49 @@
+{
+  "id": "Q915413",
+  "slug": "mosque-of-ibn-tulun",
+  "name": "Mosque of Ibn Tulun",
+  "wikipedia": "Mosque of Ibn Tulun",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    879,
+    879
+  ],
+  "date_source": "wikidata",
+  "editions": 45,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Kairo Ibn Tulun Moschee BW 4.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q374374",
+        "name": "Ahmad ibn Tulun"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Ahmad ibn Tulun",
+    "architect": "al-Nasrani"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q726798",
+      "name": "Tulunids",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Ahmad ibn Tulun",
+        "place:within borders in 879",
+        "place:near capital Al-Qata'i"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

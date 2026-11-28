@@ -1,0 +1,36 @@
+{
+  "id": "Q132272",
+  "slug": "kish-sumer",
+  "name": "Kish",
+  "wikipedia": "Kish (Sumer)",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -3100,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 57,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Babilonia durante la dinastía Casitas Siglo XIII adC ES.svg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q35355",
+      "name": "Sumerian City-States",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in -3100"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

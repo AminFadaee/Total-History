@@ -1,0 +1,42 @@
+{
+  "id": "Q907052",
+  "slug": "shuri-castle",
+  "name": "Shuri Castle",
+  "wikipedia": "Shuri Castle",
+  "kinds": [
+    "building",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1301,
+    1400
+  ],
+  "date_source": "both",
+  "editions": 38,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Naha Shuri Castle51s3s4200.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28025",
+      "name": "Ryukyu Kingdom",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:country of origin",
+        "place:within borders in 1429",
+        "place:near capital Shuri",
+        "infobox:occupants",
+        "mutual",
+        "style-name:Ryukyuan architecture"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

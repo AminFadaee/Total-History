@@ -1,0 +1,37 @@
+{
+  "id": "Q220796",
+  "slug": "royal-road",
+  "name": "Royal Road",
+  "wikipedia": "Royal Road",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    -500,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 48,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": null,
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q389688",
+      "name": "Achaemenid Empire",
+      "claim": "weak",
+      "evidence": [
+        "wikidata:country",
+        "wikidata:owned by",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

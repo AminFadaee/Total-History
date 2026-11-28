@@ -1,0 +1,41 @@
+{
+  "id": "Q781931",
+  "slug": "wat-phra-si-sanphet",
+  "name": "Wat Phra Sri Sanphet",
+  "wikipedia": "Wat Phra Si Sanphet",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1350,
+    1448
+  ],
+  "date_source": "wikidata",
+  "editions": 20,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (31538948627).jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Borommatrailokkanat"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q841364",
+      "name": "Ayutthaya Kingdom",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founded_by:Borommatrailokkanat",
+        "place:near capital Phra Nakhon Si Ayutthaya",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

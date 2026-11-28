@@ -1,0 +1,62 @@
+{
+  "id": "Q33200",
+  "slug": "mosquecathedral-of-cordoba",
+  "name": "Mosque-Cathedral of Cordoba",
+  "wikipedia": "Mosque–Cathedral of Córdoba",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    786,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 61,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Mezquita de Córdoba desde el aire (Córdoba, España).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q3134295",
+        "name": "Hernán Ruiz"
+      },
+      {
+        "id": "Q91338534",
+        "name": "Juan de Ochoa"
+      },
+      {
+        "id": "Q8192112",
+        "name": "Ahmad Ben Baso"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q29000",
+        "name": "Abd ar-Rahman I"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founder": "Abd al-Rahman I"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1337854",
+      "name": "Emirate of Córdoba",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 786",
+        "place:near capital Córdoba",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

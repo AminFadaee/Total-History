@@ -1,0 +1,55 @@
+{
+  "id": "Q5949",
+  "slug": "st-vitus-cathedral",
+  "name": "St. Vitus Cathedral",
+  "wikipedia": "St. Vitus Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1344,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 59,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Praha, Katedrála, JV 01.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q388362",
+        "name": "Matthias of Arras"
+      },
+      {
+        "id": "Q61332",
+        "name": "Peter Parler"
+      },
+      {
+        "id": "Q731384",
+        "name": "Josef Mocker"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Peter Parler, Matthias of Arras"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q42585",
+      "name": "Kingdom of Bohemia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1344",
+        "place:near capital Prague"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

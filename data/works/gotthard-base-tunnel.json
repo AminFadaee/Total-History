@@ -1,0 +1,38 @@
+{
+  "id": "Q193002",
+  "slug": "gotthard-base-tunnel",
+  "name": "Gotthard Base Tunnel",
+  "wikipedia": "Gotthard Base Tunnel",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    2016,
+    2016
+  ],
+  "date_source": "wikidata",
+  "editions": 66,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "20141120 gotthard-basistunnel02-wikipedia-hannes-ortlieb.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q39",
+      "name": "Swiss Confederation",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 2016",
+        "wikidata:country",
+        "infobox:location",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

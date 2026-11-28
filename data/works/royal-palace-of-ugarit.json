@@ -1,0 +1,42 @@
+{
+  "id": "Q3273822",
+  "slug": "royal-palace-of-ugarit",
+  "name": "Royal Palace of Ugarit",
+  "wikipedia": "Royal Palace of Ugarit",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    -1201,
+    -1201
+  ],
+  "date_source": "",
+  "editions": 5,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Ugarit Corbel.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q191369",
+      "name": "Ugarit",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Ugarit",
+        "wikidata:part of",
+        "infobox:location",
+        "infobox:part_of",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

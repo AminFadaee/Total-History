@@ -1,0 +1,42 @@
+{
+  "id": "Q916943",
+  "slug": "brihadisvara-temple",
+  "name": "Prahadisvarar Temple",
+  "wikipedia": "Brihadisvara Temple",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1010,
+    1010
+  ],
+  "date_source": "wikidata",
+  "editions": 53,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Le temple de Brihadishwara (Tanjore, Inde) (14354574611).jpg",
+  "makers": {},
+  "infobox_makers": {
+    "creator": "Rajaraja I"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q151148",
+      "name": "Chola dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox creator:Rajaraja I",
+        "place:near capital Thanjavur",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "Q1151529",
+  "slug": "purana-qila",
+  "name": "Purana Qila",
+  "wikipedia": "Purana Qila",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1538,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Purana Qila in Delhi 03-2016 img1.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q83680",
+        "name": "Sher Shah Suri"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founder": "Humayun, Mughal Sultan; Sher Shah Suri, Surid Sultan"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33296",
+      "name": "Mughal Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founder:Humayun",
+        "place:within borders in 1538",
+        "place:near capital Delhi"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q373650",
+      "name": "Sur Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Sher Shah Suri",
+        "place:near capital Delhi",
+        "mutual"
+      ],
+      "nested": true,
+      "rank": 1
+    }
+  ]
+}

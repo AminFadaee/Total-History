@@ -1,0 +1,58 @@
+{
+  "id": "Q181324",
+  "slug": "ostankino-tower",
+  "name": "Ostankino Tower",
+  "wikipedia": "Ostankino Tower",
+  "kinds": [
+    "building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1963,
+    1967
+  ],
+  "date_source": "both",
+  "editions": 59,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Останкинская башня вечером.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1372731",
+        "name": "Nikolai Nikitin"
+      },
+      {
+        "id": "Q31366893",
+        "name": "Leonid Batalov"
+      },
+      {
+        "id": "Q15064778",
+        "name": "Dmitri Burdin"
+      },
+      {
+        "id": "Q21534085",
+        "name": "Lev Shchipakin"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q15180",
+      "name": "Union of Soviet Socialist Republics",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1963",
+        "place:near capital Moscow",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

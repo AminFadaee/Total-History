@@ -1,0 +1,47 @@
+{
+  "id": "Q2389195",
+  "slug": "mother-armenia",
+  "name": "Mother Armenia",
+  "wikipedia": "Mother Armenia",
+  "kinds": [
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1967,
+    null
+  ],
+  "date_source": "both",
+  "editions": 37,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Մայր Հայաստան հուշարձան.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q4204247",
+        "name": "Rafael Israelyan"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "sculptor": "Ara Harutyunyan",
+    "architect": "Rafayel Israyelian"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q15180",
+      "name": "Union of Soviet Socialist Republics",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1967"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

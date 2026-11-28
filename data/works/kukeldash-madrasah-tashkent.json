@@ -1,0 +1,37 @@
+{
+  "id": "Q493304",
+  "slug": "kukeldash-madrasah-tashkent",
+  "name": "Kukeldash Madrasah",
+  "wikipedia": "Kukeldash Madrasah (Tashkent)",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1569,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Kukeldash Madrassah side view.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1433867",
+      "name": "Kazakh Khanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1569",
+        "place:near capital Tashkent"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "Q378940",
+  "slug": "adulis",
+  "name": "Adulis",
+  "wikipedia": "Adulis",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -1450,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "MapHymiariteKingdom.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q282350",
+      "name": "Land of Punt",
+      "claim": "weak",
+      "evidence": [
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

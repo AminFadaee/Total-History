@@ -1,0 +1,53 @@
+{
+  "id": "Q211053",
+  "slug": "amalienborg",
+  "name": "Amalienborg",
+  "wikipedia": "Amalienborg",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1750,
+    1760
+  ],
+  "date_source": "both",
+  "editions": 44,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Amalienborg panorama juli 2013.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q962029",
+        "name": "Nicolai Eigtved"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q77622",
+        "name": "Adam Gottlob Moltke"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Nicolai Eigtved"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q62651",
+      "name": "Denmark-Norway",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1750",
+        "place:near capital Copenhagen"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "Q130958",
+  "slug": "great-sphinx-of-giza",
+  "name": "The Great Sphinx",
+  "wikipedia": "Great Sphinx of Giza",
+  "kinds": [
+    "archaeological site",
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -2600,
+    -2501
+  ],
+  "date_source": "both",
+  "editions": 84,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Great Sphinx of Giza May 2015.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q177819",
+      "name": "Old Kingdom of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Memphis",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

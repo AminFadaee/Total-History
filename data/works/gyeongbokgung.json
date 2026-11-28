@@ -1,0 +1,47 @@
+{
+  "id": "Q482485",
+  "slug": "gyeongbokgung",
+  "name": "Gyeongbokgung",
+  "wikipedia": "Gyeongbokgung",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1395,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 45,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "광화문 월대.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q378483",
+        "name": "Taejo of Joseon"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28179",
+      "name": "Joseon",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Taejo of Joseon",
+        "place:within borders in 1395",
+        "place:near capital Hanseongbu",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

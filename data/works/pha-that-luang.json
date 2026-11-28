@@ -1,0 +1,38 @@
+{
+  "id": "Q1059720",
+  "slug": "pha-that-luang",
+  "name": "Pha That Luang",
+  "wikipedia": "Pha That Luang",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1566,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 38,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Pha That Luang Vientiane Laos.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q853477",
+      "name": "Lan Xang",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1566",
+        "place:near capital Vientiane"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

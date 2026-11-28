@@ -1,0 +1,57 @@
+{
+  "id": "Q43473",
+  "slug": "angkor-wat",
+  "name": "Angkor Wat",
+  "wikipedia": "Angkor Wat",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1150,
+    null
+  ],
+  "date_source": "both",
+  "editions": 135,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Angkor wat temple.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q379239",
+        "name": "Jayavaraman II"
+      },
+      {
+        "id": "Q201705",
+        "name": "Khmer Empire"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Suryavarman II"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q201705",
+      "name": "Khmer Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:creator",
+        "figure:infobox founded_by:Suryavarman II",
+        "place:within borders in 1150",
+        "place:near capital Hariharalaya",
+        "wikidata:country",
+        "mutual",
+        "style-name:Khmer architecture; Dravidian architecture"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

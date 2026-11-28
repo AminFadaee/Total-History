@@ -1,0 +1,47 @@
+{
+  "id": "Q138908",
+  "slug": "bolshoi-theatre",
+  "name": "Bolshoi Theatre",
+  "wikipedia": "Bolshoi Theatre",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1776,
+    1825
+  ],
+  "date_source": "wikidata",
+  "editions": 73,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Moscow - 2025 - Facade of Big Theatre (1).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q720047",
+        "name": "Joseph Bové"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Joseph Bové"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q34266",
+      "name": "Russian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1776",
+        "place:near capital Moscow",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

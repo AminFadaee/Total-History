@@ -1,0 +1,45 @@
+{
+  "id": "Q338889",
+  "slug": "palace-of-the-shirvanshahs",
+  "name": "Palace of the Shirvanshahs",
+  "wikipedia": "Palace of the Shirvanshahs",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1401,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 50,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Azerbaigian-baku3.jpg",
+  "makers": {
+    "main building contractor": [
+      {
+        "id": "Q1642939",
+        "name": "Shirvanshahs"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q638064",
+      "name": "Shirvan",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Baku",
+        "style-name:Shirvan-Absheron architectural school"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

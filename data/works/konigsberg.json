@@ -1,0 +1,36 @@
+{
+  "id": "Q4120832",
+  "slug": "konigsberg",
+  "name": "Königsberg",
+  "wikipedia": "Königsberg",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    1255,
+    null
+  ],
+  "date_source": "both",
+  "editions": 52,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Königsberg Castle.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q156020",
+      "name": "Teutonic Order",
+      "claim": "weak",
+      "evidence": [
+        "infobox:owner",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

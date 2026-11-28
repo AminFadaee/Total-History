@@ -1,0 +1,68 @@
+{
+  "id": "Q2943",
+  "slug": "sistine-chapel",
+  "name": "Sistine Chapel",
+  "wikipedia": "Sistine Chapel",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1473,
+    1481
+  ],
+  "date_source": "wikidata",
+  "editions": 87,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Sistina-interno.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q5592",
+        "name": "Michelangelo"
+      },
+      {
+        "id": "Q3768506",
+        "name": "Giovannino de' Dolci"
+      },
+      {
+        "id": "Q576325",
+        "name": "Baccio Pontelli"
+      }
+    ],
+    "architect": [
+      {
+        "id": "Q576325",
+        "name": "Baccio Pontelli"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q163514",
+        "name": "Sixtus IV"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Baccio Pontelli, Giovanni de Dolci"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q170174",
+      "name": "Papal States",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Sixtus IV",
+        "place:within borders in 1473",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "Q503823",
+  "slug": "tomb-of-askia",
+  "name": "Tomb of Askia",
+  "wikipedia": "Tomb of Askia",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "tomb",
+    "work of art"
+  ],
+  "years": [
+    1495,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 54,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Askia.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q1771994",
+        "name": "Askia Muhammad I"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q202687",
+      "name": "Songhai Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Askia Muhammad I",
+        "place:within borders in 1495",
+        "place:near capital Gao",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

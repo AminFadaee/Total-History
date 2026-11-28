@@ -1,0 +1,40 @@
+{
+  "id": "Q2792158",
+  "slug": "zncrl-medrese",
+  "name": "Zincirli Madrasa",
+  "wikipedia": "Zıncırlı medrese",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1500,
+    1500
+  ],
+  "date_source": "wikidata",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Зинджирли-медресе-23092010(097).jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Meñli I Giray"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q160440",
+      "name": "Crimean Khanate",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founded_by:Meñli I Giray",
+        "place:within borders in 1500",
+        "place:near capital Chufut-Kale"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

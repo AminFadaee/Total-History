@@ -1,0 +1,47 @@
+{
+  "id": "Q1560540",
+  "slug": "ben-youssef-madrasa",
+  "name": "Ben Youssef Madrasa",
+  "wikipedia": "Ben Youssef Madrasa",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1565,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 24,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Medersa-Ben-Youssef-01.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q307619",
+        "name": "Abdallah al-Ghalib"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1136188",
+      "name": "Saadi Sultanate",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Abdallah al-Ghalib",
+        "place:within borders in 1565",
+        "place:near capital Marrakesh",
+        "infobox:architectural_style",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

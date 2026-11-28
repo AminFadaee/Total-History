@@ -1,0 +1,45 @@
+{
+  "id": "Q908802",
+  "slug": "santa-maria-del-mar-barcelona",
+  "name": "Basilica of Our Lady of the Sea",
+  "wikipedia": "Santa Maria del Mar, Barcelona",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1359,
+    1383
+  ],
+  "date_source": "wikidata",
+  "editions": 29,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Santa Maria del Mar, Barcelona 05.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1118403",
+        "name": "Berenguer de Montagut"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q204920",
+      "name": "Crown of Aragon",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1359",
+        "place:near capital Barcelona"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

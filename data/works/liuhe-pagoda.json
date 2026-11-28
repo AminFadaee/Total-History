@@ -1,0 +1,39 @@
+{
+  "id": "Q1195294",
+  "slug": "liuhe-pagoda",
+  "name": "Liuhe Pagoda",
+  "wikipedia": "Liuhe Pagoda",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    970,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "20240128 Liuhe Pagoda 01.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q7462",
+      "name": "Song dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Lin'an Prefecture",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

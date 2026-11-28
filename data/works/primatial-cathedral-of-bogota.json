@@ -1,0 +1,39 @@
+{
+  "id": "Q2942872",
+  "slug": "primatial-cathedral-of-bogota",
+  "name": "Primary Cathedral of Bogotá",
+  "wikipedia": "Primatial Cathedral of Bogotá",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1807,
+    1823
+  ],
+  "date_source": "wikidata",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "2021 Bogotá - Catedral Primada de Colombia.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Friar Domingo de Petrés"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q199821",
+      "name": "Gran Colombia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Bogotá"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

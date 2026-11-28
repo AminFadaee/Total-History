@@ -1,0 +1,50 @@
+{
+  "id": "Q2040958",
+  "slug": "hoa-hakananai-a",
+  "name": "Hoa Hakananai'a",
+  "wikipedia": "Hoa Hakananai'a",
+  "kinds": [
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1600,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 9,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": true,
+  "notable": true,
+  "image": "Angled View of the Hoa Hakananai'a Statue.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q330362",
+      "name": "Commonwealth of England",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1649",
+        "place:near capital London"
+      ],
+      "nested": true,
+      "rank": 1
+    },
+    {
+      "id": "Q179876",
+      "name": "Kingdom of England",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1600",
+        "place:near capital London"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

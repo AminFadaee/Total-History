@@ -1,0 +1,37 @@
+{
+  "id": "Q3584217",
+  "slug": "church-of-saint-porphyrius",
+  "name": "Church of Saint Porphyrius",
+  "wikipedia": "Church of Saint Porphyrius",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1101,
+    1150
+  ],
+  "date_source": "wikidata",
+  "editions": 27,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Saint Porphyrius Church, Gaza City.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q55502",
+      "name": "Kingdom of Jerusalem",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1101"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}
