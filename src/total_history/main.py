@@ -4,7 +4,7 @@ import pathlib
 import sys
 
 from total_history import quality
-from total_history.collect import Collector, DataPaths, Slice, load_documents, write_conflicts
+from total_history.collect import Collector, DataPaths, Slice, load_documents, write_conflicts, write_works
 from total_history.deck import build_deck
 from total_history.photos import PhotoMode
 from total_history.review import check, review
@@ -42,6 +42,9 @@ def parse_args() -> argparse.Namespace:
     conflicts = commands.add_parser("conflicts", help="choose the wars and battles of the collected civilizations")
     conflicts.add_argument("--data-dir", type=pathlib.Path, default=DATA_DIR)
 
+    works = commands.add_parser("works", help="choose the great works of the collected civilizations")
+    works.add_argument("--data-dir", type=pathlib.Path, default=DATA_DIR)
+
     check = commands.add_parser("check", help="report what was confirmed, left out and why")
     check.add_argument("--data-dir", type=pathlib.Path, default=DATA_DIR)
 
@@ -70,6 +73,8 @@ def main() -> None:
             Collector(DataPaths(args.data_dir), CACHE_DIR, args.photos).run(Slice(args.region, args.start, args.end))
         case "conflicts":
             write_conflicts(DataPaths(args.data_dir), CACHE_DIR)
+        case "works":
+            write_works(DataPaths(args.data_dir), CACHE_DIR)
         case "check":
             print(quality.report(DataPaths(args.data_dir)))
         case "deck":

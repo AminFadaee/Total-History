@@ -384,6 +384,32 @@ A reviewed list in `data/conflict_overrides.toml` corrects what the rules get wr
 conflict whose name another chosen conflict shares is titled by its article or with its years ("Siege of Jerusalem
 (587 BC)").
 
+### Works
+
+The great works are not on cards yet; `works` collects them into `data/works/`. A civilization's candidate works are
+the buildings, sites, monuments, sculpture, painting, inscriptions and other made objects (by Wikidata's classes) that
+its English Wikipedia article links to, whose work infobox links to it, that Wikidata names it the culture, origin,
+commissioner, creator, architect, owner or place of making of, that stand within 25 km of its capitals, or that its own
+figures made; the works on Vital Articles, the UNESCO World Heritage List and A History of the World in 100 Objects
+are candidates of every civilization. Cities still lived in, stations, airports, sports venues, hotels, tower blocks,
+offices, hospitals, treaties, wrecks, ports and islands are left out unless they are on one of those lists, and books
+are left for an axis of their own.
+
+A work is dated from Wikidata's inception and the infobox, and its start left empty when the two disagree by more
+than 50 years. A civilization keeps a work begun in its period (50 years either side when a date is approximate) or
+completed in it, as one of two claims:
+
+- **Made by:** Wikidata or the infobox names the civilization or one of its figures as the maker, the figure alive
+  while the work was made, or Wikidata gives the civilization as its culture (Versailles by Louis XIV, Angkor Wat)
+- **Made in the realm:** the work stands within the civilization's drawn borders that year, or near a capital when no
+  borders are drawn, and no other deck civilization of the time made it (the Taj Mahal, Notre-Dame)
+
+A work two civilizations keep goes to the one whose borders hold it when the other's claim rests on a capital alone,
+and to the smaller state when one's borders hold the other's; the rest are disputes and keep every claim. Each
+civilization's works are ranked by language editions, a site and its most famous part counting once, and it picks up to
+8 for Essential, 3 for Core and 1 for Extended, each with 15 language editions or on one of the lists, and otherwise
+its single top work.
+
 ## Building it yourself
 
 Requires Python 3.13 and [uv](https://docs.astral.sh/uv/).
@@ -397,6 +423,7 @@ ollama pull qwen3.5:4b   # scores legacy lines; needed only for sentences not ye
 ```sh
 uv run total-history collect   # select civilizations and figures, render maps into data/
 uv run total-history conflicts # choose the wars and battles of the collected civilizations into data/conflicts/
+uv run total-history works     # choose the great works of the collected civilizations into data/works/
 uv run total-history check     # what was confirmed, what was left out and why
 uv run total-history deck      # build build/total_history.apkg
 uv run total-history samples   # render the sample cards shown above into docs/samples/, in night mode

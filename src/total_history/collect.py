@@ -3,6 +3,7 @@ import logging
 import os
 import pathlib
 import shutil
+from collections import Counter
 from dataclasses import asdict, dataclass
 from urllib.parse import quote
 
@@ -27,6 +28,7 @@ from total_history.sources.cliopatria import Cliopatria
 from total_history.sources.wikidata import Wikidata
 from total_history.sources.wikipedia import Wikipedia
 from total_history.succession_text import SuccessionScores
+from total_history.works import WorkCollector
 
 OUTPUT_DIRS = ("civilizations", "figures", "maps", "images")
 OUTPUT_FILES = ("extended.json", "report.json")
@@ -62,6 +64,10 @@ class DataPaths:
     @property
     def conflicts(self) -> pathlib.Path:
         return self.root / "conflicts"
+
+    @property
+    def works(self) -> pathlib.Path:
+        return self.root / "works"
 
     @property
     def maps(self) -> pathlib.Path:
@@ -276,6 +282,21 @@ def write_conflicts(paths: DataPaths, cache_dir: pathlib.Path) -> None:
     shutil.rmtree(paths.conflicts, ignore_errors=True)
     staging.rename(paths.conflicts)
     logger.info("Wrote %d conflicts", len(documents))
+
+
+def write_works(paths: DataPaths, cache_dir: pathlib.Path) -> None:
+    """Replaces the work files with those picked for the collected civilizations, each named after its article."""
+    documents = WorkCollector(Http(cache_dir)).collect(load_documents(paths.civilizations), load_documents(paths.figures))
+    if clashes := [slug for slug, count in Counter(document["slug"] for document in documents).items() if count > 1]:
+        raise ValueError(f"Works share a file name: {', '.join(sorted(clashes))}")
+    staging = paths.works.with_name(f"{paths.works.name}.partial")
+    shutil.rmtree(staging, ignore_errors=True)
+    staging.mkdir(parents=True)
+    for document in documents:
+        write_json(staging / f"{document['slug']}.json", document)
+    shutil.rmtree(paths.works, ignore_errors=True)
+    staging.rename(paths.works)
+    logger.info("Wrote %d works", len(documents))
 
 
 def load_documents(directory: pathlib.Path) -> list[dict]:
