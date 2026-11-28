@@ -14,6 +14,7 @@ from total_history.sources import vital
 from total_history.sources.cliopatria import Cliopatria
 from total_history.sources.wikidata import Entity, Wikidata, entity_id
 from total_history.sources.wikipedia import Wikipedia, lead_links, link_targets, plain_text, without_notes
+from total_history.work_overrides import WorkOverride
 
 WORK_ROOTS = {"Q811979": "structure", "Q839954": "archaeological site", "Q838948": "work of art", "Q1640824": "inscription",
               "Q87167": "manuscript", "Q4989906": "monument", "Q220659": "artifact", "Q3305213": "painting",
@@ -41,8 +42,9 @@ START_PROPS = ["P571", "P580", "P585"]
 COMPLETION_PROPS = ["P1619"]
 PLACE_PROPS = ["P189", "P1071"]
 CULTURE, STYLE, PART_OF, HAS_PART, POPULATION, IMAGE, COORDINATES = "P2596", "P149", "P361", "P527", "P1082", "P18", "P625"
+SUBCLASS = "P279"
 KEPT_PROPS = [*CLAIM_PROPS, *MAKER_PROPS, *START_PROPS, *COMPLETION_PROPS, *PLACE_PROPS, STYLE, HAS_PART, POPULATION,
-              IMAGE, COORDINATES]
+              IMAGE, COORDINATES, SUBCLASS]
 WORLD_HERITAGE = "Q9259"
 WORK_INFOBOXES = ["Infobox ancient site", "Infobox artwork", "Infobox religious building", "Infobox building",
                   "Infobox historic site", "Infobox artifact", "Infobox monument", "Infobox military installation",
@@ -85,7 +87,10 @@ QUERY_BATCH = 200
 ENTITY_BATCH = 5000
 QUOTAS = {"Essential": 8, "Core": 3, "Extended": 1}
 FLOOR_EDITIONS = 15
+IMPORTANT_LEVEL, IMPORTANT_EDITIONS = 4, 50
+NATURAL_ROOTS = ["Q8502", "Q8072", "Q23397", "Q131681"]
 MADE_BY, MADE_IN_REALM, WEAK = "made by", "made in the realm", "weak"
+OVERRIDDEN = "kept: override"
 CAPITAL_PROP, ORIGIN = "P36", "P495"
 GENERIC_WORDS = {"kingdom", "empire", "republic", "sultanate", "khanate", "dynasty", "caliphate", "principality", "duchy",
                  "grand", "holy", "united", "state", "states", "federation", "confederation", "emirate", "the", "first",
@@ -231,6 +236,12 @@ class Work:
         return self.editions >= FLOOR_EDITIONS or self.famous
 
     @property
+    def important(self) -> bool:
+        """On Vital Articles level 4 or higher or in the 100 Objects, or on any list with 50 language editions."""
+        return ((self.vital_level is not None and self.vital_level <= IMPORTANT_LEVEL) or self.hundred_objects
+                or (self.famous and self.editions >= IMPORTANT_EDITIONS))
+
+    @property
     def circa(self) -> bool:
         return bool(CIRCA.search(self.shown_dates)) or any(year.approximate for prop in START_PROPS
                                                           for year in self.entity.years(prop))
@@ -248,6 +259,10 @@ class Claim:
     @property
     def kept(self) -> bool:
         return self.verdict.startswith("kept")
+
+    @property
+    def overridden(self) -> bool:
+        return self.verdict == OVERRIDDEN
 
     @property
     def kind(self) -> str:
@@ -345,12 +360,15 @@ class WorkCollector:
 
     When two civilizations keep a work, one whose claim rests on a capital alone gives way to one whose drawn borders
     hold it, and a claim made in the realm of a state whose borders hold 90% of a smaller claimant's gives way to that
-    state. The rest stay as disputes of all their claimants.
+    state. The rest stay as disputes of all their claimants. Reviewed overrides then set or remove a civilization's
+    claim, each set one citing and quoting its source, and the rules above never drop a set one.
 
     Each civilization's kept works are ranked by language editions, a part and the site holding it counting once, as
     the more famous of the two. It picks up to 8 for Essential, 3 for Core and 1 for Extended, each with 15 language
-    editions or on one of the lists, and otherwise its top work; an undated site that was one of its capitals is kept
-    as made in its realm but picked only when it has nothing else."""
+    editions or on one of the lists, and otherwise its top work. A site that was one of its capitals is kept as made in
+    its realm when undated, or when it began before the civilization and is important (Vital Articles level 4, the 100
+    Objects, or a list with 50 language editions), and is picked only when it has nothing else unless it is important.
+    Mountains, volcanoes, lakes, reservoirs and Wikidata classes are not works."""
 
     def __init__(self, http: Http):
         self.http = http
@@ -363,15 +381,23 @@ class WorkCollector:
         self.styles: dict[str, str | None] = {}
         self.culture_parents: dict[str, set[str]] = defaultdict(set)
 
-    def collect(self, documents: list[dict], figure_documents: list[dict]) -> list[dict]:
+    def collect(self, documents: list[dict], figure_documents: list[dict],
+                overrides: list[WorkOverride] = ()) -> list[dict]:
         civilizations = self._civilizations(documents)
+        by_id = {civilization.id: civilization for civilization in civilizations}
+        if unknown := [override.who for override in overrides if override.civilization_id not in by_id]:
+            raise ValueError(f"Work overrides name civilizations not in the deck: {'; '.join(unknown)}")
         figures = Figures(figure_documents, civilizations)
         self._search(civilizations, figures)
         levels, hundred, unesco = self._famous()
         famous = {page.qid for page in self.wikipedia.resolve(sorted(levels)).values() if page.qid} | hundred | unesco
-        works = self._works(civilizations, famous, levels, hundred, unesco)
+        forced = {override.work_id for override in overrides}
+        works = self._works(civilizations, famous, levels, hundred, unesco, forced)
+        if missing := [override.who for override in overrides if override.work_id not in works]:
+            raise ValueError(f"Work overrides name items Wikidata does not have: {'; '.join(missing)}")
         borders = Borders(Cliopatria.load(self.http), civilizations)
         claims = self._judge(civilizations, works, famous, figures, borders)
+        self._override(claims, works, by_id, overrides)
         self._resolve(claims, borders)
         picks = {civilization.id: self._pick([claim for claim in claims[civilization.id] if claim.kept])
                  for civilization in civilizations}
@@ -452,26 +478,29 @@ class WorkCollector:
         return levels, hundred, unesco
 
     def _works(self, civilizations: list[Civilization], famous: set[str], levels: dict[str, int], hundred: set[str],
-               unesco: set[str]) -> dict[str, Work]:
-        """The candidates Wikidata classes as physical works, with what the rules read of each."""
-        pool = famous | set().union(*(civilization.found for civilization in civilizations))
+               unesco: set[str], forced: set[str] = frozenset()) -> dict[str, Work]:
+        """The candidates Wikidata classes as physical works, and those the overrides name, with what the rules read
+        of each."""
+        pool = famous | forced | set().union(*(civilization.found for civilization in civilizations))
         logger.info("Classifying %d candidate items", len(pool))
         class_kinds = defaultdict(set)
         for root, name in WORK_ROOTS.items():
             for cls in self.wikidata.subclasses([root]):
                 class_kinds[cls].add(name)
         utility = self.wikidata.subclasses(UTILITY_ROOTS)
+        natural = self.wikidata.subclasses(NATURAL_ROOTS)
         direct = self.wikidata.instance_classes(sorted(pool))
         kinds = {qid: set().union(*(class_kinds.get(cls, set()) for cls in classes)) for qid, classes in direct.items()}
-        candidates = sorted(qid for qid, found in kinds.items() if found & PHYSICAL_KINDS and "fictional" not in found
-                            and (not direct[qid] & utility or qid in famous))
+        candidates = sorted(qid for qid, found in kinds.items() if qid in forced or (
+            found & PHYSICAL_KINDS and "fictional" not in found
+            and (not direct[qid] & utility or qid in famous) and not direct[qid] & natural))
         logger.info("Fetching %d candidate works", len(candidates))
         entities: dict[str, Entity] = {}
         for start in range(0, len(candidates), ENTITY_BATCH):
             entities |= {qid: compact(entity) for qid, entity in
                          self.wikidata.entities(candidates[start:start + ENTITY_BATCH]).items()}
-        works = {qid for qid, entity in entities.items()
-                 if not (kinds[qid] & SETTLEMENT_KINDS and (entity.statements(POPULATION)
+        works = {qid for qid, entity in entities.items() if qid in forced or not entity.statements(SUBCLASS)
+                 and not (kinds[qid] & SETTLEMENT_KINDS and (entity.statements(POPULATION)
                                                             or "archaeological site" not in kinds[qid]))}
         editions = self.wikidata.language_editions(sorted(works))
         periods = defaultdict(list)
@@ -664,7 +693,12 @@ class WorkCollector:
                borders: Borders) -> Claim | None:
         own, entity = civilization.identities, work.entity
         when = self._timing(work, civilization)
-        if not found and when in ("after", "began before"):
+        names = {TITLE_QUALIFIER.sub("", work.title or "").casefold(), (work.title or "").split(",")[0].casefold(),
+                 (entity.label or "").casefold()}
+        capital = (when == "undated" or (when == "began before" and work.important)) \
+            and "archaeological site" in work.kinds \
+            and next((name for name, _ in civilization.capitals if name.casefold() in names), None)
+        if not found and when in ("after", "began before") and not capital:
             return None
         strong, weak = [], []
         for prop, name in CLAIM_PROPS.items():
@@ -699,9 +733,6 @@ class WorkCollector:
             weak += [f"demoted({evidence})" for evidence in strong if evidence.startswith("figure:")]
             strong = [evidence for evidence in strong if not evidence.startswith("figure:")]
         during = when in ("during", "completed during")
-        capital = when == "undated" and "archaeological site" in work.kinds and next(
-            (name for name, _ in civilization.capitals if name.casefold() in {
-                TITLE_QUALIFIER.sub("", work.title or "").casefold(), (entity.label or "").casefold()}), None)
         if capital:
             placed = [*placed, f"place:capital {capital}"]
         if not found and not (strong or weak or placed):
@@ -709,6 +740,8 @@ class WorkCollector:
         rivals = set() if strong else self._makers(work, figures, borders) - {civilization.id}
         if when == "after":
             verdict = "dropped: made after"
+        elif when == "began before" and capital:
+            verdict = "kept: capital"
         elif when == "began before":
             verdict = "dropped: began before" + (" (later maker)" if strong else " (placed)" if placed else "")
         elif rivals and (placed or weak) and during:
@@ -719,7 +752,7 @@ class WorkCollector:
         elif strong:
             verdict = "kept: maker" if during else f"kept: maker ({when})"
         elif capital:
-            verdict = "kept: capital (undated)"
+            verdict = "kept: capital"
         elif placed and during:
             verdict = "kept: place and date"
         elif weak and during and (len({evidence.split(":")[0] for evidence in weak}) >= 2 or "mutual" in weak):
@@ -729,6 +762,31 @@ class WorkCollector:
         else:
             verdict = "dropped: weak only"
         return Claim(civilization, work, strong, placed, weak, verdict)
+
+    @staticmethod
+    def _override(claims: dict[str, list[Claim]], works: dict[str, Work], civilizations: dict[str, Civilization],
+                  overrides: list[WorkOverride]) -> None:
+        """Sets or removes the claims the reviewed overrides correct; one that no longer changes anything fails."""
+        stale = []
+        for override in overrides:
+            own = claims[override.civilization_id]
+            current = next((claim for claim in own if claim.work.id == override.work_id), None)
+            if override.action == "remove":
+                if not current or not current.kept:
+                    stale.append(override.who)
+                    continue
+                current.verdict = "dropped: override"
+                continue
+            if current and current.kept and current.kind == override.claim:
+                stale.append(override.who)
+                continue
+            evidence = [f"override:{override.source}"]
+            claim = Claim(civilizations[override.civilization_id], works[override.work_id],
+                          evidence if override.claim == MADE_BY else [], evidence if override.claim != MADE_BY else [],
+                          [], OVERRIDDEN)
+            own[:] = sorted([c for c in own if c is not current] + [claim], key=lambda c: c.work.id)
+        if stale:
+            raise ValueError(f"Work overrides that no longer change anything: {'; '.join(stale)}")
 
     @staticmethod
     def _resolve(claims: dict[str, list[Claim]], borders: Borders) -> None:
@@ -747,12 +805,12 @@ class WorkCollector:
             bordered = [claim for claim in owners if claim.within_borders]
             losers = set()
             for claim in owners:
-                if claim.kind != MADE_BY and bordered and not claim.within_borders:
+                if claim.kind != MADE_BY and bordered and not claim.within_borders and not claim.overridden:
                     claim.verdict = f"dropped: capital only, within {bordered[0].civilization.name}"
                     losers.add(claim.civilization.id)
             for wide in owners:
                 outer = shapes[wide.civilization.id]
-                if wide.civilization.id in losers or wide.kind == MADE_BY or outer is None:
+                if wide.civilization.id in losers or wide.kind == MADE_BY or wide.overridden or outer is None:
                     continue
                 for narrow in owners:
                     inner = shapes[narrow.civilization.id]
@@ -788,7 +846,7 @@ class WorkCollector:
         for part, site in sorted(pairs, key=lambda pair: -max(works[pair[0]].editions, works[pair[1]].editions)):
             if part not in gone and site not in gone:
                 gone.add(site if works[part].editions > works[site].editions else part)
-        capitals = {claim.work.id for claim in kept if claim.verdict == "kept: capital (undated)"}
+        capitals = {claim.work.id for claim in kept if claim.verdict == "kept: capital" and not claim.work.important}
         if capitals != set(works):
             gone |= capitals
         ranked = sorted((work for qid, work in works.items() if qid not in gone), key=lambda work: -work.editions)

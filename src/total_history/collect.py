@@ -13,6 +13,7 @@ from total_history.conflict_maps import draw_maps, map_jobs, told_apart
 from total_history.conflicts import ConflictCollector
 from total_history.errata import apply_errata, apply_figure_errata, legacy_rejections, load_errata, passed_legacy
 from total_history.conflict_overrides import load_conflict_overrides
+from total_history.work_overrides import load_work_overrides
 from total_history.figure_overrides import load_figure_overrides
 from total_history.figures import Figure, FigureBuilder
 from total_history.http import Http
@@ -88,6 +89,10 @@ class DataPaths:
     @property
     def conflict_overrides(self) -> pathlib.Path:
         return self.root / "conflict_overrides.toml"
+
+    @property
+    def work_overrides(self) -> pathlib.Path:
+        return self.root / "work_overrides.toml"
 
     @property
     def figure_overrides(self) -> pathlib.Path:
@@ -286,7 +291,8 @@ def write_conflicts(paths: DataPaths, cache_dir: pathlib.Path) -> None:
 
 def write_works(paths: DataPaths, cache_dir: pathlib.Path) -> None:
     """Replaces the work files with those picked for the collected civilizations, each named after its article."""
-    documents = WorkCollector(Http(cache_dir)).collect(load_documents(paths.civilizations), load_documents(paths.figures))
+    documents = WorkCollector(Http(cache_dir)).collect(load_documents(paths.civilizations), load_documents(paths.figures),
+                                                       load_work_overrides(paths.work_overrides))
     if clashes := [slug for slug, count in Counter(document["slug"] for document in documents).items() if count > 1]:
         raise ValueError(f"Works share a file name: {', '.join(sorted(clashes))}")
     staging = paths.works.with_name(f"{paths.works.name}.partial")

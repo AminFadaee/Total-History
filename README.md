@@ -392,7 +392,7 @@ its English Wikipedia article links to, whose work infobox links to it, that Wik
 commissioner, creator, architect, owner or place of making of, that stand within 25 km of its capitals, or that its own
 figures made; the works on Vital Articles, the UNESCO World Heritage List and A History of the World in 100 Objects
 are candidates of every civilization. Cities still lived in, stations, airports, sports venues, hotels, tower blocks,
-offices, hospitals, treaties, wrecks, ports and islands are left out unless they are on one of those lists, and books
+offices, hospitals, treaties, wrecks, ports, islands, mountains, lakes and reservoirs are left out unless they are on one of those lists, and books
 are left for an axis of their own.
 
 A work is dated from Wikidata's inception and the infobox, and its start left empty when the two disagree by more
@@ -404,8 +404,10 @@ completed in it, as one of two claims:
   while the work was made, or Wikidata gives the civilization as its culture (Versailles by Louis XIV, Angkor Wat)
 - **Made in the realm:** the work stands within the civilization's drawn borders that year, or near a capital when no
   borders are drawn, and no other deck civilization of the time made it (the Taj Mahal, Notre-Dame); a painting with
-  no place of its own counts where the capital of its country of origin stood, and an undated site that was one of the
-  civilization's capitals is its pick only when it has nothing else (Koumbi Saleh for the Ghana Empire)
+  no place of its own counts where the capital of its country of origin stood, and a site that was one of the
+  civilization's capitals counts when it is undated, or older than the civilization and important (Vital Articles level
+  4, the 100 Objects, or a list with 50 language editions), and is its pick only when it has nothing else unless it is
+  important (Koumbi Saleh for the Ghana Empire, Hattusa for the Hittites)
 
 A work two civilizations keep goes to the one whose borders hold it when the other's claim rests on a capital alone,
 and to the smaller state when one's borders hold the other's; the rest are disputes and keep every claim. Each
@@ -504,6 +506,12 @@ with the page, quotes the passage and gives the date it was read; removing one, 
 itself, is an editorial choice that gives its reason in `note`. A conflict an entry takes out of a role is not used
 in another of that civilization's. An entry that no longer changes anything fails the run, so the list only holds what
 the rules still get wrong. Each entry was checked against the live page it cites.
+
+`data/work_overrides.toml` does the same for works. An entry names the work and its Wikidata id, the civilization and
+its id, and an action: `set` gives the civilization a `made by` or `made in the realm` claim on the work, citing and
+quoting its source with the date it was read, and the rules never drop it; `remove` takes a claim away with its reason
+in `note`. An entry never sets a date or a place, so a work the sources leave undated stays undated, and the cards
+that would ask for it are not made.
 
 A legacy line set by hand, for a civilization or a figure, is a sentence quoted as it stands (the name hidden for a
 figure), never a paraphrase, from an openly licensed source: the English Wikipedia article, or for a few the public-domain

@@ -111,7 +111,7 @@ def test_a_capital_site_is_picked_only_when_nothing_else_is_kept():
     koumbi = work("Q40", ("archaeological site",), 23)
     mosque = work("Q41", ("religious building",), 9)
     owner = civilization(500, 1300)
-    capital = Claim(owner, koumbi, [], ["place:capital Koumbi Saleh"], [], "kept: capital (undated)")
+    capital = Claim(owner, koumbi, [], ["place:capital Koumbi Saleh"], [], "kept: capital")
     other = Claim(owner, mosque, [], ["place:within borders in 900"], [], "kept: place and date")
     assert [built.id for built in WorkCollector._pick([capital])] == ["Q40"]
     assert [built.id for built in WorkCollector._pick([capital, other])] == ["Q41"]
@@ -120,3 +120,43 @@ def test_a_capital_site_is_picked_only_when_nothing_else_is_kept():
 def test_a_wide_infobox_range_gives_way_to_wikidatas_precise_date():
     aqsa = work(inception=705, box="built=7th–8th century")
     assert aqsa.begun == 705
+
+
+def test_an_important_capital_site_ranks_with_the_other_works():
+    hattusa = work("Q42", ("archaeological site",), 69, vital=4)
+    temple = work("Q43", ("religious building",), 30)
+    owner = civilization(-1650, -1180)
+    capital = Claim(owner, hattusa, [], ["place:capital Hattusa"], [], "kept: capital")
+    other = Claim(owner, temple, [], ["place:within borders in -1300"], [], "kept: place and date")
+    assert [built.id for built in WorkCollector._pick([capital, other])] == ["Q42", "Q43"]
+
+
+def test_a_work_override_cites_and_quotes_or_gives_its_reason(tmp_path):
+    from total_history.work_overrides import load_work_overrides
+    path = tmp_path / "work_overrides.toml"
+    path.write_text('[[work]]\nwork = "Qutb Minar"\nwork_id = "Q1"\ncivilization = "Test"\ncivilization_id = "Q9"\n'
+                    'action = "set"\nclaim = "made by"\n')
+    with pytest.raises(ValueError, match="cites"):
+        load_work_overrides(path)
+    path.write_text('[[work]]\nwork = "Qutb Minar"\nwork_id = "Q1"\ncivilization = "Test"\ncivilization_id = "Q9"\n'
+                    'action = "remove"\n')
+    with pytest.raises(ValueError, match="reason"):
+        load_work_overrides(path)
+
+
+def override(action: str, claim: str = "made by"):
+    import datetime
+    from total_history.work_overrides import WorkOverride
+    return WorkOverride("Work", "Q1", "Test", "Q9", action, claim, "https://en.wikipedia.org/wiki/Work", "A quote.",
+                        retrieved=datetime.date(2026, 11, 28), note="Not this civilization's.")
+
+
+def test_overrides_set_and_remove_claims_and_fail_when_stale():
+    owner, built = civilization(1000, 1300), work()
+    claims = {"Q9": []}
+    WorkCollector._override(claims, {"Q1": built}, {"Q9": owner}, [override("set")])
+    assert [(claim.kind, claim.overridden) for claim in claims["Q9"]] == [("made by", True)]
+    with pytest.raises(ValueError, match="no longer change"):
+        WorkCollector._override(claims, {"Q1": built}, {"Q9": owner}, [override("set")])
+    WorkCollector._override(claims, {"Q1": built}, {"Q9": owner}, [override("remove")])
+    assert not claims["Q9"][0].kept
