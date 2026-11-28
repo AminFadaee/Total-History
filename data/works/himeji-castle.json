@@ -1,0 +1,39 @@
+{
+  "id": "Q188754",
+  "slug": "himeji-castle",
+  "name": "Himeji Castle",
+  "wikipedia": "Himeji Castle",
+  "kinds": [
+    "building",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1347,
+    null
+  ],
+  "date_source": "both",
+  "editions": 74,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Himeji castle in may 2015.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Akamatsu Norimura Toyotomi Hideyoshi Ikeda Terumasa Honda Tadamasa"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1154406",
+      "name": "Ashikaga Shogunate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1347"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

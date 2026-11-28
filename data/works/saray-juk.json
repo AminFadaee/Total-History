@@ -1,0 +1,45 @@
+{
+  "id": "Q2996387",
+  "slug": "saray-juk",
+  "name": "Saray-Jük",
+  "wikipedia": "Saray-Jük",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Sarayshyk 2020.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q1433867",
+      "name": "Kazakh Khanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Saray-Jük"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q631210",
+      "name": "Nogai Horde",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Saray-Jük"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

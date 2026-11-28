@@ -10,8 +10,8 @@
     "structure"
   ],
   "years": [
-    801,
-    900
+    800,
+    null
   ],
   "date_source": "both",
   "editions": 29,
@@ -29,7 +29,7 @@
       "name": "Pala Empire",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in 801",
+        "place:within borders in 800",
         "mutual"
       ],
       "nested": false,

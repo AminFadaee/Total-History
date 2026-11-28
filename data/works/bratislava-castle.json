@@ -1,0 +1,38 @@
+{
+  "id": "Q593311",
+  "slug": "bratislava-castle",
+  "name": "Bratislava Castle",
+  "wikipedia": "Bratislava Castle",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1431,
+    null
+  ],
+  "date_source": "both",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bratislava - Burg (a).JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q171150",
+      "name": "Kingdom of Hungary",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1431",
+        "place:near capital Bratislava",
+        "infobox:controlled_by"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

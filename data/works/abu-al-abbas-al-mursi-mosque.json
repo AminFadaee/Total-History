@@ -1,0 +1,40 @@
+{
+  "id": "Q1323845",
+  "slug": "abu-al-abbas-al-mursi-mosque",
+  "name": "El-Mursi Abul Abbas Mosque",
+  "wikipedia": "Abu al-Abbas al-Mursi Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1307,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 26,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Mosque of Abu Abbas al-Mursi.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Mario Rossi",
+    "founded_by": "Zain al-Din al-Qattan"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q282428",
+      "name": "Mamluk Sultanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1307"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

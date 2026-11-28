@@ -1,0 +1,38 @@
+{
+  "id": "Q603841",
+  "slug": "bubastis",
+  "name": "Bubastis",
+  "wikipedia": "Bubastis",
+  "kinds": [
+    "archaeological site",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 40,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Bubastis 011.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q737629",
+      "name": "Twenty-second Dynasty of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Bubastis"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

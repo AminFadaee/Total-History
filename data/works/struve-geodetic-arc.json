@@ -1,0 +1,37 @@
+{
+  "id": "Q192243",
+  "slug": "struve-geodetic-arc",
+  "name": "Struve Geodetic Arc",
+  "wikipedia": "Struve Geodetic Arc",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1797,
+    1854
+  ],
+  "date_source": "parts",
+  "editions": 62,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Hammerfest, fuglenes, memoriale per l'arco geodetico di struve, misurato a partire da qui, colonna 02.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Friedrich Georg Wilhelm von Struve"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q34266",
+      "name": "Russian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1797"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

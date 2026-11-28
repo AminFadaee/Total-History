@@ -8,8 +8,8 @@
     "structure"
   ],
   "years": [
-    -700,
-    -601
+    -800,
+    null
   ],
   "date_source": "infobox",
   "editions": 25,
@@ -23,14 +23,16 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q10914393",
-      "name": "Neo-Assyrian Empire",
+      "id": "Q48685",
+      "name": "Kingdom of Judah",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in -700"
+        "place:within borders in -800",
+        "place:near capital Jerusalem",
+        "mutual"
       ],
       "nested": false,
-      "rank": 3
+      "rank": 1
     }
   ]
 }

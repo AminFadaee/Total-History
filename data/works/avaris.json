@@ -1,39 +1,39 @@
 {
-  "id": "Q206231",
-  "slug": "citadel-of-aleppo",
-  "name": "Citadel of Aleppo",
-  "wikipedia": "Citadel of Aleppo",
+  "id": "Q309282",
+  "slug": "avaris",
+  "name": "Avaris",
+  "wikipedia": "Avaris",
   "kinds": [
     "archaeological site",
-    "fortification",
     "monument",
     "structure",
     "work of art"
   ],
   "years": [
-    1101,
-    1200
+    null,
+    null
   ],
-  "date_source": "both",
-  "editions": 30,
+  "date_source": "",
+  "editions": 38,
   "vital_level": null,
   "unesco": false,
   "hundred_objects": false,
   "notable": true,
-  "image": "Citadel of Aleppo.jpg",
+  "image": "Lower Egypt-en.png",
   "makers": {},
   "infobox_makers": {},
   "disputed": false,
   "claims": [
     {
-      "id": "Q282428",
-      "name": "Mamluk Sultanate",
+      "id": "Q192319",
+      "name": "Hyksos",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in 1250"
+        "place:capital Avaris",
+        "mutual"
       ],
       "nested": false,
-      "rank": 2
+      "rank": 1
     }
   ]
 }

@@ -9,7 +9,7 @@
     "structure"
   ],
   "years": [
-    606,
+    1420,
     null
   ],
   "date_source": "both",
@@ -31,11 +31,14 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q7405",
-      "name": "Sui Dynasty",
+      "id": "Q9903",
+      "name": "Ming Dynasty",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in 606"
+        "place:within borders in 1420",
+        "place:near capital Beijing",
+        "infobox:embedded",
+        "mutual"
       ],
       "nested": false,
       "rank": 1

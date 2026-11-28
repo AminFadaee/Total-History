@@ -7,10 +7,10 @@
     "structure"
   ],
   "years": [
-    null,
-    null
+    -312,
+    -244
   ],
-  "date_source": "disputed",
+  "date_source": "both",
   "editions": 59,
   "vital_level": 5,
   "unesco": true,
@@ -31,14 +31,16 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q2277",
-      "name": "Roman Empire",
-      "claim": "made by",
+      "id": "Q17167",
+      "name": "Roman Republic",
+      "claim": "made in the realm",
       "evidence": [
-        "figure:infobox builder:Trajan"
+        "place:within borders in -312",
+        "place:near capital Rome",
+        "mutual"
       ],
       "nested": false,
-      "rank": 7
+      "rank": 1
     }
   ]
 }

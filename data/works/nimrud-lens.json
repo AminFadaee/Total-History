@@ -1,0 +1,36 @@
+{
+  "id": "Q2205286",
+  "slug": "nimrud-lens",
+  "name": "Nimrud lens",
+  "wikipedia": "Nimrud lens",
+  "kinds": [
+    "artifact"
+  ],
+  "years": [
+    -750,
+    -710
+  ],
+  "date_source": "both",
+  "editions": 22,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Nimrud lens British Museum.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q10914393",
+      "name": "Neo-Assyrian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -750",
+        "place:near capital Nimrud"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

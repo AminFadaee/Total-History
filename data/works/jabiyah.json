@@ -1,31 +1,32 @@
 {
-  "id": "Q16002763",
-  "slug": "amarna-letter-ea-19",
-  "name": "Amarna letter EA 19",
-  "wikipedia": "Amarna letter EA 19",
+  "id": "Q3607443",
+  "slug": "jabiyah",
+  "name": "Jabiyah",
+  "wikipedia": "Jabiyah",
   "kinds": [
-    "artifact"
+    "archaeological site"
   ],
   "years": [
-    -1386,
+    null,
     null
   ],
-  "date_source": "both",
-  "editions": 4,
+  "date_source": "",
+  "editions": 15,
   "vital_level": null,
   "unesco": false,
   "hundred_objects": false,
-  "notable": false,
+  "notable": true,
   "image": null,
   "makers": {},
   "infobox_makers": {},
   "disputed": false,
   "claims": [
     {
-      "id": "Q178665",
-      "name": "Mitanni",
-      "claim": "weak",
+      "id": "Q733668",
+      "name": "Ghassanids",
+      "claim": "made in the realm",
       "evidence": [
+        "place:capital Jabiyah",
         "mutual"
       ],
       "nested": false,

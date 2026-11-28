@@ -1,0 +1,40 @@
+{
+  "id": "Q4132",
+  "slug": "summer-palace",
+  "name": "Summer Palace",
+  "wikipedia": "Summer Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    1751,
+    1895
+  ],
+  "date_source": "parts",
+  "editions": 59,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Longevity Hill of the Summer Palace.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q8733",
+      "name": "Qing Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1751",
+        "place:near capital Beijing",
+        "wikidata:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

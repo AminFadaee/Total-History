@@ -1,0 +1,55 @@
+{
+  "id": "Q311243",
+  "slug": "wanderer-above-the-sea-of-fog",
+  "name": "Wanderer above the Sea younes non non non ci je ne le connais plus je t envoie moi",
+  "wikipedia": "Wanderer Above the Sea of Fog",
+  "kinds": [
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    1818,
+    null
+  ],
+  "date_source": "both",
+  "editions": 47,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Friedrich, Caspar David - Wanderer über dem Nebelmeer.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q104884",
+        "name": "Caspar David Friedrich"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Caspar David Friedrich"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q154741",
+      "name": "Confederation of the Rhine",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:origin Germany, its capital within borders in 1813"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q151624",
+      "name": "German Confederation",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:origin Germany, its capital within borders in 1818"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,39 +1,38 @@
 {
-  "id": "Q2491478",
-  "slug": "penataran",
-  "name": "Penataran",
-  "wikipedia": "Penataran",
+  "id": "Q1815305",
+  "slug": "qashliq",
+  "name": "Isker",
+  "wikipedia": "Qashliq",
   "kinds": [
     "archaeological site",
-    "building",
-    "religious building",
+    "fortification",
     "structure"
   ],
   "years": [
-    1401,
-    1500
+    null,
+    null
   ],
-  "date_source": "infobox",
-  "editions": 15,
+  "date_source": "",
+  "editions": 32,
   "vital_level": null,
   "unesco": false,
   "hundred_objects": false,
   "notable": true,
-  "image": "Candi Panataran 34200113.jpg",
+  "image": "Стелла с обозначением места города Искер.jpg",
   "makers": {},
   "infobox_makers": {},
   "disputed": false,
   "claims": [
     {
-      "id": "Q49326",
-      "name": "Majapahit",
+      "id": "Q190513",
+      "name": "Khanate of Sibir",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in 1401",
+        "place:capital Qashliq",
         "mutual"
       ],
       "nested": false,
-      "rank": 3
+      "rank": 1
     }
   ]
 }

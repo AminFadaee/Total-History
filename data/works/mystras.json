@@ -1,0 +1,39 @@
+{
+  "id": "Q19053",
+  "slug": "mystras",
+  "name": "Mystras",
+  "wikipedia": "Mystras",
+  "kinds": [
+    "archaeological site",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1301,
+    1401
+  ],
+  "date_source": "parts",
+  "editions": 49,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Palace at Mystras by Joy of Museums.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in 1301",
+        "style-name:Byzantine architecture; Byzantine Empire"
+      ],
+      "nested": false,
+      "rank": 5
+    }
+  ]
+}

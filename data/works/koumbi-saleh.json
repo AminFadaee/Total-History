@@ -1,0 +1,36 @@
+{
+  "id": "Q682728",
+  "slug": "koumbi-saleh",
+  "name": "Koumbi Saleh",
+  "wikipedia": "Koumbi Saleh",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Archaeological site of Koumbi Saleh.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q206789",
+      "name": "Ghana Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Koumbi Saleh",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

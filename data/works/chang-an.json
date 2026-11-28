@@ -1,0 +1,107 @@
+{
+  "id": "Q6501000",
+  "slug": "chang-an",
+  "name": "Chang'an",
+  "wikipedia": "Chang'an",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 44,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "ChinaTrip2005-110.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q7209",
+      "name": "Han Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Chang'an",
+        "wikidata:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q7352",
+      "name": "Jin dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Chang'an",
+        "wikidata:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q875305",
+      "name": "Northern Wei",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Chang'an",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q7405",
+      "name": "Sui Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Chang'an",
+        "wikidata:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q9683",
+      "name": "Tang Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Chang'an",
+        "wikidata:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q1143164",
+      "name": "Western Wei",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Chang'an",
+        "wikidata:country",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q504769",
+      "name": "Xin Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Chang'an",
+        "mutual"
+      ],
+      "nested": true,
+      "rank": null
+    }
+  ]
+}

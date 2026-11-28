@@ -1,0 +1,36 @@
+{
+  "id": "Q283680",
+  "slug": "carchemish",
+  "name": "Carchemish",
+  "wikipedia": "Carchemish",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -1321,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 43,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Museum of Anatolian Civilizations091.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q178665",
+      "name": "Mitanni",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -1321",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}
