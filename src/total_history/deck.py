@@ -7,18 +7,26 @@ import unicodedata
 from collections import Counter
 from dataclasses import dataclass
 from datetime import date
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 import genanki
 
 from total_history.dates import Span, centuries, period_label
 from total_history.legacy import repeats
 from total_history.photos import PictureKind
+from total_history.tone import enhanced
 
 DECK_NAME = "Total History"
 CIVILIZATION_MODEL_ID = 1_812_604_221
 FIGURE_MODEL_ID = 1_812_604_222
 CONFLICT_MODEL_ID = 1_812_604_223
+WORK_MODEL_ID = 1_812_604_224
+MAKER_ROLES = {"commissioned by": "Commissioned by", "architect": "Architect", "creator": "Made by",
+               "designed by": "Designed by", "main building contractor": "Built by"}
+CLAIM_PHRASES = {"made by": "Made by {}", "made in the realm": "Made in the realm of {}", "weak": "Linked to {}"}
+COMMONS_PAGE = "https://commons.wikimedia.org/wiki/File:{}"
+WHEN_SPREAD_YEARS = 300
+MAKERS_SHOWN = 3
 MAX_SIDE_NAMES = 4
 WHEN_VITAL_LEVEL = 4
 ROLE_PHRASES = {"founding": "Brought about {}", "ending": "Ended {}", "central": "Defining conflict of {}",
@@ -74,6 +82,10 @@ def figure_guid(qid: str) -> str:
 
 def conflict_guid(qid: str) -> str:
     return genanki.guid_for("conflict", qid)
+
+
+def work_guid(qid: str) -> str:
+    return genanki.guid_for("work", qid)
 
 
 def stable_id(name: str) -> int:
@@ -277,6 +289,33 @@ CONFLICT_TEMPLATES = (
 CONFLICT_FIELDS = ("Id", "Name", "Years", "AskYears", "Sides", "AskSides", "Map", "AskMap", "Summary", "Result", "Roles",
                    "YearsNote")
 
+WORK_TITLE = '{{Name}}<div class="subtitle">{{Years}}</div>'
+WORK_PICTURE = '<div class="value image photo">{{Picture}}</div>'
+WORK_PICTURE_LINKED = '<div class="value image photo">{{Picture}}' + conditional(
+    "PictureLink", '<div class="credit"><a href="{{PictureLink}}">Wikimedia Commons</a></div>') + '</div>'
+WORK_INFO = info(("How", "How"), ("Makers", "Makers"))
+WORK_THUMBNAIL = conditional("Picture", WORK_PICTURE_LINKED)
+
+WORK_TEMPLATES = (
+    Template("Picture", ("Picture",),
+             face(UNKNOWN_ENTITY, "Which civilization", WORK_PICTURE),
+             face(entity(WORK_TITLE, answered=True), "Which civilization", value("{{Civilization}}", answered=True))
+             + WORK_PICTURE_LINKED + WORK_INFO),
+    Template("Which civilization", ("Civilization",),
+             face(entity("{{Name}}"), "Which civilization", UNKNOWN_VALUE),
+             face(entity(WORK_TITLE), "Which civilization", value("{{Civilization}}", answered=True)) + WORK_INFO
+             + WORK_THUMBNAIL),
+    Template("When", ("AskYears",),
+             face(entity("{{Name}}"), "When", UNKNOWN_VALUE) + '<div class="about">{{Civilization}}</div>',
+             face(entity("{{Name}}"), "When", value("{{Years}}", answered=True)) + WORK_INFO + WORK_THUMBNAIL),
+    Template("Maker", ("Maker",),
+             face(entity("{{Name}}"), "{{MakerRole}}", UNKNOWN_VALUE),
+             face(entity(WORK_TITLE), "{{MakerRole}}", value("{{Maker}}", answered=True)) + WORK_INFO + WORK_THUMBNAIL),
+)
+
+WORK_FIELDS = ("Id", "Name", "Years", "AskYears", "Civilization", "How", "Makers", "Picture", "PictureLink", "MakerRole",
+               "Maker")
+
 CSS = """
 .card {
   --text: #1d1d1f; --muted: #8a8a8e; --faint: #c2c2c8; --accent: #0a66c2;
@@ -306,6 +345,7 @@ CSS = """
 .portrait img { max-height: 260px; max-width: 100%; border-radius: 6px; }
 .photo img { max-height: 55vh; max-width: 100%; border-radius: 6px; }
 .credit { font-size: 12px; color: var(--muted); margin-top: 4px; }
+.credit a { color: inherit; text-decoration: none; }
 .note { font-size: 14px; color: var(--muted); margin: 8px auto 0; max-width: 32em; }
 .links { display: flex; justify-content: center; gap: 20px; margin-top: 22px; }
 .links a { color: var(--muted); line-height: 0; opacity: .8; }
@@ -636,10 +676,69 @@ def conflict_tags(document: dict, tier: str) -> list[str]:
     return tags
 
 
-def study_order(civilizations: list[dict], figures: list[dict], conflicts: list[dict] = ()) -> dict[str, int]:
+def work_claims(document: dict) -> list[dict]:
+    """The claims a card names: a state nested in another claimant gives way to the more specific one."""
+    return [claim for claim in document["claims"] if not claim["nested"]] or document["claims"]
+
+
+def work_years_text(document: dict) -> str:
+    """'1631–1653', '447–432 BC', '6th century BC' for a date the sources give only to the century."""
+    start, end = document["years"]
+    if start is None:
+        return ""
+    if end is not None and (end - start + 1) in (100, 1000) and Span(start, end).label() != Span(start, start).label():
+        return Span(start, end).label()
+    return Span(start, start).label() if end is None or end == start else period_label(Span(start, start), Span(end, end))
+
+
+def work_years_asked(document: dict, starts: dict[str, int]) -> bool:
+    """A work is asked for its date when it has one and its claimants are not centuries apart, as the Great Wall's
+    Qin and Ming builders are."""
+    claimed = [starts[claim["name"]] for claim in work_claims(document) if claim["name"] in starts]
+    return document["years"][0] is not None and (not claimed or max(claimed) - min(claimed) <= WHEN_SPREAD_YEARS)
+
+
+def work_maker(document: dict, figures: set[str]) -> tuple[str, str]:
+    """The role and name of the work's first maker who is one of the deck's figures: Louis XIV for Versailles."""
+    return next(((MAKER_ROLES[role], person["name"]) for role, people in document["makers"].items() if role in MAKER_ROLES
+                 for person in people if person["id"] in figures), ("", ""))
+
+
+def makers_text(document: dict) -> str:
+    """'Architect: Ahmad Lahori · Commissioned by: Louis XIV of France', or the infobox's makers when Wikidata has none."""
+    named = {role: [person["name"] for person in people] for role, people in document["makers"].items()} \
+        or {name.replace("_", " "): [text] for name, text in document["infobox_makers"].items()}
+    return " · ".join(f"{escaped(role.capitalize())}: {joined(names[:MAKERS_SHOWN])}"
+                      + (f" +{len(names) - MAKERS_SHOWN} more" if len(names) > MAKERS_SHOWN else "")
+                      for role, names in named.items())
+
+
+def work_tier(document: dict, tiers: dict[str, str]) -> str:
+    """The highest tier of the civilizations that picked it."""
+    pickers = [claim["name"] for claim in document["claims"] if claim["rank"]] or [claim["name"] for claim in work_claims(document)]
+    return min((tiers[name] for name in pickers if name in tiers), key=TIERS.index, default="Extended")
+
+
+def work_tags(document: dict, tier: str, civilizations: dict[str, dict]) -> list[str]:
+    """Tagged with its claimants; its centuries from its own date, or the first claimant's period when it is undated,
+    and the first claimant's modern countries."""
+    names = [claim["name"] for claim in work_claims(document)]
+    tags = [tag("Category", "Works")] + [tag("Civilization", name) for name in names] + tier_tags(tier)
+    start, end = document["years"]
+    first = civilizations.get(names[0]) if names else None
+    if start is not None:
+        tags += [century_tag(number) for number in centuries(start, end if end is not None else start)]
+    elif first and first["period"]["confirmed"]:
+        tags += [century_tag(number) for number in centuries(first["period"]["start"]["earliest"],
+                                                             first["period"]["end"]["latest"])]
+    return tags + [tag("Country", country) for country in (first["modern_countries"][:MAX_COUNTRY_TAGS] if first else [])]
+
+
+def study_order(civilizations: list[dict], figures: list[dict], conflicts: list[dict] = (),
+                works: list[dict] = ()) -> dict[str, int]:
     """The position of each note among the new cards: the Essential tier first, then Core, then Extended, and within
     a tier civilizations by when they began, each followed by the tier's people filed first under it, by birth, then
-    the tier's conflicts it is first named in, by date; someone or something whose civilization is in another tier, or
+    the tier's conflicts it is first named in, by date, then the tier's works it picked; someone or something whose civilization is in another tier, or
     not in the deck, comes where its own years begin."""
     starts = {document["name"]: start_year(document) for document in civilizations}
     tiers = {document["name"]: TIERS.index(document["tier"]) for document in civilizations}
@@ -657,17 +756,25 @@ def study_order(civilizations: list[dict], figures: list[dict], conflicts: list[
         home = next((name for name in role_civilizations(document) if name in starts and tiers[name] == tier), None)
         places[document["id"]] = (tier, starts[home], home, 2, began, document["title"]) if home \
             else (tier, began, document["title"], 2, began, "")
+    for document in works:
+        tier, began = TIERS.index(work_tier(document, named_tiers)), document["years"][0] or 0
+        home = next((claim["name"] for claim in document["claims"] if claim["rank"] and claim["name"] in starts
+                     and tiers[claim["name"]] == tier), None)
+        places[document["id"]] = (tier, starts[home], home, 3, began, document["name"]) if home \
+            else (tier, began, document["name"], 3, began, "")
     return {identity: position for position, identity in enumerate(sorted(places, key=places.get), start=1)}
 
 
 class MediaLibrary:
-    def __init__(self, data_dir: pathlib.Path, build_dir: pathlib.Path):
+    def __init__(self, data_dir: pathlib.Path, build_dir: pathlib.Path, plain: bool = False):
         self.data_dir = data_dir
+        self.plain = plain
         self.build_dir = build_dir
         self.files: set[str] = set()
         self.missing: list[pathlib.Path] = []
 
-    def image(self, relative: str) -> str:
+    def image(self, relative: str, enhance: bool = False) -> str:
+        """The image as an Anki media file; a photo meant for study is enhanced unless the deck is built plain."""
         if not relative:
             return ""
         source = self.data_dir / relative
@@ -677,18 +784,20 @@ class MediaLibrary:
         target = self.build_dir / f"{MEDIA_PREFIX}-{source.parent.name}-{source.name}"
         if not target.exists() or target.stat().st_mtime < source.stat().st_mtime:
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_bytes(source.read_bytes())
+            data = source.read_bytes()
+            target.write_bytes(enhanced(data) if enhance and not self.plain else data)
         self.files.add(str(target))
         return f'<img src="{target.name}">'
 
 
 class DeckBuilder:
-    def __init__(self, data_dir: pathlib.Path, build_dir: pathlib.Path):
-        self.media = MediaLibrary(data_dir, build_dir / "media")
+    def __init__(self, data_dir: pathlib.Path, build_dir: pathlib.Path, plain_images: bool = False):
+        self.media = MediaLibrary(data_dir, build_dir / "media", plain_images)
         self.civilization_model = self._model(CIVILIZATION_MODEL_ID, f"{DECK_NAME} civilization",
                                               CIVILIZATION_FIELDS, CIVILIZATION_TEMPLATES)
         self.figure_model = self._model(FIGURE_MODEL_ID, f"{DECK_NAME} figure", FIGURE_FIELDS, FIGURE_TEMPLATES)
         self.conflict_model = self._model(CONFLICT_MODEL_ID, f"{DECK_NAME} conflict", CONFLICT_FIELDS, CONFLICT_TEMPLATES)
+        self.work_model = self._model(WORK_MODEL_ID, f"{DECK_NAME} work", WORK_FIELDS, WORK_TEMPLATES)
         self.root = genanki.Deck(stable_id(DECK_NAME), DECK_NAME, description())
         self.notes = 0
 
@@ -761,6 +870,27 @@ class DeckBuilder:
         self._add(self.conflict_model, CONFLICT_FIELDS, CONFLICT_TEMPLATES, values, conflict_tags(document, tier),
                   conflict_guid(document["id"]), position)
 
+    def add_work(self, document: dict, tier: str, position: int, civilizations: dict[str, dict], figures: set[str],
+                 starts: dict[str, int]) -> None:
+        claims = work_claims(document)
+        role, maker = work_maker(document, figures)
+        values = {
+            "Id": document["id"],
+            "Name": escaped(document["name"]),
+            "Years": escaped(work_years_text(document)),
+            "AskYears": "yes" if work_years_asked(document, starts) else "",
+            "Civilization": escaped(" or ".join(claim["name"] for claim in claims)),
+            "How": "<br>".join(escaped(CLAIM_PHRASES[claim["claim"]].format(claim["name"])) for claim in claims),
+            "Makers": makers_text(document),
+            "Picture": self.media.image(document.get("picture", ""), enhance=True),
+            "PictureLink": html.escape(COMMONS_PAGE.format(quote(document["image"].replace(" ", "_"))))
+                           if document["image"] else "",
+            "MakerRole": escaped(role),
+            "Maker": escaped(maker),
+        }
+        self._add(self.work_model, WORK_FIELDS, WORK_TEMPLATES, values, work_tags(document, tier, civilizations),
+                  work_guid(document["id"]), position)
+
     def write(self, output: pathlib.Path) -> None:
         if self.media.missing:
             raise FileNotFoundError(f"{len(self.media.missing)} media files are missing, e.g. {self.media.missing[0]}")
@@ -797,18 +927,22 @@ def start_year(document: dict) -> int:
     return start["earliest"] if start else document["map_year"]
 
 
-def build_deck(civilizations: list[dict], figures: list[dict], conflicts: list[dict], data_dir: pathlib.Path,
-               build_dir: pathlib.Path, output: pathlib.Path) -> None:
-    builder = DeckBuilder(data_dir, build_dir)
+def build_deck(civilizations: list[dict], figures: list[dict], conflicts: list[dict], works: list[dict],
+               data_dir: pathlib.Path, build_dir: pathlib.Path, output: pathlib.Path, plain_images: bool = False) -> None:
+    builder = DeckBuilder(data_dir, build_dir, plain_images)
     turns = turning_points(conflicts)
     conflicts = [document for document in conflicts if conflict_asked(document)]
     maps = {document["name"]: document["map"] for document in civilizations}
     tiers = {document["name"]: document["tier"] for document in civilizations}
-    reversible, positions = told_apart(figures), study_order(civilizations, figures, conflicts)
+    reversible, positions = told_apart(figures), study_order(civilizations, figures, conflicts, works)
     for document in civilizations:
         builder.add_civilization(document, positions[document["id"]], turns.get(document["id"]))
     for document in figures:
         builder.add_figure(document, maps, positions[document["id"]], document["id"] in reversible)
     for document in conflicts:
         builder.add_conflict(document, conflict_tier(document, tiers), positions[document["id"]])
+    by_name, people = {document["name"]: document for document in civilizations}, {document["id"] for document in figures}
+    starts = {document["name"]: start_year(document) for document in civilizations}
+    for document in works:
+        builder.add_work(document, work_tier(document, tiers), positions[document["id"]], by_name, people, starts)
     builder.write(output)

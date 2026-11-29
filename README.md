@@ -17,8 +17,8 @@ empty otherwise. A reviewed list of sourced overrides fills or corrects what the
 
 ## The deck
 
-One deck with three note types; each kind of question is its own card type. The civilization is the hub and every figure and
-conflict links to one, so the cards build a web: Cyrus → Achaemenid Empire → its map, its neighbours, what came before and
+One deck with four note types; each kind of question is its own card type. The civilization is the hub and every figure,
+conflict and work links to one, so the cards build a web: Cyrus → Achaemenid Empire → its map, its neighbours, what came before and
 after, and the war that ended it.
 
 ### Civilization notes
@@ -168,15 +168,41 @@ A conflict has a map when Wikidata gives its battlefield, it is not a big war, a
 deck civilization Cliopatria draws in its first year within 7 degrees of the battlefield, so both sides are in view. The map is framed on the battlefield, which is crossed; only the
 two sides' civilizations are painted, each side in its own colour and named in white, and the world inset shows both.
 
+### Work notes
+
+| Card | Question | Answer | Made only when |
+|---|---|---|---|
+| Picture | a photo of the work: which civilization | Mughal Empire | it has a picture on Wikidata |
+| Which civilization | Which civilization: Parthenon | Classical Athens | always |
+| When | When: Persepolis, with its civilization as a hint | 6th century BC | the sources date it, and its civilizations are not centuries apart (the Great Wall's Qin and Ming builders) |
+| Maker | Commissioned by: Palace of Versailles | Louis XIV of France | Wikidata names one of the deck's figures as its commissioner, creator, architect, designer or builder |
+
+<p>
+  <img src="docs/samples/work-picture.webp" width="49%" alt="Picture card for the Taj Mahal">
+  <img src="docs/samples/work-which.webp" width="49%" alt="Which civilization card for the Parthenon">
+  <img src="docs/samples/work-when.webp" width="49%" alt="When card for Persepolis">
+  <img src="docs/samples/work-maker.webp" width="49%" alt="Maker card for the Palace of Versailles">
+</p>
+
+The works are each civilization's great works (see [Works](#works) below). A work two civilizations claim names both
+("Duchy of Milan or Republic of Florence"), and the back says how each made it: "Made by Mughal Empire" when the state,
+its ruler or its people made it, "Made in the realm of Classical Athens" when it was made in its territory under its
+rule. The back lists the makers Wikidata or the infobox names, and its date to the precision the sources give, so a
+work dated only to the century reads "6th century BC". A work the sources leave undated has no When card. Photos come
+from Wikimedia Commons, linked from the back, and get an automatic contrast, brightness and clarity correction when the
+deck is built (`--plain-images` on `deck` keeps them as they are).
+
 ### Tags
 
 Notes are tagged so you can filter or suspend groups of them:
 
-- category: `TH::Category::Civilizations`, `TH::Category::Figures` or `TH::Category::Conflicts`
-- civilization: `TH::Civilization::Sasanian_Empire`, on the civilization and on every figure and conflict linked to it
-- century: `TH::Century::BC::06th`, `TH::Century::AD::03rd`, every century of a civilization's period or a figure's life
+- category: `TH::Category::Civilizations`, `TH::Category::Figures`, `TH::Category::Conflicts` or `TH::Category::Works`
+- civilization: `TH::Civilization::Sasanian_Empire`, on the civilization and on every figure, conflict and work linked to it
+- century: `TH::Century::BC::06th`, `TH::Century::AD::03rd`, every century of a civilization's period, a figure's life or a work's
+  dates (an undated work takes its civilization's)
 - country: `TH::Country::Iran`, the main modern countries of a civilization and its home region, or today's country
-  where a figure was born when the sources agree on the birthplace, as their card names it
+  where a figure was born when the sources agree on the birthplace, as their card names it, or a work's first
+  civilization's countries
 - occupation: `TH::Occupation::Philosopher`, for figures
 - tier: `TH::Tier::Essential` for the civilizations on Wikipedia's 1,000 vital articles (Vital Articles level 3), about
   20, which also carry `TH::Tier::Core`; `TH::Tier::Core` for those on its 10,000 (level 4), and for those on
@@ -198,16 +224,17 @@ Notes are tagged so you can filter or suspend groups of them:
   a period, stay Extended). A figure is `TH::Tier::Core` when on Wikipedia's 10,000 vital articles (Vital Articles
   level 4), about 890 people; those of them with an article in at least 150 Wikipedia languages are `TH::Tier::Essential`
   too (Aristotle, Napoleon, Marie Curie), about 150; everyone else is `TH::Tier::Extended`. A conflict takes the
-  highest tier of the civilizations it is linked to
+  highest tier of the civilizations it is linked to, and a work the highest of those that picked it
 
 The back of every card ends with a row of small links that open in your browser: the Wikipedia article, a Google Images
 search and a YouTube search for the civilization or person.
 
 New cards come a tier at a time, Essential first, then Core, then Extended, and within a tier in the order of history:
 civilizations by when they began, each followed by the tier's people filed first under it, by birth, then by its
-conflicts of the tier, by date; someone or something whose civilization is in another tier, or has no card, comes where
+conflicts of the tier, by date, then the works it picked; someone or something whose civilization is in another tier, or has no card, comes where
 its own years begin. The Essential tier is about 600 cards, a month at twenty new cards a day; the conflicts add about
-800 cards in all, with the 100 Rise and 200 Fall cards.
+800 cards in all, with the 100 Rise and 200 Fall cards, and the works about 2,100: a picture and a name card for
+nearly each of the 704, about 600 When cards and 80 Maker cards.
 
 To study one kind of question, make a filtered deck from a search such as `card:Capital`,
 `tag:TH::Category::Figures` or `tag:TH::Tier::Essential`. To skip a kind, find it in the browser and suspend the

@@ -55,6 +55,10 @@ SAMPLES = (
     Sample("Total History conflict", "Who fought", "Battle of Carrhae", "conflict-who-fought.webp"),
     Sample("Total History conflict", "Which conflict", "Battle of Carrhae", "conflict-which.webp"),
     Sample("Total History conflict", "When", "Punic Wars", "conflict-when.webp"),
+    Sample("Total History work", "Picture", "Taj Mahal", "work-picture.webp"),
+    Sample("Total History work", "Which civilization", "Parthenon", "work-which.webp"),
+    Sample("Total History work", "When", "Persepolis", "work-when.webp"),
+    Sample("Total History work", "Maker", "Palace of Versailles", "work-maker.webp"),
 )
 
 

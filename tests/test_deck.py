@@ -10,7 +10,8 @@ import pytest
 
 from total_history.deck import (CIVILIZATION_TEMPLATES, CONFLICT_TEMPLATES, FIGURE_TEMPLATES, LINKS, capital_asked,
                                 civilization_guid, conflict_asked, conflict_guid, figure_guid, figure_tier, known_for, named_after,
-                                roles_text, sides_asked, turning_points, years_note, sides_text, study_order, told_apart, years_asked, years_text)
+                                roles_text, sides_asked, turning_points, years_note, sides_text, study_order, told_apart, years_asked, years_text,
+                                makers_text, work_maker, work_tier, work_years_asked, work_years_text)
 
 DECK = pathlib.Path(__file__).resolve().parents[1] / "build" / "total_history.apkg"
 MEDIA_REFERENCE = re.compile(r'src="([^"]+)"')
@@ -103,10 +104,10 @@ def package() -> dict:
     return {"media": media, "models": models, "notes": notes, "cards": cards}
 
 
-def test_the_deck_holds_every_civilization_figure_and_conflict_once(package, civilizations, figures, conflicts):
+def test_the_deck_holds_every_civilization_figure_conflict_and_work_once(package, civilizations, figures, conflicts, works):
     guids = [guid for _, guid, _, _ in package["notes"]]
     asked = [document for document in conflicts.values() if conflict_asked(document)]
-    assert len(guids) == len(set(guids)) == len(civilizations) + len(figures) + len(asked)
+    assert len(guids) == len(set(guids)) == len(civilizations) + len(figures) + len(asked) + len(works)
 
 
 def test_every_picture_on_a_card_is_in_the_package(package):
@@ -208,3 +209,41 @@ def test_when_is_asked_only_when_the_sources_agree_and_the_back_says_when_they_d
     assert years_note(wars) == "Sources differ: 1609–1924 (Wikidata) · 1609–1890 (Wikipedia)"
     punic = conflict("Punic Wars", (-264, -146), [], {"central": ["Carthage"]}, vital_level=4, infobox_years=(-264, -146))
     assert years_asked(punic) and years_note(punic) == ""
+
+
+def work_document(years=(1631, 1653), claims=(("Mughal Empire", "made by", 1),), makers=None, infobox_makers=None):
+    return {"id": "Q1", "name": "Taj Mahal", "years": list(years), "image": "", "picture": "",
+            "makers": makers or {}, "infobox_makers": infobox_makers or {},
+            "claims": [{"id": f"Q{n}", "name": name, "claim": claim, "rank": rank, "nested": False, "evidence": []}
+                       for n, (name, claim, rank) in enumerate(claims)]}
+
+
+@pytest.mark.parametrize("years, text", [
+    ((1631, 1653), "1631–1653"),
+    ((-447, -432), "447–432 BC"),
+    ((-600, -501), "6th century BC"),   # Persepolis, dated only to the century
+    ((1661, None), "1661"),
+    ((None, None), ""),
+])
+def test_work_years_text(years, text):
+    assert work_years_text(work_document(years)) == text
+
+
+def test_a_work_whose_builders_are_centuries_apart_is_not_asked_its_date():
+    wall = work_document((-709, None), (("Qin dynasty", "made by", 1), ("Ming Dynasty", "made by", 1)))
+    assert not work_years_asked(wall, {"Qin dynasty": -221, "Ming Dynasty": 1368})
+    assert work_years_asked(work_document(), {"Mughal Empire": 1526})
+    assert not work_years_asked(work_document((None, None)), {"Mughal Empire": 1526})
+
+
+def test_the_maker_card_asks_only_for_a_figure_of_the_deck():
+    versailles = work_document(makers={"architect": [{"id": "Q310530", "name": "Louis Le Vau"}],
+                                       "commissioned by": [{"id": "Q7742", "name": "Louis XIV of France"}]})
+    assert work_maker(versailles, {"Q7742"}) == ("Commissioned by", "Louis XIV of France")
+    assert work_maker(versailles, set()) == ("", "")
+    assert makers_text(versailles) == "Architect: Louis Le Vau · Commissioned by: Louis XIV of France"
+
+
+def test_a_work_takes_the_highest_tier_of_the_civilizations_that_picked_it():
+    supper = work_document(claims=(("Duchy of Milan", "made in the realm", None), ("Republic of Florence", "made by", 1)))
+    assert work_tier(supper, {"Duchy of Milan": "Extended", "Republic of Florence": "Core"}) == "Core"

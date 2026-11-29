@@ -23,3 +23,8 @@ def figures() -> dict[str, dict]:
 @pytest.fixture(scope="session")
 def conflicts() -> dict[str, dict]:
     return {document["id"]: document for document in load("conflicts")}
+
+
+@pytest.fixture(scope="session")
+def works() -> dict[str, dict]:
+    return {document["id"]: document for document in load("works")}

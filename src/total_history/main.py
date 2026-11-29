@@ -51,6 +51,8 @@ def parse_args() -> argparse.Namespace:
     deck = commands.add_parser("deck", help="build the Anki deck from the collected data")
     deck.add_argument("--data-dir", type=pathlib.Path, default=DATA_DIR)
     deck.add_argument("--output", type=pathlib.Path, default=DECK_FILE)
+    deck.add_argument("--plain-images", action="store_true", help="keep the works' photos as Commons has them, without "
+                      "the automatic contrast, brightness and clarity correction")
 
     changes = commands.add_parser("review", help="review the changes a collect made to the fact files and approve them")
     changes.add_argument("--data-dir", type=pathlib.Path, default=DATA_DIR)
@@ -80,7 +82,8 @@ def main() -> None:
         case "deck":
             paths = DataPaths(args.data_dir)
             build_deck(load_documents(paths.civilizations), load_documents(paths.figures),
-                       load_documents(paths.conflicts), args.data_dir, BUILD_DIR, args.output)
+                       load_documents(paths.conflicts), load_documents(paths.works), args.data_dir, BUILD_DIR, args.output,
+                       args.plain_images)
         case "review":
             raise SystemExit(check(args.data_dir) if args.check else
                              review(args.data_dir, sys.stdin.isatty() and not args.approve, args.approve))
