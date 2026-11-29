@@ -1,7 +1,7 @@
 {
   "id": "Q5369516",
   "slug": "manwoltae",
-  "name": "Manwoldae",
+  "name": "Manwŏltae",
   "wikipedia": "Manwŏltae",
   "kinds": [
     "building",
@@ -26,9 +26,9 @@
     {
       "id": "Q28208",
       "name": "Goryeo",
-      "claim": "weak",
+      "claim": "made by",
       "evidence": [
-        "mutual"
+        "override:https://en.wikipedia.org/wiki/Manw%C5%8Fltae"
       ],
       "nested": false,
       "rank": 1

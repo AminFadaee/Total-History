@@ -17,7 +17,7 @@
   "unesco": false,
   "hundred_objects": false,
   "notable": false,
-  "image": "Fort Fisher State Recreation Area.JPG",
+  "image": "Fort Fisher Gun.jpg",
   "makers": {},
   "infobox_makers": {},
   "disputed": false,
@@ -25,10 +25,9 @@
     {
       "id": "Q81931",
       "name": "Confederate States of America",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:within borders in 1861",
-        "mutual"
+        "override:https://en.wikipedia.org/wiki/Fort_Fisher"
       ],
       "nested": false,
       "rank": 1

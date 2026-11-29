@@ -29,10 +29,9 @@
     {
       "id": "Q696241",
       "name": "Khanate of Kokand",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:within borders in 1865",
-        "place:near capital Kokand"
+        "override:https://en.wikipedia.org/wiki/Palace_of_Khud%C3%A1y%C3%A1r_Kh%C3%A1n"
       ],
       "nested": false,
       "rank": 1

@@ -27,9 +27,9 @@
     {
       "id": "Q234197",
       "name": "Srivijaya",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:within borders in 683"
+        "override:https://en.wikipedia.org/wiki/Kedukan_Bukit_inscription"
       ],
       "nested": false,
       "rank": 1

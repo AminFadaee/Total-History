@@ -1,7 +1,7 @@
 {
   "id": "Q3890749",
   "slug": "thonburi-palace",
-  "name": "Phra Racha Wang Derm",
+  "name": "Thonburi Palace",
   "wikipedia": "Thonburi Palace",
   "kinds": [
     "building",
@@ -26,9 +26,9 @@
     {
       "id": "Q1115291",
       "name": "Thonburi Kingdom",
-      "claim": "weak",
+      "claim": "made by",
       "evidence": [
-        "mutual"
+        "override:https://en.wikipedia.org/wiki/Thonburi_Palace"
       ],
       "nested": false,
       "rank": 1

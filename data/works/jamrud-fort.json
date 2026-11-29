@@ -17,7 +17,7 @@
   "unesco": false,
   "hundred_objects": false,
   "notable": false,
-  "image": "Jamrud Fort 01.jpg",
+  "image": "The Second Afghan War 1878-1880 Q69819.jpg",
   "makers": {},
   "infobox_makers": {
     "builder": "Sardar Hari Singh Nalwa"
@@ -27,9 +27,9 @@
     {
       "id": "Q83572",
       "name": "Sikh Empire",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:within borders in 1836"
+        "override:https://en.wikipedia.org/wiki/Jamrud_Fort"
       ],
       "nested": false,
       "rank": 1

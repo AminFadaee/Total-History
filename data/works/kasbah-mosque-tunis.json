@@ -1,7 +1,7 @@
 {
   "id": "Q3324927",
   "slug": "kasbah-mosque-tunis",
-  "name": "Kasbah Mosque",
+  "name": "Kasbah Mosque, Tunis",
   "wikipedia": "Kasbah Mosque, Tunis",
   "kinds": [
     "building",
@@ -28,9 +28,9 @@
     {
       "id": "Q752662",
       "name": "Hafsid Dynasty",
-      "claim": "weak",
+      "claim": "made by",
       "evidence": [
-        "mutual"
+        "override:https://en.wikipedia.org/wiki/Kasbah_Mosque,_Tunis"
       ],
       "nested": false,
       "rank": 1

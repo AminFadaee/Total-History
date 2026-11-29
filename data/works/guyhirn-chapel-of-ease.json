@@ -1,9 +1,11 @@
 {
-  "id": "Q885408",
-  "slug": "bloomsbury-square",
-  "name": "Bloomsbury Square",
-  "wikipedia": "Bloomsbury Square",
+  "id": "Q17543827",
+  "slug": "guyhirn-chapel-of-ease",
+  "name": "Guyhirn Chapel of Ease",
+  "wikipedia": "Guyhirn Chapel of Ease",
   "kinds": [
+    "building",
+    "religious building",
     "structure"
   ],
   "years": [
@@ -11,12 +13,12 @@
     null
   ],
   "date_source": "infobox",
-  "editions": 8,
+  "editions": 1,
   "vital_level": null,
   "unesco": false,
   "hundred_objects": false,
   "notable": false,
-  "image": "Bloomsbury Square.jpg",
+  "image": "Guyhirn Chapel of Ease.jpg",
   "makers": {},
   "infobox_makers": {},
   "disputed": false,
@@ -26,12 +28,11 @@
       "name": "Commonwealth of England",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in 1660",
-        "place:near capital London"
+        "place:within borders in 1660"
       ],
       "nested": false,
       "rank": 1
     }
   ],
-  "picture": "works/images/bloomsbury-square.jpg"
+  "picture": "works/images/guyhirn-chapel-of-ease.jpg"
 }

@@ -42,11 +42,9 @@
     {
       "id": "Q15180",
       "name": "Union of Soviet Socialist Republics",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:within borders in 1937",
-        "place:near capital Moscow",
-        "wikidata:country"
+        "override:https://en.wikipedia.org/wiki/Worker_and_Kolkhoz_Woman"
       ],
       "nested": false,
       "rank": 8

@@ -1,15 +1,16 @@
 {
-  "id": "Q6916927",
-  "slug": "mostert-s-mill",
-  "name": "Mostert's Mill",
-  "wikipedia": "Mostert's Mill",
+  "id": "Q7128085",
+  "slug": "palm-tree-mosque",
+  "name": "Palm Tree Mosque",
+  "wikipedia": "Palm Tree Mosque",
   "kinds": [
     "building",
+    "religious building",
     "structure"
   ],
   "years": [
-    1796,
-    null
+    1807,
+    1807
   ],
   "date_source": "both",
   "editions": 10,
@@ -17,7 +18,7 @@
   "unesco": false,
   "hundred_objects": false,
   "notable": false,
-  "image": "9 2 111 0064 004-Mosterts Mill-Wynberg-s.jpg",
+  "image": "Palm Tree Mosque.JPG",
   "makers": {},
   "infobox_makers": {},
   "disputed": false,
@@ -27,12 +28,12 @@
       "name": "British Cape Colony",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in 1806",
+        "place:within borders in 1807",
         "place:near capital Cape Town"
       ],
       "nested": false,
       "rank": 1
     }
   ],
-  "picture": "works/images/mostert-s-mill.jpg"
+  "picture": "works/images/palm-tree-mosque.jpg"
 }

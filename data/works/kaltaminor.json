@@ -1,7 +1,7 @@
 {
   "id": "Q4294004",
   "slug": "kaltaminor",
-  "name": "Kalta Minor",
+  "name": "Kaltaminor",
   "wikipedia": "Kaltaminor",
   "kinds": [
     "building",
@@ -29,10 +29,9 @@
     {
       "id": "Q491106",
       "name": "Khanate of Khiva",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:within borders in 1852",
-        "place:near capital Khiva"
+        "override:https://en.wikipedia.org/wiki/Kaltaminor"
       ],
       "nested": false,
       "rank": 1
