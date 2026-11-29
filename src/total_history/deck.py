@@ -289,7 +289,9 @@ CONFLICT_TEMPLATES = (
 CONFLICT_FIELDS = ("Id", "Name", "Years", "AskYears", "Sides", "AskSides", "Map", "AskMap", "Summary", "Result", "Roles",
                    "YearsNote")
 
-WORK_TITLE = '{{Name}}<div class="subtitle">{{Years}}</div>'
+WORK_KIND = conditional("Kind", '<div class="subtitle">{{Kind}}</div>')
+WORK_NAMED = "{{Name}}" + WORK_KIND
+WORK_TITLE = WORK_NAMED + conditional("Years", '<div class="subtitle">{{Years}}</div>')
 WORK_PICTURE = '<div class="value image photo">{{Picture}}</div>'
 WORK_PICTURE_LINKED = '<div class="value image photo">{{Picture}}' + conditional(
     "PictureLink", '<div class="credit"><a href="{{PictureLink}}">Wikimedia Commons</a></div>') + '</div>'
@@ -302,19 +304,19 @@ WORK_TEMPLATES = (
              face(entity(WORK_TITLE, answered=True), "What is this", WORK_PICTURE_LINKED)
              + info(("Civilization", "Civilization"), ("How", "How"), ("Makers", "Makers"))),
     Template("Which civilization", ("Civilization",),
-             face(entity("{{Name}}"), "Which civilization", UNKNOWN_VALUE),
+             face(entity(WORK_NAMED), "Which civilization", UNKNOWN_VALUE),
              face(entity(WORK_TITLE), "Which civilization", value("{{Civilization}}", answered=True)) + WORK_INFO
              + WORK_THUMBNAIL),
     Template("When", ("AskYears",),
-             face(entity("{{Name}}"), "When", UNKNOWN_VALUE) + '<div class="about">{{Civilization}}</div>',
-             face(entity("{{Name}}"), "When", value("{{Years}}", answered=True)) + WORK_INFO + WORK_THUMBNAIL),
+             face(entity(WORK_NAMED), "When", UNKNOWN_VALUE) + '<div class="about">{{Civilization}}</div>',
+             face(entity(WORK_NAMED), "When", value("{{Years}}", answered=True)) + WORK_INFO + WORK_THUMBNAIL),
     Template("Maker", ("Maker",),
-             face(entity("{{Name}}"), "{{MakerRole}}", UNKNOWN_VALUE),
+             face(entity(WORK_NAMED), "{{MakerRole}}", UNKNOWN_VALUE),
              face(entity(WORK_TITLE), "{{MakerRole}}", value("{{Maker}}", answered=True)) + WORK_INFO + WORK_THUMBNAIL),
 )
 
 WORK_FIELDS = ("Id", "Name", "Years", "AskYears", "Civilization", "How", "Makers", "Picture", "PictureLink", "MakerRole",
-               "Maker", "AskPicture")
+               "Maker", "AskPicture", "Kind")
 
 CSS = """
 .card {
@@ -888,6 +890,7 @@ class DeckBuilder:
             "MakerRole": escaped(role),
             "Maker": escaped(maker),
             "AskPicture": "yes" if document.get("picture_asked", True) else "",
+            "Kind": escaped(document.get("kind", "")),
         }
         self._add(self.work_model, WORK_FIELDS, WORK_TEMPLATES, values, work_tags(document, tier, civilizations),
                   work_guid(document["id"]), position)

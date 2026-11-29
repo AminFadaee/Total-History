@@ -42,9 +42,9 @@ START_PROPS = ["P571", "P580", "P585"]
 COMPLETION_PROPS = ["P1619"]
 PLACE_PROPS = ["P189", "P1071"]
 CULTURE, STYLE, PART_OF, HAS_PART, POPULATION, IMAGE, COORDINATES = "P2596", "P149", "P361", "P527", "P1082", "P18", "P625"
-SUBCLASS = "P279"
+SUBCLASS, INSTANCE = "P279", "P31"
 KEPT_PROPS = [*CLAIM_PROPS, *MAKER_PROPS, *START_PROPS, *COMPLETION_PROPS, *PLACE_PROPS, STYLE, HAS_PART, POPULATION,
-              IMAGE, COORDINATES, SUBCLASS]
+              IMAGE, COORDINATES, SUBCLASS, INSTANCE]
 WORLD_HERITAGE = "Q9259"
 WORK_INFOBOXES = ["Infobox ancient site", "Infobox artwork", "Infobox religious building", "Infobox building",
                   "Infobox historic site", "Infobox artifact", "Infobox monument", "Infobox military installation",
@@ -87,8 +87,7 @@ QUERY_BATCH = 200
 ENTITY_BATCH = 5000
 QUOTAS = {"Essential": 8, "Core": 3, "Extended": 1}
 FLOOR_EDITIONS = 15
-IMPORTANT_LEVEL, IMPORTANT_EDITIONS = 4, 50
-NATURAL_ROOTS = ["Q8502", "Q8072", "Q23397", "Q131681"]
+NATURAL_ROOTS = ["Q8502", "Q8072", "Q23397", "Q131681", "Q3024240"]
 MADE_BY, MADE_IN_REALM, WEAK = "made by", "made in the realm", "weak"
 OVERRIDDEN = "kept: override"
 CAPITAL_PROP, ORIGIN = "P36", "P495"
@@ -178,10 +177,11 @@ class Civilization:
     reverse: set[str] = field(default_factory=set)
     nearby: set[str] = field(default_factory=set)
     made_by_figures: set[str] = field(default_factory=set)
+    inside: set[str] = field(default_factory=set)
 
     @property
     def found(self) -> set[str]:
-        return self.linked | self.searched | self.reverse | self.nearby | self.made_by_figures
+        return self.linked | self.searched | self.reverse | self.nearby | self.made_by_figures | self.inside
 
     def clamp(self, year: int) -> int:
         year = max(year, self.start) if self.start is not None else year
@@ -216,6 +216,7 @@ class Work:
     done: int | None = None
     date_source: str = ""
     shown_dates: str = ""
+    kind: str = ""
     origins: list[tuple[str, tuple[float, float]]] = field(default_factory=list)
 
     @property
@@ -236,10 +237,12 @@ class Work:
         return self.editions >= FLOOR_EDITIONS or self.famous
 
     @property
-    def important(self) -> bool:
-        """On Vital Articles level 4 or higher or in the 100 Objects, or on any list with 50 language editions."""
-        return ((self.vital_level is not None and self.vital_level <= IMPORTANT_LEVEL) or self.hundred_objects
-                or (self.famous and self.editions >= IMPORTANT_EDITIONS))
+    def image(self) -> str:
+        return next((claim["mainsnak"]["datavalue"]["value"] for claim in self.entity.statements(IMAGE)), "")
+
+    @property
+    def settlement(self) -> bool:
+        return bool(self.kinds & SETTLEMENT_KINDS)
 
     @property
     def circa(self) -> bool:
@@ -386,10 +389,10 @@ class WorkCollector:
 
     Each civilization's kept works are ranked by language editions, a part and the site holding it counting once, as
     the more famous of the two. It picks up to 8 for Essential, 3 for Core and 1 for Extended, each with 15 language
-    editions or on one of the lists, and otherwise its top work. A site that was one of its capitals is kept as made in
-    its realm when undated, or when it began before the civilization and is important (Vital Articles level 4, the 100
-    Objects, or a list with 50 language editions), and is picked only when it has nothing else unless it is important.
-    Mountains, volcanoes, lakes, reservoirs and Wikidata classes are not works."""
+    editions or on one of the lists, and otherwise its top work. A city is picked only when its picture is asked: a city
+    is a place works stand in, so its monuments and objects are searched too (the Mask of Warka in Uruk); a city that was
+    one of the civilization's capitals is kept for it even when it is older or undated (Nineveh, Petra). Mountains,
+    volcanoes, lakes, reservoirs, former countries and Wikidata classes are not works."""
 
     def __init__(self, http: Http):
         self.http = http
@@ -401,6 +404,7 @@ class WorkCollector:
         self.people: dict[str, str] = {}
         self.styles: dict[str, str | None] = {}
         self.culture_parents: dict[str, set[str]] = defaultdict(set)
+        self.work_classes: set[str] = set()
 
     def collect(self, documents: list[dict], figure_documents: list[dict],
                 overrides: list[WorkOverride] = ()) -> list[dict]:
@@ -422,7 +426,9 @@ class WorkCollector:
         self._override(claims, works, by_id, [override for override in overrides if override.civilization_id])
         pictures = self._pictures(works, [override for override in overrides if override.action == "picture"])
         unasked = {override.work_id for override in overrides if override.action == "unasked"}
-        picks = {civilization.id: self._pick([claim for claim in claims[civilization.id] if claim.kept])
+        images = {qid: pictures[qid] if qid in pictures else work.image for qid, work in works.items()}
+        shown = {qid for qid, image in images.items() if image and qid not in unasked}
+        picks = {civilization.id: self._pick([claim for claim in claims[civilization.id] if claim.kept], shown)
                  for civilization in civilizations}
         chosen = sorted({work.id for ranked in picks.values() for work in ranked})
         logger.info("Picked %d works for %d civilizations", len(chosen), sum(bool(ranked) for ranked in picks.values()))
@@ -432,9 +438,9 @@ class WorkCollector:
             for claim in claims[civilization.id]:
                 if claim.kept:
                     kept[claim.work.id].append(claim)
-        if stale := [override.who for override in overrides if override.action == "unasked" and override.work_id not in chosen]:
-            raise ValueError(f"Work overrides for works no civilization picks: {'; '.join(stale)}")
-        return [{**self._document(works[qid], kept[qid], picks, ancestors, pictures), "picture_asked": qid not in unasked}
+        if stale := [override.who for override in overrides if override.action == "unasked" and not images[override.work_id]]:
+            raise ValueError(f"Unasked overrides for works with no picture: {'; '.join(stale)}")
+        return [{**self._document(works[qid], kept[qid], picks, ancestors, images), "picture_asked": qid not in unasked}
                 for qid in chosen]
 
     def _civilizations(self, documents: list[dict]) -> list[Civilization]:
@@ -513,6 +519,7 @@ class WorkCollector:
         for root, name in WORK_ROOTS.items():
             for cls in self.wikidata.subclasses([root]):
                 class_kinds[cls].add(name)
+        self.work_classes = {cls for cls, found in class_kinds.items() if found - {"fictional"}}
         utility = self.wikidata.subclasses(UTILITY_ROOTS)
         natural = self.wikidata.subclasses(NATURAL_ROOTS)
         direct = self.wikidata.instance_classes(sorted(pool))
@@ -528,6 +535,20 @@ class WorkCollector:
         works = {qid for qid, entity in entities.items() if qid in forced or not entity.statements(SUBCLASS)
                  and not (kinds[qid] & SETTLEMENT_KINDS and (entity.statements(POPULATION)
                                                             or "archaeological site" not in kinds[qid]))}
+        sites = {qid for qid in works if kinds[qid] & SETTLEMENT_KINDS}
+        inside = self._inside(sorted(sites))
+        extra = sorted(set().union(*inside.values()) - set(entities))
+        extra_classes = self.wikidata.instance_classes(extra)
+        for qid, classes in extra_classes.items():
+            kinds[qid] = set().union(*(class_kinds.get(cls, set()) for cls in classes))
+            direct[qid] = classes
+        admitted = [qid for qid in extra if kinds[qid] & PHYSICAL_KINDS and "fictional" not in kinds[qid]
+                    and not direct[qid] & utility and not direct[qid] & natural and not kinds[qid] & SETTLEMENT_KINDS]
+        entities |= {qid: compact(entity) for qid, entity in self.wikidata.entities(admitted).items()
+                     if not entity.statements(SUBCLASS)}
+        works |= set(admitted) & set(entities)
+        for civilization in civilizations:
+            civilization.inside = set().union(*(inside.get(site, set()) for site in civilization.found & sites)) & works
         editions = self.wikidata.language_editions(sorted(works))
         periods = defaultdict(list)
         for civilization in civilizations:
@@ -571,6 +592,17 @@ class WorkCollector:
         self._labels(result)
         return result
 
+    def _inside(self, sites: list[str]) -> dict[str, set[str]]:
+        """The items Wikidata makes part of, or locates in, each city site: the Ziggurat of Ur in Ur."""
+        found = defaultdict(set)
+        for start in range(0, len(sites), QUERY_BATCH):
+            values = " ".join(f"wd:{qid}" for qid in sites[start:start + QUERY_BATCH])
+            for row in self.wikidata.query(
+                    f"SELECT DISTINCT ?w ?c WHERE {{ VALUES ?c {{ {values} }} ?w wdt:P361|wdt:P276|wdt:P131|wdt:P189 ?c . "
+                    "?article schema:about ?w ; schema:isPartOf <https://en.wikipedia.org/> }"):
+                found[entity_id(row["c"])].add(entity_id(row["w"]))
+        return found
+
     def _date_by_parts(self, undated: list[Work]) -> None:
         """Dates a site that has no date of its own by two or more parts made within 150 years of each other,
         the Giza pyramid complex by its pyramids; one whose parts span centuries, as Delphi's do, stays undated."""
@@ -599,7 +631,8 @@ class WorkCollector:
                                      if capital in capitals and capitals[capital].coordinates()][:1]
 
     def _labels(self, works: dict[str, Work]) -> None:
-        """The names of makers, and the parents through part of and subclass of of each culture and style."""
+        """The names of makers, the parents through part of and subclass of of each culture and style, and what each
+        work is by its first Wikidata class ("ancient city", "mosque", "painting")."""
         people = self.wikidata.entities(sorted({person for work in works.values() for ids in work.makers.values()
                                                 for person in ids}))
         self.people = {qid: entity.label or qid for qid, entity in people.items()}
@@ -612,6 +645,11 @@ class WorkCollector:
         styles = self.wikidata.entities(sorted({value for work in works.values()
                                                 for value in work.entity.ids(STYLE, CULTURE, preferred_only=False)}))
         self.styles = {qid: entity.label for qid, entity in styles.items()}
+        named = {work.id: next((cls for cls in work.entity.ids(INSTANCE, preferred_only=False) if cls in self.work_classes),
+                               None) for work in works.values()}
+        classes = self.wikidata.entities(sorted({cls for cls in named.values() if cls}))
+        for work in works.values():
+            work.kind = (classes[named[work.id]].label or "") if named[work.id] in classes else ""
 
     @staticmethod
     def _dating(work: Work) -> tuple[int | None, int | None, str, str]:
@@ -724,9 +762,9 @@ class WorkCollector:
         when = self._timing(work, civilization)
         names = {TITLE_QUALIFIER.sub("", work.title or "").casefold(), (work.title or "").split(",")[0].casefold(),
                  (entity.label or "").casefold()}
-        capital = (when == "undated" or (when == "began before" and work.important)) \
-            and "archaeological site" in work.kinds \
-            and next((name for name, _ in civilization.capitals if name.casefold() in names), None)
+        capital = work.settlement and when in ("undated", "began before") and next(
+            (name for name, location in civilization.capitals if name.casefold() in names
+             and (not location or not work.location or distance_km(work.location, location) <= CAPITAL_RADIUS_KM)), None)
         if not found and when in ("after", "began before") and not capital:
             return None
         strong, weak = [], []
@@ -769,7 +807,7 @@ class WorkCollector:
         rivals = set() if strong else self._makers(work, figures, borders) - {civilization.id}
         if when == "after":
             verdict = "dropped: made after"
-        elif when == "began before" and capital:
+        elif capital:
             verdict = "kept: capital"
         elif when == "began before":
             verdict = "dropped: began before" + (" (later maker)" if strong else " (placed)" if placed else "")
@@ -780,8 +818,6 @@ class WorkCollector:
             verdict = f"dropped: culture only ({when})"
         elif strong:
             verdict = "kept: maker" if during else f"kept: maker ({when})"
-        elif capital:
-            verdict = "kept: capital"
         elif placed and during:
             verdict = "kept: place and date"
         elif weak and during and (len({evidence.split(":")[0] for evidence in weak}) >= 2 or "mutual" in weak):
@@ -821,8 +857,7 @@ class WorkCollector:
     def _pictures(works: dict[str, Work], overrides: list[WorkOverride]) -> dict[str, str]:
         """The pictures the reviewed overrides replace, or drop when they give none; one that no longer changes
         anything fails."""
-        current = {qid: next((claim["mainsnak"]["datavalue"]["value"] for claim in work.entity.statements(IMAGE)), "")
-                   for qid, work in works.items()}
+        current = {qid: work.image for qid, work in works.items()}
         if stale := [override.who for override in overrides if current.get(override.work_id) == override.image]:
             raise ValueError(f"Picture overrides that no longer change anything: {'; '.join(stale)}")
         return {override.work_id: override.image for override in overrides}
@@ -861,10 +896,11 @@ class WorkCollector:
                         break
 
     @staticmethod
-    def _pick(kept: list[Claim]) -> list[Work]:
+    def _pick(kept: list[Claim], shown: set[str] = frozenset()) -> list[Work]:
         """The civilization's picks from its kept works, ranked by language editions after folding each place into its
-        site or the site into its most famous part; an undated capital site only when it has nothing else."""
-        works = {claim.work.id: claim.work for claim in kept}
+        site or the site into its most famous part; a city only when its picture is asked, since a city is a place
+        works stand in rather than a work, and only a recognisable one earns a card."""
+        works = {claim.work.id: claim.work for claim in kept if not claim.work.settlement or claim.work.id in shown}
         places = {qid for qid, work in works.items() if work.place and work.notable}
         parents = {qid: set(works[qid].entity.ids(PART_OF, preferred_only=False)) & places for qid in places}
         for qid in places:
@@ -885,9 +921,6 @@ class WorkCollector:
         for part, site in sorted(pairs, key=lambda pair: -max(works[pair[0]].editions, works[pair[1]].editions)):
             if part not in gone and site not in gone:
                 gone.add(site if works[part].editions > works[site].editions else part)
-        capitals = {claim.work.id for claim in kept if claim.verdict == "kept: capital" and not claim.work.important}
-        if capitals != set(works):
-            gone |= capitals
         ranked = sorted((work for qid, work in works.items() if qid not in gone), key=lambda work: -work.editions)
         quota = QUOTAS[kept[0].civilization.tier] if kept else 0
         return [work for work in ranked if work.notable][:quota] or ranked[:1]
@@ -903,8 +936,7 @@ class WorkCollector:
                 "wikipedia": work.title, "kinds": sorted(work.kinds & WORK_KINDS), "years": [work.begun, work.done],
                 "date_source": work.date_source, "editions": work.editions, "vital_level": work.vital_level,
                 "unesco": work.unesco, "hundred_objects": work.hundred_objects, "notable": work.notable,
-                "image": pictures[work.id] if work.id in pictures else next(
-                    (claim["mainsnak"]["datavalue"]["value"] for claim in work.entity.statements(IMAGE)), None),
+                "kind": work.kind, "image": pictures[work.id] or None,
                 "makers": {role: [{"id": person, "name": self.people.get(person, person)} for person in ids]
                            for role, ids in work.makers.items()},
                 "infobox_makers": {name: plain_text(value).strip() for name, value in work.box.items()

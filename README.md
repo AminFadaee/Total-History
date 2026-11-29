@@ -233,8 +233,8 @@ New cards come a tier at a time, Essential first, then Core, then Extended, and 
 civilizations by when they began, each followed by the tier's people filed first under it, by birth, then by its
 conflicts of the tier, by date, then the works it picked; someone or something whose civilization is in another tier, or has no card, comes where
 its own years begin. The Essential tier is about 600 cards, a month at twenty new cards a day; the conflicts add about
-800 cards in all, with the 100 Rise and 200 Fall cards, and the works about 1,950: a name card for each of the
-701, a picture card for about 550, about 600 When cards and 80 Maker cards.
+800 cards in all, with the 100 Rise and 200 Fall cards, and the works about 1,900: a name card for each of the
+659, a picture card for about 580, about 590 When cards and 80 Maker cards.
 
 To study one kind of question, make a filtered deck from a search such as `card:Capital`,
 `tag:TH::Category::Figures` or `tag:TH::Tier::Essential`. To skip a kind, find it in the browser and suspend the
@@ -431,10 +431,11 @@ completed in it, as one of two claims:
   while the work was made, or Wikidata gives the civilization as its culture (Versailles by Louis XIV, Angkor Wat)
 - **Made in the realm:** the work stands within the civilization's drawn borders that year, or near a capital when no
   borders are drawn, the map shows no other state there and its borders ever reach that capital, and no other deck civilization of the time made it (the Taj Mahal, Notre-Dame); a painting with
-  no place of its own counts where the capital of its country of origin stood, and a site that was one of the
-  civilization's capitals counts when it is undated, or older than the civilization and important (Vital Articles level
-  4, the 100 Objects, or a list with 50 language editions), and is its pick only when it has nothing else unless it is
-  important (Koumbi Saleh for the Ghana Empire, Hattusa for the Hittites)
+  no place of its own counts where the capital of its country of origin stood
+
+A city is a place works stand in rather than a work, so it is picked only when its photo is recognisable enough for a
+Picture card (Persepolis, Machu Picchu, Petra); the monuments and objects Wikidata places in a city site are searched
+instead (the Ziggurat of Ur, the Mask of Warka), and a civilization with nothing else has no works.
 
 A work two civilizations keep goes to the one whose borders hold it when the other's claim rests on a capital alone,
 and to the smaller state when one's borders hold the other's; the rest are disputes and keep every claim. Each

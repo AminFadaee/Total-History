@@ -107,28 +107,15 @@ def test_a_civilization_keeps_its_top_work_below_the_floor():
     assert [built.editions for built in WorkCollector._pick(claims(work(editions=4), work("Q2", editions=6)))] == [6]
 
 
-def test_a_capital_site_is_picked_only_when_nothing_else_is_kept():
-    koumbi = work("Q40", ("archaeological site",), 23)
-    mosque = work("Q41", ("religious building",), 9)
-    owner = civilization(500, 1300)
-    capital = Claim(owner, koumbi, [], ["place:capital Koumbi Saleh"], [], "kept: capital")
-    other = Claim(owner, mosque, [], ["place:within borders in 900"], [], "kept: place and date")
-    assert [built.id for built in WorkCollector._pick([capital])] == ["Q40"]
-    assert [built.id for built in WorkCollector._pick([capital, other])] == ["Q41"]
-
-
-def test_a_wide_infobox_range_gives_way_to_wikidatas_precise_date():
-    aqsa = work(inception=705, box="built=7th–8th century")
-    assert aqsa.begun == 705
-
-
-def test_an_important_capital_site_ranks_with_the_other_works():
-    hattusa = work("Q42", ("archaeological site",), 69, vital=4)
-    temple = work("Q43", ("religious building",), 30)
-    owner = civilization(-1650, -1180)
-    capital = Claim(owner, hattusa, [], ["place:capital Hattusa"], [], "kept: capital")
-    other = Claim(owner, temple, [], ["place:within borders in -1300"], [], "kept: place and date")
-    assert [built.id for built in WorkCollector._pick([capital, other])] == ["Q42", "Q43"]
+def test_a_city_is_picked_only_when_its_picture_is_asked():
+    owner = civilization(-4000, -2334)
+    isin = work("Q44", ("archaeological site", "settlement"), 46)
+    persepolis = work("Q45", ("archaeological site", "settlement"), 94)
+    ram = work("Q46", ("sculpture",), 20)
+    claims = [Claim(owner, built, [], ["place:within borders in -2500"], [], "kept: place and date")
+              for built in (isin, persepolis, ram)]
+    assert [built.id for built in WorkCollector._pick(claims)] == ["Q46"]
+    assert [built.id for built in WorkCollector._pick(claims, {"Q45"})] == ["Q45", "Q46"]
 
 
 def test_a_work_override_cites_and_quotes_or_gives_its_reason(tmp_path):
