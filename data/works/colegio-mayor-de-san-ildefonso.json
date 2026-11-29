@@ -1,0 +1,45 @@
+{
+  "id": "Q5142854",
+  "slug": "colegio-mayor-de-san-ildefonso",
+  "name": "Colegio Mayor de San Ildefonso",
+  "wikipedia": "Colegio Mayor de San Ildefonso",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1499,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 6,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Alcalá de Henares (RPS 08-08-2015) Colegio Mayor de San Ildefonso, fachada.png",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q867088",
+        "name": "Rodrigo Gil de Hontañón"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q217196",
+      "name": "Crown of Castile",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1499"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

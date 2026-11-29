@@ -1,0 +1,35 @@
+{
+  "id": "Q9278",
+  "slug": "abu-mena",
+  "name": "Abu Mena",
+  "wikipedia": "Abu Mena",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 61,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ruins at Abu Mena (VI).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Abu_Mena"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

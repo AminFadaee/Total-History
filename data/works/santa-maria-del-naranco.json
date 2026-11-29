@@ -1,0 +1,45 @@
+{
+  "id": "Q1246842",
+  "slug": "santa-maria-del-naranco",
+  "name": "Santa María del Naranjo",
+  "wikipedia": "Santa María del Naranco",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    848,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 30,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Santa María del Naranco 2021.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q168363",
+        "name": "Ramiro I of Asturias"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q231392",
+      "name": "Kingdom of Asturias",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 848",
+        "place:near capital San Martín del Rey Aurelio"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

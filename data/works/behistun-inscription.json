@@ -31,28 +31,17 @@
     ]
   },
   "infobox_makers": {},
-  "disputed": true,
+  "disputed": false,
   "claims": [
     {
       "id": "Q389688",
       "name": "Achaemenid Empire",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:within borders in -550",
-        "mutual"
+        "override:https://en.wikipedia.org/wiki/Behistun_inscription"
       ],
       "nested": false,
       "rank": 4
-    },
-    {
-      "id": "Q20437507",
-      "name": "Median Kingdom",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:within borders in -600"
-      ],
-      "nested": false,
-      "rank": 1
     }
   ]
 }

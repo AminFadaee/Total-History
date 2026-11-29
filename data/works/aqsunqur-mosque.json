@@ -1,0 +1,47 @@
+{
+  "id": "Q622784",
+  "slug": "aqsunqur-mosque",
+  "name": "Aqsunqur Mosque",
+  "wikipedia": "Aqsunqur Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1347,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Aqsunqur DSCF8246.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q5600",
+        "name": "Mimar Sinan"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Shams ad-Din Aqsunqur"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q282428",
+      "name": "Mamluk Sultanate",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1347",
+        "place:near capital Cairo"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

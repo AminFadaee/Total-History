@@ -1,0 +1,41 @@
+{
+  "id": "Q529923",
+  "slug": "yazlkaya",
+  "name": "Yazılıkaya",
+  "wikipedia": "Yazılıkaya",
+  "kinds": [
+    "archaeological site",
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    -1300,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 26,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Chamber A, Yazilikaya 01.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q5406",
+      "name": "Hittites",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in -1300",
+        "place:near capital Hattusa",
+        "mutual",
+        "style-name:Hittites"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

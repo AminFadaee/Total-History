@@ -1,0 +1,35 @@
+{
+  "id": "Q189616",
+  "slug": "ellora-caves",
+  "name": "Ellora Caves",
+  "wikipedia": "Ellora Caves",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 72,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ellora Caves, India, Kailasanatha Temple 2.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q856691",
+      "name": "Rashtrakuta Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Ellora_Caves"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "Q23402",
+  "slug": "musee-d-orsay",
+  "name": "Musée d'Orsay",
+  "wikipedia": "Musée d'Orsay",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1986,
+    1986
+  ],
+  "date_source": "both",
+  "editions": 120,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Gare d'Orsay (49570190081).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q924704",
+        "name": "Victor Laloux"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q70802",
+      "name": "French Third Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

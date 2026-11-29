@@ -19,20 +19,8 @@
   "image": "Volubilis,Morocco.jpg",
   "makers": {},
   "infobox_makers": {},
-  "disputed": true,
+  "disputed": false,
   "claims": [
-    {
-      "id": "Q431575",
-      "name": "Idrisids",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:capital Volubilis",
-        "infobox:cultures",
-        "mutual"
-      ],
-      "nested": false,
-      "rank": 1
-    },
     {
       "id": "Q309272",
       "name": "Mauretania",

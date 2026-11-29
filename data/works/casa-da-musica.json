@@ -1,0 +1,54 @@
+{
+  "id": "Q917274",
+  "slug": "casa-da-musica",
+  "name": "Casa da Música",
+  "wikipedia": "Casa da Música",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1999,
+    2005
+  ],
+  "date_source": "wikidata",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "86724-Porto (49052540207).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q232364",
+        "name": "Rem Koolhaas"
+      },
+      {
+        "id": "Q5483055",
+        "name": "Ellen van Loon"
+      },
+      {
+        "id": "Q2015762",
+        "name": "Office for Metropolitan Architecture"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Rem Koolhaas"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q45",
+      "name": "Portuguese Republic",
+      "claim": "weak",
+      "evidence": [
+        "wikidata:country",
+        "infobox:location_country"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

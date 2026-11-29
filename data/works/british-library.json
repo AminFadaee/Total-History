@@ -22,28 +22,17 @@
   "infobox_makers": {
     "architect": "Colin St John WilsonMary Jane Long"
   },
-  "disputed": true,
+  "disputed": false,
   "claims": [
-    {
-      "id": "Q8680",
-      "name": "British Empire",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:near capital London"
-      ],
-      "nested": false,
-      "rank": 2
-    },
     {
       "id": "Q145",
       "name": "United Kingdom",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:near capital London",
-        "wikidata:country"
+        "override:https://en.wikipedia.org/wiki/British_Library"
       ],
       "nested": false,
-      "rank": null
+      "rank": 1
     }
   ]
 }

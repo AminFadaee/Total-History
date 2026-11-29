@@ -1,0 +1,47 @@
+{
+  "id": "Q7721569",
+  "slug": "the-castle-newcastle",
+  "name": "Newcastle upon Tyne Castle",
+  "wikipedia": "The Castle, Newcastle",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Newcastle upon Tyne - Keep - 1.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q102140",
+        "name": "Henry II of England"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Henry II"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q538677",
+      "name": "Angevin Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Henry II of England"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

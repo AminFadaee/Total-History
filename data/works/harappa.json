@@ -1,0 +1,35 @@
+{
+  "id": "Q185562",
+  "slug": "harappa",
+  "name": "Harappa",
+  "wikipedia": "Harappa",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -3300,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 74,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "WellAndBathingPlatforms-Harappa.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q42534",
+      "name": "Indus Valley Civilization",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Harappa"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

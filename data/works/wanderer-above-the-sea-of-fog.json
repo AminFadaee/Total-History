@@ -29,18 +29,8 @@
   "infobox_makers": {
     "artist": "Caspar David Friedrich"
   },
-  "disputed": true,
+  "disputed": false,
   "claims": [
-    {
-      "id": "Q154741",
-      "name": "Confederation of the Rhine",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:origin Germany, its capital within borders in 1813"
-      ],
-      "nested": false,
-      "rank": 1
-    },
     {
       "id": "Q151624",
       "name": "German Confederation",

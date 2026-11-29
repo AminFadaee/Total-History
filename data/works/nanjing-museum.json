@@ -1,0 +1,37 @@
+{
+  "id": "Q1815891",
+  "slug": "nanjing-museum",
+  "name": "Nanjing Museum",
+  "wikipedia": "Nanjing Museum",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1933,
+    null
+  ],
+  "date_source": "both",
+  "editions": 20,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Nanjing Museum1.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q13426199",
+      "name": "Republic of China",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1933",
+        "place:near capital Nanjing"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

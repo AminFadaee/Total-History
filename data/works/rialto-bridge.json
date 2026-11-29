@@ -1,0 +1,50 @@
+{
+  "id": "Q52505",
+  "slug": "rialto-bridge",
+  "name": "Rialto Bridge",
+  "wikipedia": "Rialto Bridge",
+  "kinds": [
+    "bridge",
+    "building",
+    "structure"
+  ],
+  "years": [
+    1588,
+    1591
+  ],
+  "date_source": "both",
+  "editions": 51,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Rialto 2025 4.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q605926",
+        "name": "Antonio da Ponte"
+      }
+    ],
+    "designed by": [
+      {
+        "id": "Q605926",
+        "name": "Antonio da Ponte"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q4948",
+      "name": "Republic of Venice",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Rialto_Bridge"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

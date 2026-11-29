@@ -1,0 +1,44 @@
+{
+  "id": "Q182873",
+  "slug": "corinth-canal",
+  "name": "Corinth Canal",
+  "wikipedia": "Corinth Canal",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1893,
+    1893
+  ],
+  "date_source": "wikidata",
+  "editions": 62,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Canal of korinth greece.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q922555",
+        "name": "István Türr"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "engineer": "István Türr and Béla Gerster"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q209065",
+      "name": "Kingdom of Greece",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Corinth_Canal"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

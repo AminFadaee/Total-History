@@ -40,15 +40,14 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q172107",
-      "name": "Polish-Lithuanian Commonwealth",
+      "id": "Q156199",
+      "name": "Electorate of Saxony",
       "claim": "made by",
       "evidence": [
-        "figure:commissioned by:Augustus II the Strong",
-        "place:within borders in 1710"
+        "override:https://en.wikipedia.org/wiki/Zwinger_(Dresden)"
       ],
       "nested": false,
-      "rank": 2
+      "rank": 1
     }
   ]
 }

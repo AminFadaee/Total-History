@@ -1,0 +1,47 @@
+{
+  "id": "Q1254795",
+  "slug": "church-of-saint-mark-belgrade",
+  "name": "St. Mark's Church",
+  "wikipedia": "Church of Saint Mark, Belgrade",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1940,
+    1940
+  ],
+  "date_source": "wikidata",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Crkva svetog Marka, Beograd (St. Mark's Church, Belgrade).jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q3376345",
+        "name": "Petar and Branko Krstić"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Petar KratićBranko Krstić"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q36704",
+      "name": "Yugoslavia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1940",
+        "place:near capital Belgrade"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

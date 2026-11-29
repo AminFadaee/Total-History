@@ -1,0 +1,46 @@
+{
+  "id": "Q41346",
+  "slug": "hassan-ii-mosque",
+  "name": "Hassan II Mosque",
+  "wikipedia": "Hassan II Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1993,
+    1993
+  ],
+  "date_source": "wikidata",
+  "editions": 53,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Sunshine on mosque Hassan II in Casablanca, Morocco - Flickr - Milamber's portfolio.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q373049",
+        "name": "Michel Pinseau"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Michel Pinseau"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1028",
+      "name": "Morocco",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Hassan_II_Mosque"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

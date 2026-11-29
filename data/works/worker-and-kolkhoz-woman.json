@@ -1,0 +1,55 @@
+{
+  "id": "Q627114",
+  "slug": "worker-and-kolkhoz-woman",
+  "name": "Worker and Kolkhoz Woman",
+  "wikipedia": "Worker and Kolkhoz Woman",
+  "kinds": [
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1937,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 36,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Рабочий и колхозница Павильон СССР Париж 1937 (Колоризованная) (cropped).png",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q234601",
+        "name": "Vera Mukhina"
+      }
+    ],
+    "architect": [
+      {
+        "id": "Q167816",
+        "name": "Boris Iofan"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Vera Mukhina"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q15180",
+      "name": "Union of Soviet Socialist Republics",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1937",
+        "place:near capital Moscow",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

@@ -26,9 +26,9 @@
     {
       "id": "Q12560",
       "name": "Ottoman Empire",
-      "claim": "made by",
+      "claim": "made in the realm",
       "evidence": [
-        "figure:infobox designer:Khedive Ismail"
+        "override:https://en.wikipedia.org/wiki/Tahrir_Square"
       ],
       "nested": false,
       "rank": 8

@@ -35,12 +35,12 @@
     {
       "id": "Q8680",
       "name": "British Empire",
-      "claim": "weak",
+      "claim": "made by",
       "evidence": [
-        "mutual"
+        "override:https://en.wikipedia.org/wiki/Fort_St._George"
       ],
       "nested": false,
-      "rank": 8
+      "rank": 3
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "id": "Q191687",
+  "slug": "heliopolis-ancient-egypt",
+  "name": "Heliopolis",
+  "wikipedia": "Heliopolis (ancient Egypt)",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "monument",
+    "religious building",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -4000,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 60,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Obelisk-SesostrisI-Heliopolis.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q191324",
+      "name": "Middle Kingdom of Egypt",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Heliopolis_(ancient_Egypt)"
+      ],
+      "nested": false,
+      "rank": 2
+    },
+    {
+      "id": "Q177819",
+      "name": "Old Kingdom of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Heliopolis_(ancient_Egypt)"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

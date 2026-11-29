@@ -1,0 +1,45 @@
+{
+  "id": "Q701035",
+  "slug": "the-last-judgment-memling",
+  "name": "The Last Judgment",
+  "wikipedia": "The Last Judgment (Memling)",
+  "kinds": [
+    "painting",
+    "work of art"
+  ],
+  "years": [
+    1467,
+    null
+  ],
+  "date_source": "both",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Das Jüngste Gericht (Memling).jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q106851",
+        "name": "Hans Memling"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "artist": "Hans Memling"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q4712",
+      "name": "Duchy of Burgundy",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1467"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

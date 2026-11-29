@@ -1,0 +1,38 @@
+{
+  "id": "Q6137344",
+  "slug": "romsey-abbey",
+  "name": "Romsey Abbey",
+  "wikipedia": "Romsey Abbey",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    901,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 12,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Romsey Abbey 2022b.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q105313",
+      "name": "Kingdom of Wessex",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 901",
+        "place:near capital Winchester"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

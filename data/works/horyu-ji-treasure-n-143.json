@@ -1,0 +1,47 @@
+{
+  "id": "Q136531895",
+  "slug": "horyu-ji-treasure-n-143",
+  "name": "Hōryū-ji Treasure N-143",
+  "wikipedia": "Hōryū-ji Treasure N-143",
+  "kinds": [
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 1,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "N-143 Buddha with Two Attendants.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q210688",
+      "name": "Asuka Japan",
+      "claim": "made by",
+      "evidence": [
+        "infobox:culture"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q28428",
+      "name": "Baekje",
+      "claim": "made by",
+      "evidence": [
+        "infobox:culture",
+        "infobox:created"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

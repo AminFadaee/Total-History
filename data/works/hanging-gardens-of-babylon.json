@@ -22,13 +22,11 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q47690",
-      "name": "Babylonia",
+      "id": "Q624887",
+      "name": "Neo-Babylonian Empire",
       "claim": "made by",
       "evidence": [
-        "wikidata:culture",
-        "place:near capital Babylon",
-        "style-name:Babylonia"
+        "override:https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon"
       ],
       "nested": false,
       "rank": 1

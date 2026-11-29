@@ -1,0 +1,45 @@
+{
+  "id": "Q568342",
+  "slug": "tabularium",
+  "name": "Tabularium",
+  "wikipedia": "Tabularium",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -78,
+    null
+  ],
+  "date_source": "both",
+  "editions": 32,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Rome Forum Romanum Tabularium.JPG",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q483783",
+        "name": "Sulla"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "M. Aemilius Lepidus and Q. Lutatius Catulus"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q17167",
+      "name": "Roman Republic",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -78",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

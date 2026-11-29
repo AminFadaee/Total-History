@@ -1,0 +1,38 @@
+{
+  "id": "Q2334137",
+  "slug": "leonidas-sculpture",
+  "name": "Statue of a Spartan warrior",
+  "wikipedia": "Leonidas (sculpture)",
+  "kinds": [
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    -480,
+    -470
+  ],
+  "date_source": "infobox",
+  "editions": 5,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Leonidas Statue.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "artist": "unknown"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q5690",
+      "name": "Sparta",
+      "claim": "weak",
+      "evidence": [
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "Q638278",
+  "slug": "arcul-de-triumf",
+  "name": "Arcul de Triumf Bucharest",
+  "wikipedia": "Arcul de Triumf",
+  "kinds": [
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1936,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 24,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Nicolae Ionescu - Pretzel vendors in uniform in front of the Triumph Arch.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2342706",
+        "name": "Petre Antonescu"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Petre Antonescu"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q203493",
+      "name": "Kingdom of Romania",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1936",
+        "place:near capital Bucharest"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

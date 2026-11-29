@@ -1,0 +1,38 @@
+{
+  "id": "Q592244",
+  "slug": "santa-sabina",
+  "name": "Basilica of Saint Sabina",
+  "wikipedia": "Santa Sabina",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    401,
+    432
+  ],
+  "date_source": "wikidata",
+  "editions": 33,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Santa Sabina (Rome) - Esterno.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q42834",
+      "name": "Western Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 401",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

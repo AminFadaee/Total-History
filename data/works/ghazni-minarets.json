@@ -1,0 +1,41 @@
+{
+  "id": "Q58333357",
+  "slug": "ghazni-minarets",
+  "name": "Ghazni Minarets",
+  "wikipedia": "Ghazni Minarets",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1101,
+    1200
+  ],
+  "date_source": "both",
+  "editions": 13,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Minaret of Bahram Shah (with Minaret of Mas'ud III in the background). Ghazni, Afghanistan 2014.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Masud III, Bahram-Shah of Ghazna"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q249578",
+      "name": "Ghaznavid Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1101",
+        "place:near capital Ghazni"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

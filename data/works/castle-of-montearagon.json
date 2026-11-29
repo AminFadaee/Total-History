@@ -1,0 +1,38 @@
+{
+  "id": "Q2970002",
+  "slug": "castle-of-montearagon",
+  "name": "Castle of Montearagón",
+  "wikipedia": "Castle of Montearagón",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1085,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 13,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Castillo de Montearagón - exterior 2.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q199442",
+      "name": "Kingdom of Aragon",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1085",
+        "place:near capital Huesca"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

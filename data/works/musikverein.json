@@ -1,0 +1,46 @@
+{
+  "id": "Q686720",
+  "slug": "musikverein",
+  "name": "Musikverein",
+  "wikipedia": "Musikverein",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1863,
+    1870
+  ],
+  "date_source": "wikidata",
+  "editions": 33,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wien - Haus des Wiener Musikvereins (1).JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q78638",
+        "name": "Theophil Hansen"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Theophil Hansen"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q131964",
+      "name": "Austrian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1863",
+        "place:near capital Vienna"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

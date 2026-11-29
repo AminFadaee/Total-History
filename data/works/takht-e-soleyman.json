@@ -26,15 +26,14 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q389688",
-      "name": "Achaemenid Empire",
+      "id": "Q83891",
+      "name": "Sasanian Empire",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in -401",
-        "style-name:Achaemenid architecture; Parthian architecture; Sasanian architecture; Abbasid architecture; Seljuk architecture; Ilkhanid architecture"
+        "override:https://en.wikipedia.org/wiki/Takht-e_Soleymān"
       ],
       "nested": false,
-      "rank": 8
+      "rank": 1
     }
   ]
 }

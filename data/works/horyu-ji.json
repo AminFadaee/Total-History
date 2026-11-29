@@ -1,0 +1,42 @@
+{
+  "id": "Q261932",
+  "slug": "horyu-ji",
+  "name": "Hōryū-ji Temple",
+  "wikipedia": "Hōryū-ji",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    607,
+    607
+  ],
+  "date_source": "wikidata",
+  "editions": 52,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Horyu-ji45s2s4500.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founded_by": "Empress Suiko, Prince Shōtoku"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q210688",
+      "name": "Asuka Japan",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founded_by:Prince Shōtoku",
+        "place:within borders in 607",
+        "place:near capital Fujiwara-kyō",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

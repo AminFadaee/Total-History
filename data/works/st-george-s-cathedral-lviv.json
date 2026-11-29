@@ -1,0 +1,52 @@
+{
+  "id": "Q1774485",
+  "slug": "st-george-s-cathedral-lviv",
+  "name": "Saint George's Cathedral",
+  "wikipedia": "St. George's Cathedral, Lviv",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1760,
+    1760
+  ],
+  "date_source": "wikidata",
+  "editions": 35,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Lviv - Cathedral of Saint George 01.JPG",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q616012",
+        "name": "Bernhard Meretyn"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q48632",
+        "name": "Atanazy Szeptycki"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Bernard Meretyn"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q172107",
+      "name": "Polish-Lithuanian Commonwealth",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1760"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

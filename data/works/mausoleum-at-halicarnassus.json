@@ -52,11 +52,9 @@
     {
       "id": "Q389688",
       "name": "Achaemenid Empire",
-      "claim": "weak",
+      "claim": "made in the realm",
       "evidence": [
-        "infobox:location_town",
-        "infobox:location_country",
-        "mutual"
+        "override:https://en.wikipedia.org/wiki/Mausoleum_at_Halicarnassus"
       ],
       "nested": false,
       "rank": 2

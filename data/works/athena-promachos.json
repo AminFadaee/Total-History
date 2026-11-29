@@ -1,0 +1,45 @@
+{
+  "id": "Q755221",
+  "slug": "athena-promachos",
+  "name": "Athena Promachos",
+  "wikipedia": "Athena Promachos",
+  "kinds": [
+    "monument",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -459,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 26,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Atena Promacos.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q177302",
+        "name": "Phidias"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q844930",
+      "name": "Classical Athens",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Athens"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

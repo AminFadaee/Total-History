@@ -1,0 +1,57 @@
+{
+  "id": "Q1164329",
+  "slug": "church-of-the-most-sacred-heart-of-our-lord",
+  "name": "Church of the Most Sacred Heart of Our Lord",
+  "wikipedia": "Church of the Most Sacred Heart of Our Lord",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1928,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Praha kostel NSP bok 1.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q314886",
+        "name": "Jože Plečnik"
+      },
+      {
+        "id": "Q23015208",
+        "name": "Norbert Schmidt"
+      },
+      {
+        "id": "Q17335123",
+        "name": "Otto Rothmayer"
+      },
+      {
+        "id": "Q2342599",
+        "name": "Josef Pleskot"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33946",
+      "name": "Czechoslovakia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1928",
+        "place:near capital Prague"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

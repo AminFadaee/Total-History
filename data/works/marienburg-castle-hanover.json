@@ -1,0 +1,39 @@
+{
+  "id": "Q561442",
+  "slug": "marienburg-castle-hanover",
+  "name": "Marienburg Castle",
+  "wikipedia": "Marienburg Castle (Hanover)",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1858,
+    1867
+  ],
+  "date_source": "both",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Aerial image of Marienburg Castle (view from the south).jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Edwin Oppler"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q164079",
+      "name": "Kingdom of Hanover",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1858",
+        "place:near capital Hanover"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

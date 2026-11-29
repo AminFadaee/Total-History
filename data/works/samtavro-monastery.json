@@ -1,0 +1,38 @@
+{
+  "id": "Q2038190",
+  "slug": "samtavro-monastery",
+  "name": "Samtavro Monastery",
+  "wikipedia": "Samtavro Monastery",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    301,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 24,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Mtshketa, Samtavro Kerk.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q19083",
+      "name": "Caucasian Iberia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 301",
+        "place:near capital Armazi"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

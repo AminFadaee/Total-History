@@ -1,0 +1,45 @@
+{
+  "id": "Q165069",
+  "slug": "miramare-castle",
+  "name": "Miramare Castle",
+  "wikipedia": "Miramare Castle",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1856,
+    1860
+  ],
+  "date_source": "both",
+  "editions": 36,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Castello di Miramare (Trieste) (7).jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q65968",
+        "name": "House of Habsburg"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Carl Junker"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q131964",
+      "name": "Austrian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1856"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

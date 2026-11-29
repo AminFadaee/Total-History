@@ -1,0 +1,49 @@
+{
+  "id": "Q1046414",
+  "slug": "luis-barragan-house-and-studio",
+  "name": "Luis Barragán House and Studio",
+  "wikipedia": "Luis Barragán House and Studio",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1948,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Luis Barragan House exterior 02.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q243295",
+        "name": "Luis Barragán"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Luis Barragán"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q96",
+      "name": "Mexico",
+      "claim": "made by",
+      "evidence": [
+        "figure:architect:Luis Barragán",
+        "place:within borders in 1948",
+        "place:near capital Mexico City",
+        "wikidata:country",
+        "infobox:location"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "Q1973889",
+  "slug": "qasr-el-nil-bridge",
+  "name": "Qasr al-Nil Bridge",
+  "wikipedia": "Qasr El Nil Bridge",
+  "kinds": [
+    "bridge",
+    "structure"
+  ],
+  "years": [
+    1931,
+    1933
+  ],
+  "date_source": "infobox",
+  "editions": 14,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Late evening in Cairo.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2129620",
+        "name": "Ralph Freeman"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Ralph Anthony Freeman"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q124943",
+      "name": "Kingdom of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1931",
+        "place:near capital Cairo"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

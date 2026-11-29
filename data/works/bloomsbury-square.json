@@ -1,0 +1,36 @@
+{
+  "id": "Q885408",
+  "slug": "bloomsbury-square",
+  "name": "Bloomsbury Square",
+  "wikipedia": "Bloomsbury Square",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1660,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 8,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Bloomsbury Square.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q330362",
+      "name": "Commonwealth of England",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1660",
+        "place:near capital London"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

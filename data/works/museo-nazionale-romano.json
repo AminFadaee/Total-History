@@ -1,0 +1,37 @@
+{
+  "id": "Q1135392",
+  "slug": "museo-nazionale-romano",
+  "name": "Museo Nazionale Romano",
+  "wikipedia": "Museo Nazionale Romano",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1889,
+    1890
+  ],
+  "date_source": "both",
+  "editions": 34,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Therme-vum-Diokletian.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q172579",
+      "name": "Kingdom of Italy",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1889",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Q696193",
+  "slug": "ecbatana",
+  "name": "Ecbatana",
+  "wikipedia": "Ecbatana",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -1100,
+    -1001
+  ],
+  "date_source": "infobox",
+  "editions": 50,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Excavations in Ecbatana.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Deioces"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q20437507",
+      "name": "Median Kingdom",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Ecbatana"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

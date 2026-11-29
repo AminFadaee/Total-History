@@ -31,14 +31,14 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q8733",
-      "name": "Qing Dynasty",
+      "id": "Q5066",
+      "name": "Great Jin",
       "claim": "made by",
       "evidence": [
-        "figure:architect:Kangxi Emperor"
+        "override:https://en.wikipedia.org/wiki/Marco_Polo_Bridge"
       ],
       "nested": false,
-      "rank": 3
+      "rank": 2
     }
   ]
 }

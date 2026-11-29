@@ -1,0 +1,48 @@
+{
+  "id": "Q1955098",
+  "slug": "a-famosa",
+  "name": "A Famosa",
+  "wikipedia": "A Famosa",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1512,
+    null
+  ],
+  "date_source": "both",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Melaka-Porta-de-Santiago-2Cimg2194.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q200464",
+        "name": "Portuguese Empire"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Portuguese Empire"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q200464",
+      "name": "Portuguese Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:commissioned by",
+        "infobox:builder",
+        "place:within borders in 1512",
+        "wikidata:country"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

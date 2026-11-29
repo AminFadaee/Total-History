@@ -22,14 +22,14 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q282350",
-      "name": "Land of Punt",
-      "claim": "weak",
+      "id": "Q139377",
+      "name": "Kingdom of Axum",
+      "claim": "made in the realm",
       "evidence": [
-        "mutual"
+        "override:https://en.wikipedia.org/wiki/Adulis"
       ],
       "nested": false,
-      "rank": 1
+      "rank": 2
     }
   ]
 }

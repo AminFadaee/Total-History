@@ -30,7 +30,7 @@
   "infobox_makers": {
     "architect": "G. Bruins"
   },
-  "disputed": true,
+  "disputed": false,
   "claims": [
     {
       "id": "Q188161",
@@ -38,17 +38,6 @@
       "claim": "made by",
       "evidence": [
         "wikidata:commissioned by"
-      ],
-      "nested": false,
-      "rank": 1
-    },
-    {
-      "id": "Q1061057",
-      "name": "Sultanate of Aceh",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:within borders in 1879",
-        "place:near capital Banda Aceh"
       ],
       "nested": false,
       "rank": 1

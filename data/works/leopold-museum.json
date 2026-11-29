@@ -1,0 +1,48 @@
+{
+  "id": "Q59435",
+  "slug": "leopold-museum",
+  "name": "Leopold Museum",
+  "wikipedia": "Leopold Museum",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    2001,
+    2001
+  ],
+  "date_source": "wikidata",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wien 07 Leopold Museum a.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1808327",
+        "name": "Laurids Ortner"
+      },
+      {
+        "id": "Q1889759",
+        "name": "Manfred Ortner"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q40",
+      "name": "Republic of Austria",
+      "claim": "weak",
+      "evidence": [
+        "wikidata:country",
+        "infobox:location"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "Q187635",
+  "slug": "qutb-minar",
+  "name": "Qutb Minar",
+  "wikipedia": "Qutb Minar",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 71,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Madrasa and tomb of Alauddin Khalji 2.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q229411",
+      "name": "Delhi Sultanate",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Qutb_Minar"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q199443",
+      "name": "Ghurid Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Qutb_Minar"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ]
+}

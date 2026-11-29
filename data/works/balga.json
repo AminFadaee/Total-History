@@ -1,0 +1,36 @@
+{
+  "id": "Q512373",
+  "slug": "balga",
+  "name": "Balga castle",
+  "wikipedia": "Balga",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1250,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Balga1.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q156020",
+      "name": "Teutonic Order",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1250"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

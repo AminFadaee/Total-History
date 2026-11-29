@@ -31,11 +31,11 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q231392",
-      "name": "Kingdom of Asturias",
+      "id": "Q175276",
+      "name": "Kingdom of León",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in 801"
+        "override:https://en.wikipedia.org/wiki/Santiago_de_Compostela_Cathedral"
       ],
       "nested": false,
       "rank": 1

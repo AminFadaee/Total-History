@@ -1,0 +1,36 @@
+{
+  "id": "Q7374789",
+  "slug": "prittlewell-royal-anglo-saxon-burial",
+  "name": "Royal Saxon tomb in Prittlewell",
+  "wikipedia": "Prittlewell royal Anglo-Saxon burial",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    580,
+    null
+  ],
+  "date_source": "both",
+  "editions": 7,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": null,
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q110888",
+      "name": "Kingdom of Essex",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 580",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

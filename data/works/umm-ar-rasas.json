@@ -1,0 +1,36 @@
+{
+  "id": "Q822842",
+  "slug": "umm-ar-rasas",
+  "name": "Umm ar-Rasas",
+  "wikipedia": "Umm ar-Rasas",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    401,
+    500
+  ],
+  "date_source": "infobox",
+  "editions": 40,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Umm Rasas House ruins.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12544",
+      "name": "Byzantine Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "style-name:Roman Empire; Byzantine Empire"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "Q95569",
+  "slug": "kunsthistorisches-museum",
+  "name": "Kunsthistorisches Museum",
+  "wikipedia": "Kunsthistorisches Museum",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1871,
+    1891
+  ],
+  "date_source": "both",
+  "editions": 51,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wien Kunsthistorisches Museum.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q51056",
+        "name": "Franz Joseph I of Austria"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Karl Hasenauer Gottfried Semper"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q28513",
+      "name": "Austria-Hungary",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1871",
+        "place:near capital Vienna"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

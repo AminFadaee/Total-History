@@ -1,0 +1,36 @@
+{
+  "id": "Q46232",
+  "slug": "ringstrasse",
+  "name": "Vienna Ring Road",
+  "wikipedia": "Ringstrasse",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1863,
+    1870
+  ],
+  "date_source": "parts",
+  "editions": 44,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Wien 01 Burgring b.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q131964",
+      "name": "Austrian Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1863",
+        "place:near capital Vienna"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "Q963472",
+  "slug": "voortrekker-monument",
+  "name": "Voortrekker Monument",
+  "wikipedia": "Voortrekker Monument",
+  "kinds": [
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    1937,
+    1949
+  ],
+  "date_source": "infobox",
+  "editions": 20,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Voortrekker Monument.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2837735",
+        "name": "Gerard Moerdijk"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "designer": "Gerard Moerdijk"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q258",
+      "name": "South Africa",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1937",
+        "place:near capital Pretoria",
+        "wikidata:country",
+        "infobox:location"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

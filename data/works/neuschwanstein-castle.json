@@ -49,28 +49,8 @@
   "infobox_makers": {
     "architect": "Eduard Riedel"
   },
-  "disputed": true,
+  "disputed": false,
   "claims": [
-    {
-      "id": "Q28513",
-      "name": "Austria-Hungary",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:within borders in 1869"
-      ],
-      "nested": true,
-      "rank": 1
-    },
-    {
-      "id": "Q131964",
-      "name": "Austrian Empire",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:within borders in 1867"
-      ],
-      "nested": false,
-      "rank": 1
-    },
     {
       "id": "Q43287",
       "name": "German Empire",
@@ -84,9 +64,9 @@
     {
       "id": "Q154195",
       "name": "Kingdom of Bavaria",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:within borders in 1869"
+        "override:https://en.wikipedia.org/wiki/Neuschwanstein_Castle"
       ],
       "nested": false,
       "rank": 1

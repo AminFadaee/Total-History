@@ -26,37 +26,23 @@
     {
       "id": "Q187979",
       "name": "Early Dynastic Period of Egypt",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:near capital Memphis",
-        "infobox:epochs",
-        "mutual"
+        "override:https://en.wikipedia.org/wiki/Memphis,_Egypt"
       ],
       "nested": false,
-      "rank": null
-    },
-    {
-      "id": "Q180568",
-      "name": "New Kingdom of Egypt",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:near capital Memphis",
-        "place:capital Memphis"
-      ],
-      "nested": false,
-      "rank": 2
+      "rank": 1
     },
     {
       "id": "Q177819",
       "name": "Old Kingdom of Egypt",
       "claim": "made in the realm",
       "evidence": [
-        "place:near capital Memphis",
         "place:capital Memphis",
         "mutual"
       ],
       "nested": false,
-      "rank": 3
+      "rank": null
     }
   ]
 }

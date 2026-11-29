@@ -21,28 +21,17 @@
   "image": "Westminster-Abbey.JPG",
   "makers": {},
   "infobox_makers": {},
-  "disputed": true,
+  "disputed": false,
   "claims": [
     {
       "id": "Q179876",
       "name": "Kingdom of England",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:within borders in 959",
-        "place:near capital London"
+        "override:https://en.wikipedia.org/wiki/Westminster_Abbey"
       ],
       "nested": false,
       "rank": 2
-    },
-    {
-      "id": "Q105313",
-      "name": "Kingdom of Wessex",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:within borders in 927"
-      ],
-      "nested": false,
-      "rank": 1
     }
   ]
 }

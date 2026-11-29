@@ -1,0 +1,37 @@
+{
+  "id": "Q210610",
+  "slug": "golestan-palace",
+  "name": "Golestan Palace",
+  "wikipedia": "Golestan Palace",
+  "kinds": [
+    "building",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 59,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Milad-poorali.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q63158027",
+      "name": "Qajar Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Golestan_Palace"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

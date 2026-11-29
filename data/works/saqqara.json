@@ -1,0 +1,46 @@
+{
+  "id": "Q192134",
+  "slug": "saqqara",
+  "name": "Saqqara",
+  "wikipedia": "Saqqara",
+  "kinds": [
+    "archaeological site",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 63,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Saqqara, Ancient Egypt.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q187979",
+      "name": "Early Dynastic Period of Egypt",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Saqqara"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q177819",
+      "name": "Old Kingdom of Egypt",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Saqqara"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

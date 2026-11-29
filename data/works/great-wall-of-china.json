@@ -1,0 +1,53 @@
+{
+  "id": "Q12501",
+  "slug": "great-wall-of-china",
+  "name": "Great Wall of China",
+  "wikipedia": "Great Wall of China",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    -709,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 175,
+  "vital_level": 4,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "The Great Wall of China at Jinshanling-edit.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q7192",
+        "name": "Qin Shi Huang"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q9903",
+      "name": "Ming Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Great_Wall_of_China"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q7183",
+      "name": "Qin dynasty",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Great_Wall_of_China"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

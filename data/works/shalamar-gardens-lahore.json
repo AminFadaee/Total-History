@@ -1,0 +1,46 @@
+{
+  "id": "Q499527",
+  "slug": "shalamar-gardens-lahore",
+  "name": "Shalamar Gardens",
+  "wikipedia": "Shalamar Gardens, Lahore",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1642,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 51,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Hayat Baksh (Bestower of life) terrace - Shalimar Gardens.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q83672",
+        "name": "Shah Jahan"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q33296",
+      "name": "Mughal Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Shah Jahan",
+        "place:within borders in 1642",
+        "place:near capital Lahore",
+        "mutual",
+        "style-name:Mughal architecture"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ]
+}

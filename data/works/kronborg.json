@@ -1,0 +1,50 @@
+{
+  "id": "Q189358",
+  "slug": "kronborg",
+  "name": "Kronborg Castle",
+  "wikipedia": "Kronborg",
+  "kinds": [
+    "building",
+    "fortification",
+    "palace",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 54,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "KronborgCastle HCS.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Hans Hendrik van PaesschenAnthonis van Obbergen"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q62651",
+      "name": "Denmark-Norway",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Kronborg"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q62623",
+      "name": "Kalmar Union",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Kronborg"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

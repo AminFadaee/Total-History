@@ -1,0 +1,37 @@
+{
+  "id": "Q514388",
+  "slug": "lochleven-castle",
+  "name": "Loch Leven Castle",
+  "wikipedia": "Lochleven Castle",
+  "kinds": [
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    1300,
+    null
+  ],
+  "date_source": "both",
+  "editions": 18,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Lochleven Castle 01.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q230791",
+      "name": "Kingdom of Scotland",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1300",
+        "place:near capital Scone"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

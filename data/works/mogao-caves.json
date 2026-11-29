@@ -1,0 +1,46 @@
+{
+  "id": "Q43286",
+  "slug": "mogao-caves",
+  "name": "Mogao Caves",
+  "wikipedia": "Mogao Caves",
+  "kinds": [
+    "archaeological site",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 64,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": true,
+  "notable": true,
+  "image": "Dunhuang Mogao Ku 2013.12.31 12-30-18.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q875305",
+      "name": "Northern Wei",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Mogao_Caves"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q9683",
+      "name": "Tang Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Mogao_Caves"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -22,25 +22,14 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q2608489",
-      "name": "Aztec Triple Alliance",
+      "id": "Q80702",
+      "name": "Spanish Empire",
       "claim": "made in the realm",
       "evidence": [
-        "place:near capital Tenochtitlan"
+        "override:https://en.wikipedia.org/wiki/Zócalo"
       ],
-      "nested": true,
-      "rank": 2
-    },
-    {
-      "id": "Q13695",
-      "name": "Tenochtitlan",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:near capital Tenochtitlan",
-        "mutual"
-      ],
-      "nested": true,
-      "rank": 2
+      "nested": false,
+      "rank": 6
     }
   ]
 }

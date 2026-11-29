@@ -20,22 +20,8 @@
   "image": "The Apadana, a large hypostyle room of 36 columns in the Palace of Darius, Susa, capital of Elam and of the Achaemenid Empire, Iran (46950284624).jpg",
   "makers": {},
   "infobox_makers": {},
-  "disputed": true,
+  "disputed": false,
   "claims": [
-    {
-      "id": "Q389688",
-      "name": "Achaemenid Empire",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:within borders in -550",
-        "place:near capital Susa",
-        "place:capital Susa",
-        "wikidata:country",
-        "mutual"
-      ],
-      "nested": false,
-      "rank": 3
-    },
     {
       "id": "Q128904",
       "name": "Elam",

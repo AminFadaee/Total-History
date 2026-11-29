@@ -1,0 +1,42 @@
+{
+  "id": "Q65080894",
+  "slug": "executive-mansion-monrovia",
+  "name": "Executive Mansion",
+  "wikipedia": "Executive Mansion, Monrovia",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1961,
+    1964
+  ],
+  "date_source": "both",
+  "editions": 4,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Executive Mansion Apr 09.JPG",
+  "makers": {},
+  "infobox_makers": {
+    "client": "William Tubman"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1014",
+      "name": "Republic of Liberia",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox client:William Tubman",
+        "place:within borders in 1961",
+        "place:near capital Monrovia",
+        "wikidata:country",
+        "infobox:location_country"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

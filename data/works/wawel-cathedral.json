@@ -1,0 +1,49 @@
+{
+  "id": "Q638519",
+  "slug": "wawel-cathedral",
+  "name": "Wawel Cathedral",
+  "wikipedia": "Wawel Cathedral",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1020,
+    1100
+  ],
+  "date_source": "wikidata",
+  "editions": 43,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "292 Krakow Katedra na Wawelu 20070805.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q2343132",
+        "name": "Giovanni Battista Trevano"
+      },
+      {
+        "id": "Q1334589",
+        "name": "Giovanni Battista Gisleni"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q8890160",
+      "name": "Kingdom of Poland",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1025",
+        "place:near capital Kraków"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

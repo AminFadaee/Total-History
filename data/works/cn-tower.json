@@ -1,0 +1,46 @@
+{
+  "id": "Q134883",
+  "slug": "cn-tower",
+  "name": "CN Tower",
+  "wikipedia": "CN Tower",
+  "kinds": [
+    "building",
+    "structure",
+    "tower"
+  ],
+  "years": [
+    1976,
+    1976
+  ],
+  "date_source": "wikidata",
+  "editions": 79,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "CN Tower from Puente de Luz, Toronto, Ontario, 2025-08-25 01.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q436649",
+        "name": "John Andrews"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "WZMH Architects: John Andrews, Webb Zerafa, Menkes Housden"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q16",
+      "name": "Canada",
+      "claim": "made in the realm",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/CN_Tower"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

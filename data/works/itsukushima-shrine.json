@@ -24,11 +24,11 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q210688",
-      "name": "Asuka Japan",
+      "id": "Q193292",
+      "name": "Heian Japan",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in 593"
+        "override:https://en.wikipedia.org/wiki/Itsukushima_Shrine"
       ],
       "nested": false,
       "rank": 1

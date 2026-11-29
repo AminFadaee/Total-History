@@ -1,0 +1,35 @@
+{
+  "id": "Q26732",
+  "slug": "hampi",
+  "name": "Hampi",
+  "wikipedia": "Hampi",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 69,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Hampi, India, Granite boulders of Matanga Hill.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q167639",
+      "name": "Vijayanagara Empire",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Hampi"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -43,24 +43,14 @@
   "infobox_makers": {
     "architect": "Carl Gotthard Langhans"
   },
-  "disputed": true,
+  "disputed": false,
   "claims": [
-    {
-      "id": "Q148499",
-      "name": "Margraviate of Brandenburg",
-      "claim": "made in the realm",
-      "evidence": [
-        "place:near capital Berlin"
-      ],
-      "nested": false,
-      "rank": 1
-    },
     {
       "id": "Q38872",
       "name": "Prussia",
-      "claim": "made in the realm",
+      "claim": "made by",
       "evidence": [
-        "place:near capital Berlin"
+        "override:https://en.wikipedia.org/wiki/Brandenburg_Gate"
       ],
       "nested": false,
       "rank": 1

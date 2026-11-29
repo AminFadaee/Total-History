@@ -1,0 +1,42 @@
+{
+  "id": "Q12168663",
+  "slug": "st-pantaleon-church-shevchenkove",
+  "name": "Saint Pantaleon church, Shevchenkove",
+  "wikipedia": "St. Pantaleon Church, Shevchenkove",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1101,
+    1200
+  ],
+  "date_source": "wikidata",
+  "editions": 6,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Saint Panteleimon Church, Shevchenkove, Ukraine-6297.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "founder": "Roman the Great or Vladimir II Yaroslavich"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q239502",
+      "name": "Kingdom of Galicia–Volhynia",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox founder:Roman the Great",
+        "place:within borders in 1199",
+        "place:near capital Halych",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

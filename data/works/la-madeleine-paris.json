@@ -27,11 +27,11 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q179023",
-      "name": "French colonial empire",
-      "claim": "made in the realm",
+      "id": "Q71084",
+      "name": "First French Empire",
+      "claim": "made by",
       "evidence": [
-        "place:near capital Paris"
+        "override:https://en.wikipedia.org/wiki/La_Madeleine,_Paris"
       ],
       "nested": false,
       "rank": 2

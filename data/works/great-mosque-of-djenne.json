@@ -1,0 +1,37 @@
+{
+  "id": "Q683632",
+  "slug": "great-mosque-of-djenne",
+  "name": "Great Mosque of Djenné",
+  "wikipedia": "Great Mosque of Djenné",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1906,
+    1907
+  ],
+  "date_source": "wikidata",
+  "editions": 56,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Great Mosque of Djenné 1.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q179023",
+      "name": "French colonial empire",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

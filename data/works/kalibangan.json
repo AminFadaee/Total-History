@@ -24,13 +24,12 @@
     {
       "id": "Q42534",
       "name": "Indus Valley Civilization",
-      "claim": "weak",
+      "claim": "made by",
       "evidence": [
-        "infobox:cultures",
-        "mutual"
+        "override:https://en.wikipedia.org/wiki/Kalibangan"
       ],
       "nested": false,
-      "rank": 2
+      "rank": 3
     }
   ]
 }

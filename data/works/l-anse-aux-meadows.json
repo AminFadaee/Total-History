@@ -1,0 +1,35 @@
+{
+  "id": "Q189113",
+  "slug": "l-anse-aux-meadows",
+  "name": "L'Anse aux Meadows",
+  "wikipedia": "L'Anse aux Meadows",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 53,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Authentic Viking recreation.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q12567",
+      "name": "Viking settlements",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

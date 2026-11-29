@@ -43,10 +43,9 @@
     {
       "id": "Q188712",
       "name": "Empire of Japan",
-      "claim": "weak",
+      "claim": "made by",
       "evidence": [
-        "mutual",
-        "demoted(figure:infobox founded_by:Emperor Meiji)"
+        "override:https://en.wikipedia.org/wiki/Yasukuni_Shrine"
       ],
       "nested": false,
       "rank": 2

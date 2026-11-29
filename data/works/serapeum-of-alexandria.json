@@ -1,0 +1,41 @@
+{
+  "id": "Q521646",
+  "slug": "serapeum-of-alexandria",
+  "name": "Serapeum of Alexandria",
+  "wikipedia": "Serapeum of Alexandria",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -287,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 23,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Alexandria - Pompey's Pillar - view of ruins.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2320005",
+      "name": "Ptolemaic Kingdom",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in -287",
+        "place:near capital Alexandria",
+        "style-name:Hellenistic architecture; Ptolemaic Kingdom"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

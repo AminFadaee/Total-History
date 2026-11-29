@@ -1,0 +1,43 @@
+{
+  "id": "Q874832",
+  "slug": "piazza-venezia",
+  "name": "piazza Venezia",
+  "wikipedia": "Piazza Venezia",
+  "kinds": [
+    "structure"
+  ],
+  "years": [
+    1885,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 37,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Piazza Venezia a Roma.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1970026",
+        "name": "Giuseppe Sacconi"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q172579",
+      "name": "Kingdom of Italy",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1885",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

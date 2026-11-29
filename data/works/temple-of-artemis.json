@@ -1,0 +1,49 @@
+{
+  "id": "Q43018",
+  "slug": "temple-of-artemis",
+  "name": "Temple of Ephesian Artemis",
+  "wikipedia": "Temple of Artemis",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -323,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 91,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Ephesos.jpg",
+  "makers": {
+    "architect": [
+      {
+        "id": "Q1070392",
+        "name": "Chersiphron"
+      },
+      {
+        "id": "Q9058133",
+        "name": "Paeonius of Ephesus"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q620765",
+      "name": "Lydia",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Temple_of_Artemis"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

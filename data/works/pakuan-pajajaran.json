@@ -1,0 +1,38 @@
+{
+  "id": "Q3177676",
+  "slug": "pakuan-pajajaran",
+  "name": "Pakuan Pajajaran",
+  "wikipedia": "Pakuan Pajajaran",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 8,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": null,
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1469742",
+      "name": "Sunda Kingdom",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Pakuan Pajajaran",
+        "wikidata:country",
+        "infobox:subdivision_name",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "Q14790402",
+  "slug": "b-w-hallerne",
+  "name": "B&W Halls",
+  "wikipedia": "B&W Hallerne",
+  "kinds": [
+    "building",
+    "structure"
+  ],
+  "years": [
+    1960,
+    null
+  ],
+  "date_source": "both",
+  "editions": 19,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "B&W Hallerne.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q1016699",
+        "name": "Burmeister & Wain"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q302132",
+      "name": "Danish overseas colonies",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Copenhagen"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

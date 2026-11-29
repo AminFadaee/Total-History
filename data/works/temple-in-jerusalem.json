@@ -1,0 +1,37 @@
+{
+  "id": "Q3906600",
+  "slug": "temple-in-jerusalem",
+  "name": "Temple in Jerusalem",
+  "wikipedia": "Temple in Jerusalem",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 74,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Israel Museum 17311 (14262124886).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q389688",
+      "name": "Achaemenid Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Temple_in_Jerusalem"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ]
+}

@@ -22,17 +22,14 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q41137",
-      "name": "Assyria",
+      "id": "Q10914393",
+      "name": "Neo-Assyrian Empire",
       "claim": "made by",
       "evidence": [
-        "wikidata:culture",
-        "place:within borders in -1300",
-        "wikidata:country",
-        "style-name:Assyrian Empire"
+        "override:https://en.wikipedia.org/wiki/Nimrud"
       ],
       "nested": false,
-      "rank": 2
+      "rank": 3
     }
   ]
 }

@@ -31,12 +31,11 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q161885",
-      "name": "Kingdom of Great Britain",
+      "id": "Q174193",
+      "name": "United Kingdom of Great Britain and Ireland",
       "claim": "made in the realm",
       "evidence": [
-        "place:within borders in 1800",
-        "place:near capital London"
+        "override:https://en.wikipedia.org/wiki/Trafalgar_Square"
       ],
       "nested": false,
       "rank": 2

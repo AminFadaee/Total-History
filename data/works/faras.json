@@ -1,0 +1,35 @@
+{
+  "id": "Q584387",
+  "slug": "faras",
+  "name": "Faras",
+  "wikipedia": "Faras",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 20,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Christian Nubia.png",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q568523",
+      "name": "Nobatia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Faras"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}

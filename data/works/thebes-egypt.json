@@ -26,7 +26,6 @@
       "name": "Middle Kingdom of Egypt",
       "claim": "made in the realm",
       "evidence": [
-        "place:near capital Thebes",
         "place:capital Thebes",
         "mutual"
       ],
@@ -38,12 +37,11 @@
       "name": "New Kingdom of Egypt",
       "claim": "made in the realm",
       "evidence": [
-        "place:near capital Thebes",
         "place:capital Thebes",
         "mutual"
       ],
       "nested": false,
-      "rank": null
+      "rank": 3
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "id": "Q2989371",
+  "slug": "great-mosque-of-tlemcen",
+  "name": "Great Mosque of Tlemcen",
+  "wikipedia": "Great Mosque of Tlemcen",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1082,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "image": "Grande Mosquée de Tlemcen.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q369981",
+        "name": "Youssef ibn Tashfin"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "founded_by": "Yusuf ibn Tashfin"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q75613",
+      "name": "Almoravid Dynasty",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Youssef ibn Tashfin",
+        "place:within borders in 1082",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ]
+}

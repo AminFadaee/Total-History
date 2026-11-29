@@ -23,12 +23,11 @@
   "disputed": false,
   "claims": [
     {
-      "id": "Q1433867",
-      "name": "Kazakh Khanate",
-      "claim": "made in the realm",
+      "id": "Q577668",
+      "name": "Khanate of Bukhara",
+      "claim": "made by",
       "evidence": [
-        "place:within borders in 1569",
-        "place:near capital Tashkent"
+        "override:https://en.wikipedia.org/wiki/Kukeldash_Madrasah_(Tashkent)"
       ],
       "nested": false,
       "rank": 1

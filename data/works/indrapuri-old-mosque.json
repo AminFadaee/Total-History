@@ -1,0 +1,38 @@
+{
+  "id": "Q18343039",
+  "slug": "indrapuri-old-mosque",
+  "name": "Indrapuri Old Mosque",
+  "wikipedia": "Indrapuri Old Mosque",
+  "kinds": [
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    1607,
+    1636
+  ],
+  "date_source": "wikidata",
+  "editions": 9,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "image": "Meuseujid Indra Puri.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1061057",
+      "name": "Sultanate of Aceh",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1607",
+        "place:near capital Banda Aceh"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ]
+}
