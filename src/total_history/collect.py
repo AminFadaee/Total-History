@@ -36,6 +36,8 @@ OUTPUT_FILES = ("extended.json", "report.json")
 IMAGE_WIDTH = 480
 IMAGE_QUALITY = 85
 CONFLICT_MAPS = "conflict-maps"
+WORK_IMAGES = "images"
+WORK_IMAGE_WIDTH = 640
 MAP_WORKERS = max(1, min(4, (os.cpu_count() or 2) // 2))
 
 logger = logging.getLogger(__name__)
@@ -290,15 +292,25 @@ def write_conflicts(paths: DataPaths, cache_dir: pathlib.Path) -> None:
 
 
 def write_works(paths: DataPaths, cache_dir: pathlib.Path) -> None:
-    """Replaces the work files with those picked for the collected civilizations, each named after its article."""
-    documents = WorkCollector(Http(cache_dir)).collect(load_documents(paths.civilizations), load_documents(paths.figures),
-                                                       load_work_overrides(paths.work_overrides))
+    """Replaces the work files with those picked for the collected civilizations, each named after its article, with
+    the picture of each that has one."""
+    http = Http(cache_dir)
+    documents = WorkCollector(http).collect(load_documents(paths.civilizations), load_documents(paths.figures),
+                                            load_work_overrides(paths.work_overrides))
     if clashes := [slug for slug, count in Counter(document["slug"] for document in documents).items() if count > 1]:
         raise ValueError(f"Works share a file name: {', '.join(sorted(clashes))}")
     staging = paths.works.with_name(f"{paths.works.name}.partial")
     shutil.rmtree(staging, ignore_errors=True)
-    staging.mkdir(parents=True)
+    (staging / WORK_IMAGES).mkdir(parents=True)
     for document in documents:
+        document["picture"] = ""
+        if document["image"]:
+            source = http.download(COMMONS_FILE.format(quote(document["image"]), WORK_IMAGE_WIDTH),
+                                   f"commons-{digest(document['image'])}-{WORK_IMAGE_WIDTH}")
+            image = Image.open(source).convert("RGB")
+            image.thumbnail((WORK_IMAGE_WIDTH, WORK_IMAGE_WIDTH))
+            image.save(staging / WORK_IMAGES / f"{document['slug']}.jpg", quality=IMAGE_QUALITY)
+            document["picture"] = f"{paths.works.name}/{WORK_IMAGES}/{document['slug']}.jpg"
         write_json(staging / f"{document['slug']}.json", document)
     shutil.rmtree(paths.works, ignore_errors=True)
     staging.rename(paths.works)
