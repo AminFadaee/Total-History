@@ -13,14 +13,6 @@ quote = "Authored by Darius the Great sometime between his coronation as king of
 retrieved = 2026-11-29
 
 [[work]]
-work = "Ecbatana"
-work_id = "Q696193"
-civilization = "Achaemenid Empire"
-civilization_id = "Q389688"
-action = "remove"
-note = "Made by or under Median Kingdom, not Achaemenid Empire: Median capital built up by Deioces; Cyrus conquered it in 550 BC and the Achaemenids used it as a summer capital."
-
-[[work]]
 work = "Mausoleum at Halicarnassus"
 work_id = "Q45368"
 civilization = "Achaemenid Empire"
@@ -30,14 +22,6 @@ claim = "made in the realm"
 source = "https://en.wikipedia.org/wiki/Mausoleum_at_Halicarnassus"
 quote = "a tomb built between 353 and 351 BC in Halicarnassus (present Bodrum, Turkey) for Mausolus, an Anatolian from Caria and a satrap in the Achaemenid Persian Empire"
 retrieved = 2026-11-29
-
-[[work]]
-work = "Susa"
-work_id = "Q180773"
-civilization = "Achaemenid Empire"
-civilization_id = "Q389688"
-action = "remove"
-note = "Made by or under Elam, not Achaemenid Empire: The city long predates the Achaemenids and was Elam's capital; the Achaemenids only made it a winter capital."
 
 [[work]]
 work = "Takht-e Soleymān"
@@ -205,6 +189,17 @@ civilization = "Babylonia"
 civilization_id = "Q47690"
 action = "remove"
 note = "Made by or under Neo-Babylonian Empire, not Babylonia: Attribution is legendary (Berossus); alternative theories name Semiramis or Sennacherib at Nineveh."
+
+[[work]]
+work = "Stele of Meli-Šipak"
+work_id = "Q11148573"
+civilization = "Babylonia"
+civilization_id = "Q47690"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Stele_of_Meli-Šipak"
+quote = "It was taken as spoil of war by Elamite king Šutruk-Naḫḫunte I during his invasion of Babylonia which deposed Kassite king Zababa-šuma-iddina."
+retrieved = 2026-11-29
 
 [[work]]
 work = "YBC 7289"
@@ -683,6 +678,22 @@ action = "remove"
 note = "Made by or under Habsburg Monarchy, not East Franks: The 860 East Frankish deed only mentions the rock; the castle as it stands was built by George Khevenhüller in 1570-1586, under Ferdinand I's grant."
 
 [[work]]
+work = "Nazimaruttaš kudurru stone"
+work_id = "Q6004980"
+civilization = "Elam"
+civilization_id = "Q128904"
+action = "remove"
+note = "Made by or under Babylonia, not Elam: Babylonian king's kudurru; Susa is only the find spot. The page does not say how it reached Susa."
+
+[[work]]
+work = "Stele of Meli-Šipak"
+work_id = "Q11148573"
+civilization = "Elam"
+civilization_id = "Q128904"
+action = "remove"
+note = "Made by or under Babylonia, not Elam: Created c. 1200 BC; the colophon 'identifies it as an artifact of Meli-Šipak' and it is classed as a Babylonian kudurru. Elam only carried it off to Susa."
+
+[[work]]
 work = "Zwinger (Dresden)"
 work_id = "Q155107"
 civilization = "Electorate of Saxony"
@@ -848,14 +859,6 @@ action = "remove"
 note = "A buried coin hoard found in 2008: currency, not a made work."
 
 [[work]]
-work = "Colonia Claudia Ara Agrippinensium"
-work_id = "Q23048"
-civilization = "Gallic Empire"
-civilization_id = "Q273025"
-action = "remove"
-note = "Made by or under Roman Empire, not Gallic Empire: Founded as a colonia by Claudius c. AD 50; Postumus only made it the Gallic Empire's capital in AD 260."
-
-[[work]]
 work = "Kiel Canal"
 work_id = "Q144825"
 civilization = "German Empire"
@@ -941,6 +944,17 @@ civilization = "Great Seljuk Empire"
 civilization_id = "Q3708094"
 action = "remove"
 note = "Made by or under Kingdom of Jerusalem, not Great Seljuk Empire: A Crusader fortress, not a Seljuk one."
+
+[[work]]
+work = "Tomb of Ahmad Sanjar"
+work_id = "Q4273784"
+civilization = "Great Seljuk Empire"
+civilization_id = "Q3708094"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Tomb_of_Ahmad_Sanjar"
+quote = "The tomb was built by Sanjar’s successor, Muhammad ibn Aziz, along the Silk Road."
+retrieved = 2026-11-29
 
 [[work]]
 work = "Dashavatara Temple, Deogarh"
@@ -1063,14 +1077,6 @@ quote = "The document is dated to Year 33 of the Hyksos king Apophis and also co
 retrieved = 2026-11-29
 
 [[work]]
-work = "Volubilis"
-work_id = "Q391215"
-civilization = "Idrisids"
-civilization_id = "Q431575"
-action = "remove"
-note = "Made by or under Mauretania, not Idrisids: Idris I only made it his seat in the late 8th century, centuries after it was built. Note the page says the city grew rapidly under Roman rule from the 1st century AD, and most of its major public buildings are 2nd century Roman."
-
-[[work]]
 work = "Arg of Tabriz"
 work_id = "Q1968966"
 civilization = "Ilkhanate"
@@ -1079,6 +1085,28 @@ action = "set"
 claim = "made in the realm"
 source = "https://en.wikipedia.org/wiki/Arg_of_Tabriz"
 quote = "It was built in the 14th century during the Ilkhanate era."
+retrieved = 2026-11-29
+
+[[work]]
+work = "Takht-i-Bahi"
+work_id = "Q117623"
+civilization = "Indo-Parthians"
+civilization_id = "Q1255614"
+action = "set"
+claim = "made in the realm"
+source = "https://en.wikipedia.org/wiki/Takht-i-Bahi"
+quote = "The monastic complex was likely founded in the early 1st century CE. An inscription bearing the name of Gondophares (20–46 CE) has been found at the site."
+retrieved = 2026-11-29
+
+[[work]]
+work = "Mathura lion capital"
+work_id = "Q6787358"
+civilization = "Indo-Scythians"
+civilization_id = "Q240123"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Mathura_lion_capital"
+quote = "The Mathura lion capital is an Indo-Scythian sandstone capital (a part of a pillar) from Mathura in Northern India, dated to the first decade of the 1st century CE (1–10 CE). It was consecrated under the rule of Rajuvula"
 retrieved = 2026-11-29
 
 [[work]]
@@ -1224,6 +1252,14 @@ claim = "made by"
 source = "https://en.wikipedia.org/wiki/Palace_of_Khud%C3%A1y%C3%A1r_Kh%C3%A1n"
 quote = "It was the last in a series of seven palaces, each grander than the last, and it was intended to project the power of the khan."
 retrieved = 2026-11-29
+
+[[work]]
+work = "Areni-1 cave"
+work_id = "Q1007510"
+civilization = "Kingdom of Armenia"
+civilization_id = "Q208404"
+action = "remove"
+note = "Natural karst cave site dated ca. 4300-3500 BC, long before the Kingdom of Armenia."
 
 [[work]]
 work = "Santiago de Compostela Cathedral"
@@ -1463,6 +1499,14 @@ quote = "Construction on the cathedral started shortly after his death and was f
 retrieved = 2026-11-29
 
 [[work]]
+work = "Mesha Stele"
+work_id = "Q724954"
+civilization = "Kingdom of Israel (Samaria)"
+civilization_id = "Q230407"
+action = "remove"
+note = "Moabite monument celebrating revolt against Israel; Moab is not in the table."
+
+[[work]]
 work = "Bargello"
 work_id = "Q388448"
 civilization = "Kingdom of Italy"
@@ -1591,6 +1635,14 @@ quote = "is an early surviving statue of the Buddha discovered at the site of Ja
 retrieved = 2026-11-29
 
 [[work]]
+work = "Al-Hannanah Mosque"
+work_id = "Q12242723"
+civilization = "Lakhmid Kingdom"
+civilization_id = "Q943191"
+action = "remove"
+note = "462 is AH (1069/70 CE), not 462 AD; builder disputed (Abbas I or Ghazan per other sources), Islamic-era, not Lakhmid."
+
+[[work]]
 work = "Adulis"
 work_id = "Q378940"
 civilization = "Land of Punt"
@@ -1615,6 +1667,17 @@ action = "set"
 claim = "made by"
 source = "https://en.wikipedia.org/wiki/Temple_of_Artemis"
 quote = "A more elaborate reconstruction of the temple began around 550 BC under the leadership of the Greek architect from Crete Chersiphron, funded by Croesus of Lydia."
+retrieved = 2026-11-29
+
+[[work]]
+work = "Kasta Tomb"
+work_id = "Q18010006"
+civilization = "Macedonia"
+civilization_id = "Q83958"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Kasta_Tomb"
+quote = "It is an ancient Macedonian tomb of the last quarter of the 4th c. BC, and is enclosed in the Kasta mound near the ancient city of Amphipolis"
 retrieved = 2026-11-29
 
 [[work]]
@@ -1781,6 +1844,14 @@ action = "remove"
 note = "Built by the Rajput ruler of Jaipur; the page makes no Mughal link, and the deck has no Jaipur civilization."
 
 [[work]]
+work = "Delphic Oracle"
+work_id = "Q682558"
+civilization = "Mycenaean Greece"
+civilization_id = "Q181264"
+action = "remove"
+note = "Delphic Oracle redirects to Pythia, a priestess title and religious institution, not a made work; flourished from the 8th century BC."
+
+[[work]]
 work = "Hegra"
 work_id = "Q27356"
 civilization = "Nabataeans"
@@ -1827,6 +1898,17 @@ quote = "Though it was originally founded in the year 738 CE, Tōdai-ji was not 
 retrieved = 2026-11-29
 
 [[work]]
+work = "Black Obelisk of Shalmaneser III"
+work_id = "Q1471650"
+civilization = "Neo-Assyrian Empire"
+civilization_id = "Q10914393"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III"
+quote = "It comes from Nimrud (ancient Kalhu), in northern Iraq, and commemorates the deeds of King Shalmaneser III (reigned 858–824 BC)."
+retrieved = 2026-11-29
+
+[[work]]
 work = "Nimrud"
 work_id = "Q237614"
 civilization = "Neo-Assyrian Empire"
@@ -1869,14 +1951,6 @@ claim = "made by"
 source = "https://en.wikipedia.org/wiki/Karnak"
 quote = "continued into the Ptolemaic Kingdom (305–30 BCE), although most of the extant buildings date from the New Kingdom."
 retrieved = 2026-11-29
-
-[[work]]
-work = "Memphis, Egypt"
-work_id = "Q5715"
-civilization = "New Kingdom of Egypt"
-civilization_id = "Q180568"
-action = "remove"
-note = "Made by or under Early Dynastic Period of Egypt, not New Kingdom of Egypt: Founded by Menes, per Manetho, and capital in the Early Dynastic Period and Old Kingdom; not a New Kingdom work."
 
 [[work]]
 work = "Tomb of Tutankhamun"
@@ -2021,6 +2095,14 @@ quote = "The building was constructed by the architect Flaminio Ponzio, developi
 retrieved = 2026-11-29
 
 [[work]]
+work = "Dura-Europos church"
+work_id = "Q1473691"
+civilization = "Parthian Empire"
+civilization_id = "Q1986139"
+action = "remove"
+note = "Made by or under Roman Empire, not Parthian Empire: Dated 232/233 by inscription; built after the Roman occupation of 165."
+
+[[work]]
 work = "Dura-Europos synagogue"
 work_id = "Q1577089"
 civilization = "Parthian Empire"
@@ -2081,14 +2163,6 @@ claim = "made by"
 source = "https://en.wikipedia.org/wiki/Brandenburg_Gate"
 quote = "The current structure was built from 1788 to 1791 by orders of King Frederick William II of Prussia, based on designs by the royal architect Carl Gotthard Langhans."
 retrieved = 2026-11-29
-
-[[work]]
-work = "Königsberg"
-work_id = "Q4120832"
-civilization = "Prussia"
-civilization_id = "Q38872"
-action = "remove"
-note = "Made by or under Teutonic Order, not Prussia: Founded by the Teutonic Knights, long before Ducal Prussia (1525). Note the article is about a city, so whether a city counts as a made work is a separate question for the user."
 
 [[work]]
 work = "Dead Sea Scrolls"
@@ -2263,6 +2337,17 @@ quote = "She succeeded in convincing Claudius around 50 AD to elevate her birthp
 retrieved = 2026-11-29
 
 [[work]]
+work = "Dura-Europos church"
+work_id = "Q1473691"
+civilization = "Roman Empire"
+civilization_id = "Q2277"
+action = "set"
+claim = "made in the realm"
+source = "https://en.wikipedia.org/wiki/Dura-Europos_church"
+quote = "restrictions placed on the practice of Christianity by the Roman Empire who had control over Dura-Europos at the time of its construction"
+retrieved = 2026-11-29
+
+[[work]]
 work = "Dura-Europos synagogue"
 work_id = "Q1577089"
 civilization = "Roman Empire"
@@ -2400,6 +2485,14 @@ action = "remove"
 note = "Made by or under Kingdom of Essex, not Saxons: 7th-century foundation in Essex, within the Kingdom of Essex (527-825), not the continental Saxons. Page says only 'the Saxons', not the kingdom or its king, so 'made in the realm' rather than the suggested 'made by'. Most of the fabric is 12th-17th century, so the card is weak."
 
 [[work]]
+work = "Kalos Limen"
+work_id = "Q4210299"
+civilization = "Scythia"
+civilization_id = "Q131802"
+action = "remove"
+note = "A Greek colonial town (settlement) that belonged to Chersonesus by the end of the 4th century BC, only briefly captured by Scythians in the 2nd century BC; not a Scythian work."
+
+[[work]]
 work = "L'Origine du monde"
 work_id = "Q334138"
 civilization = "Second French Empire"
@@ -2517,6 +2610,25 @@ civilization = "Sultanate of Aceh"
 civilization_id = "Q1061057"
 action = "remove"
 note = "Made by or under Dutch East Indies, not Sultanate of Aceh: The present mosque is the Dutch 1879-1881 rebuild; the original Acehnese royal mosque burned in 1873."
+
+[[work]]
+work = "Eanna"
+work_id = "Q706970"
+civilization = "Sumerian City-States"
+civilization_id = "Q35355"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Eanna"
+quote = "Originally constructed during the Uruk period (c. 4000–3100 BCE), Eanna evolved into a major urban and administrative center."
+retrieved = 2026-11-29
+
+[[work]]
+work = "Jemdet Nasr"
+work_id = "Q342799"
+civilization = "Sumerian City-States"
+civilization_id = "Q35355"
+action = "remove"
+note = "Settlement mound naming a period, not a made work."
 
 [[work]]
 work = "Canggal inscription"
@@ -2792,6 +2904,14 @@ quote = "Commissioned by NASA and resulting from the advocacy of astronomer and 
 retrieved = 2026-11-29
 
 [[work]]
+work = "Mosaic of Dominus Julius, Carthage"
+work_id = "Q3324695"
+civilization = "Vandal Kingdom"
+civilization_id = "Q10416611"
+action = "remove"
+note = "Laid in the late fourth or early fifth century, before the Vandal conquest of 429; the page does not settle Roman or Western Roman."
+
+[[work]]
 work = "Hampi"
 work_id = "Q26732"
 civilization = "Vijayanagara Empire"
@@ -2900,6 +3020,12 @@ action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
+work = "Aegae (Macedonia)"
+work_id = "Q16963755"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
 work = "Agongointo-Zoungoudo Underground Town"
 work_id = "Q4693350"
 action = "unasked"
@@ -2930,6 +3056,12 @@ work_id = "Q2280882"
 action = "picture"
 image = ""
 note = "Coin of Euthydemus I, not the city. Only a coin and a physical map; nothing shows the city."
+
+[[work]]
+work = "Alexandria in the Caucasus"
+work_id = "Q2005166"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
 work = "Along the River During the Qingming Festival"
@@ -2985,6 +3117,18 @@ action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
+work = "Armazi"
+work_id = "Q1280770"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
+work = "Artaxata"
+work_id = "Q706215"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
 work = "Assur"
 work_id = "Q200200"
 action = "unasked"
@@ -3010,6 +3154,12 @@ work_id = "Q2584583"
 action = "picture"
 image = ""
 note = "Facade lettering names the drama theatre. The only other facade photo shows the same naming lettering."
+
+[[work]]
+work = "Balasagun"
+work_id = "Q1764282"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
 work = "Barabar Caves"
@@ -3071,8 +3221,20 @@ image = ""
 note = "Giant Wild Goose Pagoda (a separate work, also no. 207), not the city of Chang'an. Candidates are maps, drawings, objects, the separate pagoda work, or an unrecognisable trench."
 
 [[work]]
+work = "Chimgi-Tura"
+work_id = "Q1074347"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
 work = "Chogha Zanbil"
 work_id = "Q4523"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
+work = "Cirta"
+work_id = "Q1093156"
 action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
@@ -3111,6 +3273,18 @@ image = ""
 note = "Bronze chariot found at Daimabad in a museum, not the site. No candidates; the current image is a museum object."
 
 [[work]]
+work = "Der (Sumer)"
+work_id = "Q262432"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
+work = "Dur-Sharrukin"
+work_id = "Q253208"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
 work = "Dwelling in the Fuchun Mountains"
 work_id = "Q706846"
 action = "picture"
@@ -3132,6 +3306,12 @@ note = "A ruin, hard to place from the photo; reviewed by eye."
 [[work]]
 work = "Erebuni Fortress"
 work_id = "Q733610"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
+work = "Eshnunna"
+work_id = "Q375685"
 action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
@@ -3234,6 +3414,12 @@ action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
+work = "Hippo Regius"
+work_id = "Q858024"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
 work = "India Gate"
 work_id = "Q245347"
 action = "picture"
@@ -3253,6 +3439,12 @@ work_id = "Q501259"
 action = "picture"
 image = ""
 note = "Shows inscribed clay cones in a Basel paper museum, not the site of Isin. Candidates are unrelated tablets and objects; nothing shows the site."
+
+[[work]]
+work = "Istakhr"
+work_id = "Q862251"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
 work = "Jamrud Fort"
@@ -3288,6 +3480,12 @@ action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
+work = "Kar-Tukulti-Ninurta"
+work_id = "Q165841"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
 work = "Kish (Sumer)"
 work_id = "Q132272"
 action = "picture"
@@ -3312,6 +3510,12 @@ work_id = "Q682728"
 action = "picture"
 image = ""
 note = "Archaeological site plan of Koumbi Saleh. Only plans, a satellite view and poor excavation snapshots."
+
+[[work]]
+work = "Kydonia"
+work_id = "Q1481525"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
 work = "L'Anse aux Meadows"
@@ -3447,6 +3651,18 @@ action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
+work = "Napata"
+work_id = "Q743282"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
+work = "Nicaea"
+work_id = "Q739037"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
 work = "Nimrud"
 work_id = "Q237614"
 action = "unasked"
@@ -3465,8 +3681,20 @@ action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
+work = "Old Dongola"
+work_id = "Q433112"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
 work = "Old Summer Palace"
 work_id = "Q907894"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
+work = "Ordu-Baliq"
+work_id = "Q2475401"
 action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
@@ -3505,6 +3733,12 @@ note = "A ruin, hard to place from the photo; reviewed by eye."
 [[work]]
 work = "Pergamon"
 work_id = "Q18986"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
+work = "Phaistos"
+work_id = "Q249707"
 action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
@@ -3630,8 +3864,20 @@ action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
+work = "Seleucia"
+work_id = "Q1136681"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
 work = "Serapeum of Alexandria"
 work_id = "Q521646"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
+
+[[work]]
+work = "Seuthopolis"
+work_id = "Q1291235"
 action = "unasked"
 note = "A ruin, hard to place from the photo; reviewed by eye."
 
@@ -3647,6 +3893,12 @@ work_id = "Q232771"
 action = "picture"
 image = "Pagoda Forest9.JPG"
 note = "The gate's signboard reads the monastery's name in Chinese. The monastery's Pagoda Forest, distinctive and without signboards."
+
+[[work]]
+work = "Shechem"
+work_id = "Q7951237"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
 work = "Siegfried Line"
@@ -3796,6 +4048,12 @@ work_id = "Q720583"
 action = "picture"
 image = ""
 note = "A map labelled Tigranocerta, Armenia and the Parthian Empire. No candidates; the current image is a labelled map."
+
+[[work]]
+work = "Timgad"
+work_id = "Q459629"
+action = "unasked"
+note = "A ruin, hard to place from the photo; reviewed by eye."
 
 [[work]]
 work = "Tiryns"
