@@ -239,6 +239,14 @@ action = "remove"
 note = "Painted after the July Revolution of 1830 that toppled Charles X, so under the July Monarchy, which has no deck civilization."
 
 [[work]]
+work = "Mostert's Mill"
+work_id = "Q6916927"
+civilization = "British Cape Colony"
+civilization_id = "Q370736"
+action = "remove"
+note = "built about 1796, under the British occupation that began in 1795, which no deck civilization covers"
+
+[[work]]
 work = "Fort St. George"
 work_id = "Q1438739"
 civilization = "British Empire"
@@ -424,6 +432,14 @@ action = "remove"
 note = "A school founded by Plato c. 387 BC, not a made work."
 
 [[work]]
+work = "Bloomsbury Square"
+work_id = "Q885408"
+civilization = "Commonwealth of England"
+civilization_id = "Q330362"
+action = "remove"
+note = "Made by or under Kingdom of England, not Commonwealth of England: Early 1660s, after the 1660 Restoration, so Kingdom of England rather than the Commonwealth. None of the original 17th-century buildings survive, so the card is weak; consider dropping it."
+
+[[work]]
 work = "Great Synagogue of London"
 work_id = "Q1580187"
 civilization = "Commonwealth of England"
@@ -448,6 +464,17 @@ action = "remove"
 note = "a pub, not a made work of note"
 
 [[work]]
+work = "Fort Fisher"
+work_id = "Q256931"
+civilization = "Confederate States of America"
+civilization_id = "Q81931"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Fort_Fisher"
+quote = "Over time, more than a thousand individuals including Confederate soldiers and slaves, had toiled at the location."
+retrieved = 2026-11-29
+
+[[work]]
 work = "Wanderer Above the Sea of Fog"
 work_id = "Q311243"
 civilization = "Confederation of the Rhine"
@@ -464,12 +491,36 @@ action = "remove"
 note = "Made by or under Holy Roman Empire, not Crown of Castile: Commissioned in Antwerp c. 1494; reached El Escorial and the Prado only later. Duchy of Brabant article: 'The Duchy of Brabant was a state of the Holy Roman Empire'."
 
 [[work]]
+work = "B&W Hallerne"
+work_id = "Q14790402"
+civilization = "Danish overseas colonies"
+civilization_id = "Q302132"
+action = "remove"
+note = "Copenhagen shipyard halls of the 1960s; not in or of the Danish overseas colonies, and no deck civilization (Kingdom of Denmark ends 1397) fits."
+
+[[work]]
+work = "Gefion Fountain"
+work_id = "Q952817"
+civilization = "Danish overseas colonies"
+civilization_id = "Q302132"
+action = "remove"
+note = "a 1908 fountain in Copenhagen, in Denmark itself rather than its overseas colonies"
+
+[[work]]
 work = "National Gallery of Denmark"
 work_id = "Q671384"
 civilization = "Danish overseas colonies"
 civilization_id = "Q302132"
 action = "remove"
 note = "Built 1889-1896 in Copenhagen; a home-country work, not the colonies'. No deck civilization covers Denmark in 1889-1896 (Denmark-Norway ends 1814)."
+
+[[work]]
+work = "St. Ansgar's Cathedral"
+work_id = "Q1238512"
+civilization = "Danish overseas colonies"
+civilization_id = "Q302132"
+action = "remove"
+note = "a Copenhagen cathedral of 1840–1842, in Denmark itself rather than its overseas colonies"
 
 [[work]]
 work = "The Little Mermaid (statue)"
@@ -789,14 +840,6 @@ quote = "In 1906, the French colonial government arranged for a new mosque to be
 retrieved = 2026-11-29
 
 [[work]]
-work = "Pont d'Iéna"
-work_id = "Q540781"
-civilization = "French colonial empire"
-civilization_id = "Q179023"
-action = "remove"
-note = "Made by or under First French Empire, not French colonial empire: Paris bridge built 1808-1814 and 'fully financed by the State'; a home-country work, not a colonial one."
-
-[[work]]
 work = "Beau Street Hoard"
 work_id = "Q4877390"
 civilization = "Gallic Empire"
@@ -824,6 +867,17 @@ quote = "On 20 June 1895, Kaiser Wilhelm II officially opened the canal for tran
 retrieved = 2026-11-29
 
 [[work]]
+work = "Ghazni Minarets"
+work_id = "Q58333357"
+civilization = "Ghaznavid Empire"
+civilization_id = "Q249578"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Ghazni_Minarets"
+quote = "The minaret was commissioned by the Ghaznavid Sultan Mas'ud III and was built during his reign."
+retrieved = 2026-11-29
+
+[[work]]
 work = "Gonbad-e Qabus (tower)"
 work_id = "Q606763"
 civilization = "Ghaznavid Empire"
@@ -840,6 +894,17 @@ action = "set"
 claim = "made by"
 source = "https://en.wikipedia.org/wiki/Qutb_Minar"
 quote = "Construction of the tower began under Qutb ud-Din Aibak around 1199, following the establishment of Ghurid rule in Delhi."
+retrieved = 2026-11-29
+
+[[work]]
+work = "Manwŏltae"
+work_id = "Q5369516"
+civilization = "Goryeo"
+civilization_id = "Q28208"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Manw%C5%8Fltae"
+quote = "Manwŏltae ... was the main palace of the Goryeo Dynasty of Korea."
 retrieved = 2026-11-29
 
 [[work]]
@@ -908,6 +973,17 @@ action = "set"
 claim = "made in the realm"
 source = "https://en.wikipedia.org/wiki/Hochosterwitz_Castle"
 quote = "He fortified to deal with the threat of Turkish invasions of the region, building an armory and 14 gates between 1570 and 1586."
+retrieved = 2026-11-29
+
+[[work]]
+work = "Kasbah Mosque, Tunis"
+work_id = "Q3324927"
+civilization = "Hafsid Dynasty"
+civilization_id = "Q752662"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Kasbah_Mosque,_Tunis"
+quote = "It was built between 1230 and 1233 on the orders of the first Hafsid ruler, Abu Zakariya Yahya, to serve as the main Friday mosque of the Kasbah."
 retrieved = 2026-11-29
 
 [[work]]
@@ -1028,6 +1104,38 @@ quote = "The report concluded that Kalibangan was a major provincial capital of 
 retrieved = 2026-11-29
 
 [[work]]
+work = "Gate Theatre"
+work_id = "Q728893"
+civilization = "Irish Free State"
+civilization_id = "Q31747"
+action = "remove"
+note = "The building dates from 1784-86; only the theatre company was founded in 1928 (by Edwards and MacLiammoir), so it is not a work made by or under the Irish Free State."
+
+[[work]]
+work = "Hugh Lane Gallery"
+work_id = "Q496040"
+civilization = "Irish Free State"
+civilization_id = "Q31747"
+action = "remove"
+note = "founded in 1908, before the Irish Free State"
+
+[[work]]
+work = "Islandbridge"
+work_id = "Q6083631"
+civilization = "Irish Free State"
+civilization_id = "Q31747"
+action = "remove"
+note = "a minor 1922 bridge, not a work that represents the Irish Free State"
+
+[[work]]
+work = "O'Donoghue's Pub"
+work_id = "Q2005419"
+civilization = "Irish Free State"
+civilization_id = "Q31747"
+action = "remove"
+note = "a pub, not a made work of note"
+
+[[work]]
 work = "Seoul City Wall"
 work_id = "Q5472741"
 civilization = "Joseon"
@@ -1066,6 +1174,14 @@ action = "remove"
 note = "Made by or under Khanate of Bukhara, not Kazakh Khanate: The Khanate of Bukhara page says it was founded by the Shaybanid dynasty, whose cities included Tashkent."
 
 [[work]]
+work = "Qaffol Shoshi mausoleum"
+work_id = "Q1721026"
+civilization = "Kazakh Khanate"
+civilization_id = "Q1433867"
+action = "remove"
+note = "Made by or under Khanate of Bukhara, not Kazakh Khanate: Who ruled Tashkent: the Tashkent article says 'In the 16th century, Tashkent was ruled by the Shaybanid dynasty', and Khanate of Bukhara says it was 'founded by the Shaybanid dynasty' and that Muhammad Shaybani conquered Tashkent. Nothing places it under the Kazakh Khanate."
+
+[[work]]
 work = "Kukeldash Madrasah (Tashkent)"
 work_id = "Q493304"
 civilization = "Khanate of Bukhara"
@@ -1074,6 +1190,39 @@ action = "set"
 claim = "made by"
 source = "https://en.wikipedia.org/wiki/Kukeldash_Madrasah_(Tashkent)"
 quote = "It was built around 1570 by the Uzbek Shaybanid ruler Dervish Sultan."
+retrieved = 2026-11-29
+
+[[work]]
+work = "Qaffol Shoshi mausoleum"
+work_id = "Q1721026"
+civilization = "Khanate of Bukhara"
+civilization_id = "Q577668"
+action = "set"
+claim = "made in the realm"
+source = "https://en.wikipedia.org/wiki/Qaffol_Shoshi_mausoleum"
+quote = "In its current state, the mausoleum was constructed in 1542 by the royal architect of that time, Gulyam Husayn."
+retrieved = 2026-11-29
+
+[[work]]
+work = "Kaltaminor"
+work_id = "Q4294004"
+civilization = "Khanate of Khiva"
+civilization_id = "Q491106"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Kaltaminor"
+quote = "Kaltaminor was created by Muhammad Amin Bahadur Khan, the khan of the Khiva Khanate, as the largest and tallest minaret in the Muslim world."
+retrieved = 2026-11-29
+
+[[work]]
+work = "Palace of Khudáyár Khán"
+work_id = "Q7126242"
+civilization = "Khanate of Kokand"
+civilization_id = "Q696241"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Palace_of_Khud%C3%A1y%C3%A1r_Kh%C3%A1n"
+quote = "It was the last in a series of seven palaces, each grander than the last, and it was intended to project the power of the khan."
 retrieved = 2026-11-29
 
 [[work]]
@@ -1142,6 +1291,17 @@ action = "remove"
 note = "Made by or under New Kingdom of Egypt, not Kingdom of Egypt: 1922 is the discovery date, not the making. The page says it probably began as a non-royal tomb adapted for Tutankhamun."
 
 [[work]]
+work = "Bloomsbury Square"
+work_id = "Q885408"
+civilization = "Kingdom of England"
+civilization_id = "Q179876"
+action = "set"
+claim = "made in the realm"
+source = "https://en.wikipedia.org/wiki/Bloomsbury_Square"
+quote = "The square was developed for the 4th Earl of Southampton in the early 1660s and was initially known as Southampton Square. It was one of the earliest London squares."
+retrieved = 2026-11-29
+
+[[work]]
 work = "Malmesbury Abbey"
 work_id = "Q550064"
 civilization = "Kingdom of England"
@@ -1178,6 +1338,17 @@ civilization = "Kingdom of Essex"
 civilization_id = "Q110888"
 action = "remove"
 note = "Archaic Corinthian vase, no link to Essex; no Archaic Greek or Corinthian civilization in the table."
+
+[[work]]
+work = "St Mary's Church, Prittlewell"
+work_id = "Q17540695"
+civilization = "Kingdom of Essex"
+civilization_id = "Q110888"
+action = "set"
+claim = "made in the realm"
+source = "https://en.wikipedia.org/wiki/St_Mary%27s_Church,_Prittlewell"
+quote = "The church was founded in the 7th century as a chapel by the Saxons. From the 12th century until the 17th century it was extended and became the largest church in the county of Essex"
+retrieved = 2026-11-29
 
 [[work]]
 work = "Bourges Cathedral"
@@ -2221,6 +2392,14 @@ quote = "The citadel includes the remains of Adur Gushnasp, a Zoroastrian fire t
 retrieved = 2026-11-29
 
 [[work]]
+work = "St Mary's Church, Prittlewell"
+work_id = "Q17540695"
+civilization = "Saxons"
+civilization_id = "Q101985"
+action = "remove"
+note = "Made by or under Kingdom of Essex, not Saxons: 7th-century foundation in Essex, within the Kingdom of Essex (527-825), not the continental Saxons. Page says only 'the Saxons', not the kingdom or its king, so 'made in the realm' rather than the suggested 'made by'. Most of the fabric is 12th-17th century, so the card is weak."
+
+[[work]]
 work = "L'Origine du monde"
 work_id = "Q334138"
 civilization = "Second French Empire"
@@ -2229,6 +2408,17 @@ action = "set"
 claim = "made by"
 source = "https://en.wikipedia.org/wiki/L%27Origine_du_monde"
 quote = "is a picture painted in oil on canvas by the French painter Gustave Courbet in 1866."
+retrieved = 2026-11-29
+
+[[work]]
+work = "Jamrud Fort"
+work_id = "Q6148167"
+civilization = "Sikh Empire"
+civilization_id = "Q83572"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Jamrud_Fort"
+quote = "Jamrud...noted for its fort built with 10 feet (3 m) thick walls c. 1836 by the Sikh Hari Singh Nalwa, one of Ranjit Singh's generals"
 retrieved = 2026-11-29
 
 [[work]]
@@ -2302,6 +2492,17 @@ action = "remove"
 note = "A Boeotian city that only fought beside Sparta at Thermopylae; no deck civilization fits."
 
 [[work]]
+work = "Kedukan Bukit inscription"
+work_id = "Q6382635"
+civilization = "Srivijaya"
+civilization_id = "Q234197"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Kedukan_Bukit_inscription"
+quote = "Dapunta Hiyang berlepas dari Mināṅa membawa 20000 orang bala tentera ... Śrīvijaya jaya siddhayātra subhikṣa nityakāla!"
+retrieved = 2026-11-29
+
+[[work]]
 work = "Giant Wild Goose Pagoda"
 work_id = "Q1047061"
 civilization = "Sui Dynasty"
@@ -2353,6 +2554,17 @@ action = "set"
 claim = "made by"
 source = "https://en.wikipedia.org/wiki/Königsberg"
 quote = "Founded in 1255 on the site of the Old Prussian settlement Twangste by the Teutonic Knights during the Baltic Crusades, Königsberg (German for \"King's Mountain\") received its name in honour of King Ottokar II of Bohemia"
+retrieved = 2026-11-29
+
+[[work]]
+work = "Thonburi Palace"
+work_id = "Q3890749"
+civilization = "Thonburi Kingdom"
+civilization_id = "Q1115291"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Thonburi_Palace"
+quote = "He then established himself as king (later known as Taksin) and made Thonburi his new capital. He had a royal palace built within the old city walls"
 retrieved = 2026-11-29
 
 [[work]]
@@ -2457,6 +2669,17 @@ civilization = "Union of Soviet Socialist Republics"
 civilization_id = "Q15180"
 action = "remove"
 note = "A natural karst cave whose Paleolithic paintings are 14,500-36,400 years old; only discovered in 1959 under the USSR."
+
+[[work]]
+work = "Worker and Kolkhoz Woman"
+work_id = "Q627114"
+civilization = "Union of Soviet Socialist Republics"
+civilization_id = "Q15180"
+action = "set"
+claim = "made by"
+source = "https://en.wikipedia.org/wiki/Worker_and_Kolkhoz_Woman"
+quote = "The sculpture was originally created to crown the Soviet pavilion of the 1937 World's Fair."
+retrieved = 2026-11-29
 
 [[work]]
 work = "British Library"
@@ -2656,6 +2879,531 @@ civilization = "Yugoslavia"
 civilization_id = "Q36704"
 action = "remove"
 note = "A currency, not a single made work."
+
+[[work]]
+work = "Adulis"
+work_id = "Q378940"
+action = "picture"
+image = "Byzantine Basilica (8527948107).jpg"
+note = "Trade-route map of the Red Sea, not the site. Excavated basilica walls at Adulis, the site itself."
+
+[[work]]
+work = "Al-Hira"
+work_id = "Q310799"
+action = "picture"
+image = ""
+note = "Persian miniature by Bihzad of building the Khawarnaq, a later artwork. No candidates; the current image is a later Persian miniature."
+
+[[work]]
+work = "Alexandria Eschate"
+work_id = "Q2280882"
+action = "picture"
+image = ""
+note = "Coin of Euthydemus I, not the city. Only a coin and a physical map; nothing shows the city."
+
+[[work]]
+work = "Along the River During the Qingming Festival"
+work_id = "Q714802"
+action = "picture"
+image = "清明上河圖.png"
+note = "Full handscroll squeezed into a thin strip; nothing recognisable. Detail of the scroll's rainbow bridge, the painting itself at a readable scale."
+
+[[work]]
+work = "Amalienborg"
+work_id = "Q211053"
+action = "picture"
+image = "Amalienborg Palace (cropped).jpg"
+note = "Very wide, low panorama; palace buildings are tiny. Aerial view of the octagonal palace square, whole and clear."
+
+[[work]]
+work = "Ancient Linzi"
+work_id = "Q865988"
+action = "picture"
+image = "Sacrificial horsepit linzi 2010 06 06.jpg"
+note = "Photo of a scale model of the city, a reconstruction. In-situ sacrificial horse pit at Linzi, an actual remain of the city."
+
+[[work]]
+work = "Antioch"
+work_id = "Q200441"
+action = "picture"
+image = ""
+note = "Plan of the ancient city. Candidates are mosaics, coins, maps, a drawing or another site; nothing shows the city."
+
+[[work]]
+work = "Armavir (ancient city)"
+work_id = "Q13052201"
+action = "picture"
+image = "Armenian Ancient capital Armavir, Armenian godness Anahit's temple ruins - panoramio.jpg"
+note = "Bare grassy hill; nothing identifies the ancient city. Temple ruins on the Armavir hill, more than a bare hill though still modest."
+
+[[work]]
+work = "Athena Parthenos"
+work_id = "Q2070605"
+action = "picture"
+image = ""
+note = "Modern Nashville replica; the original statue is lost. Only ancient copies survive; the candidate is a Roman copy, not the statue."
+
+[[work]]
+work = "Athena Promachos"
+work_id = "Q755221"
+action = "picture"
+image = ""
+note = "Line drawing of a coin showing the Acropolis; coin legend names Athens. Lost statue; candidates are other Athena works, coins and a painting."
+
+[[work]]
+work = "Azerbaijan State Academic National Drama Theatre"
+work_id = "Q2584583"
+action = "picture"
+image = ""
+note = "Facade lettering names the drama theatre. The only other facade photo shows the same naming lettering."
+
+[[work]]
+work = "Barabar Caves"
+work_id = "Q1311736"
+action = "picture"
+image = "Lomas Rishi entrance.jpg"
+note = "Faded 1870 photo of a hillside; cave entrances barely visible. Lomas Rishi cave's carved entrance, the iconic view."
+
+[[work]]
+work = "Bilär"
+work_id = "Q2603563"
+action = "picture"
+image = ""
+note = "Thin panorama of a flat field; nothing recognisable. No candidates; the current panorama shows nothing recognisable."
+
+[[work]]
+work = "Birka"
+work_id = "Q208177"
+action = "picture"
+image = ""
+note = "Generic lakeside landscape; no visible remains of Birka. Candidates are maps, a modern cross, reconstructions or generic grass mounds."
+
+[[work]]
+work = "Carchemish"
+work_id = "Q283680"
+action = "picture"
+image = "T. E. Lawrence and L. Woolley at Carchemish (1913).jpg"
+note = "Museum relief from Carchemish, not the site itself. 1913 photo at the site with a relief in situ; drop if the excavators' faces are judged a giveaway."
+
+[[work]]
+work = "Chang'an"
+work_id = "Q6501000"
+action = "picture"
+image = ""
+note = "Giant Wild Goose Pagoda (a separate work, also no. 207), not the city of Chang'an. Candidates are maps, drawings, objects, the separate pagoda work, or an unrecognisable trench."
+
+[[work]]
+work = "Comitium"
+work_id = "Q1114895"
+action = "picture"
+image = ""
+note = "Plan of the Comitium area. Only plans; nothing photographable."
+
+[[work]]
+work = "Constantinople"
+work_id = "Q16869"
+action = "picture"
+image = "Column of Constantine.jpg"
+note = "Map of Byzantine Constantinople. Column of Constantine, a standing monument of the founding city, no text."
+
+[[work]]
+work = "Curia Hostilia"
+work_id = "Q1144512"
+action = "picture"
+image = ""
+note = "Roman Forum view; shows Curia Julia, Curia Hostilia does not survive. The building is lost; the only candidate is a plan."
+
+[[work]]
+work = "Daimabad"
+work_id = "Q5209403"
+action = "picture"
+image = ""
+note = "Bronze chariot found at Daimabad in a museum, not the site. No candidates; the current image is a museum object."
+
+[[work]]
+work = "Dwelling in the Fuchun Mountains"
+work_id = "Q706846"
+action = "picture"
+image = "Dwelling in the Fuchun Mountains (first half).JPG"
+note = "Full handscroll squeezed into a thin strip; nothing recognisable. A readable section of the scroll itself instead of a thin strip."
+
+[[work]]
+work = "Faras"
+work_id = "Q584387"
+action = "picture"
+image = ""
+note = "Map of Nubian kingdoms. Site is under Lake Nasser; candidates are maps, drawings and museum objects."
+
+[[work]]
+work = "Fort Fisher"
+work_id = "Q256931"
+action = "picture"
+image = "Fort Fisher Gun.jpg"
+note = "Beach of the recreation area; no fort visible. 1865 photograph of a gun emplacement in the fort's sand-bagged works."
+
+[[work]]
+work = "Fustat"
+work_id = "Q839456"
+action = "picture"
+image = "CairoFustatLandscape.jpg"
+note = "19th-century engraving of Old Cairo, not the Fustat site. Ruins of the Fustat site with Cairo behind."
+
+[[work]]
+work = "Ghumdan Palace"
+work_id = "Q1521987"
+action = "picture"
+image = ""
+note = "General view of Old Sanaa; the palace no longer exists. The palace no longer exists; candidates are other buildings."
+
+[[work]]
+work = "Great Mosque of al-Nuri, Mosul"
+work_id = "Q5599605"
+action = "picture"
+image = "Hadba-16207v.jpg"
+note = "Post-2017 ruin of a dome; the famous leaning minaret is absent, hard to recognise. Historic photo of the mosque with its leaning al-Hadba minaret, whole and recognisable."
+
+[[work]]
+work = "Hampi"
+work_id = "Q26732"
+action = "picture"
+image = "Wide angle of Galigopuram of Virupaksha Temple, Hampi (04) (cropped).jpg"
+note = "Granite boulders of Matanga Hill; Hampi's monuments barely visible. Wide view of the Virupaksha temple and gopuram among Hampi's ruins."
+
+[[work]]
+work = "Hanging Gardens of Babylon"
+work_id = "Q41931"
+action = "picture"
+image = ""
+note = "Engraved fanciful reconstruction of the gardens. Lost work known only from later artwork and reliefs."
+
+[[work]]
+work = "Hassan II Mosque"
+work_id = "Q41346"
+action = "picture"
+image = "Casablanca panorama.jpg"
+note = "Backlit sunset silhouette; the mosque is only a dark minaret outline. Daylight view with the minaret and mosque on the shore, clearer than the silhouette."
+
+[[work]]
+work = "India Gate"
+work_id = "Q245347"
+action = "picture"
+image = "Defense.gov photo essay 120606-D-BW835-022.jpg"
+note = "The word INDIA is carved legibly across the top of the arch. Gate seen from an angle where the INDIA inscription is not legible; worth a check at full size."
+
+[[work]]
+work = "Indira Gandhi International Airport"
+work_id = "Q821275"
+action = "picture"
+image = "Delhi Airport in July, 2018 10.jpg"
+note = "Terminal sign reads 'TERMINAL 3' with the same in Devanagari, pointing to India. Terminal 3 hall with its mudra-hands sculpture and no legible signage."
+
+[[work]]
+work = "Isin"
+work_id = "Q501259"
+action = "picture"
+image = ""
+note = "Shows inscribed clay cones in a Basel paper museum, not the site of Isin. Candidates are unrelated tablets and objects; nothing shows the site."
+
+[[work]]
+work = "Jamrud Fort"
+work_id = "Q6148167"
+action = "picture"
+image = "The Second Afghan War 1878-1880 Q69819.jpg"
+note = "Signboards with script are mounted on the fort's facade and in the foreground. 1878-80 photo of the fort on its hill without signboards; the 1910 postcard is captioned."
+
+[[work]]
+work = "Jubilee Hall, Hyderabad"
+work_id = "Q11310420"
+action = "picture"
+image = ""
+note = "Sign over the entrance reads 'JUBILEE HALL'. One candidate has a signboard over the entrance, the other shows the hall too far away."
+
+[[work]]
+work = "Kalibangan"
+work_id = "Q1722226"
+action = "picture"
+image = "Kalibanga.jpg"
+note = "A bare scrubby mound with nothing that identifies Kalibangan. Close view of the excavated mud-brick walls; the other site photos carry printed captions."
+
+[[work]]
+work = "Kish (Sumer)"
+work_id = "Q132272"
+action = "picture"
+image = "An ancient mound at the city of Kish, Mesopotamia, Babel Governorate, Iraq.jpg"
+note = "Map of Kassite Babylonia, not the site of Kish. Photo of the ancient mounds at Kish, the site itself rather than a map; weak but genuine."
+
+[[work]]
+work = "Koumbi Saleh"
+work_id = "Q682728"
+action = "picture"
+image = ""
+note = "Archaeological site plan of Koumbi Saleh. Only plans, a satellite view and poor excavation snapshots."
+
+[[work]]
+work = "Lal Bagh"
+work_id = "Q200711"
+action = "picture"
+image = "Glasshouse and fountain at lalbagh.jpg"
+note = "Gate arch reads 'LALBAGH BOTANICAL GARDEN' in English and Kannada. The garden's glasshouse and fountain, its landmark, with no sign."
+
+[[work]]
+work = "Larsa"
+work_id = "Q244746"
+action = "picture"
+image = ""
+note = "Map of Hammurabi's Babylonia, not the site of Larsa. Candidates are museum objects; nothing shows the site."
+
+[[work]]
+work = "Leopold Museum"
+work_id = "Q59435"
+action = "picture"
+image = ""
+note = "Facade lettering reads 'LEOPOLD MUSEUM'. Candidates are paintings in the collection, not the building."
+
+[[work]]
+work = "Lighthouse of Alexandria"
+work_id = "Q43244"
+action = "picture"
+image = ""
+note = "Thiersch's reconstruction drawing; the lighthouse no longer exists. Lost work known only from drawings, coins and mosaics."
+
+[[work]]
+work = "Linji Temple"
+work_id = "Q1826763"
+action = "picture"
+image = "Chengling pagoda.JPG"
+note = "Close interior view of an altar under a Chinese plaque; nothing identifies Linji Temple itself. Chengling pagoda, the temple's landmark, whole and clear."
+
+[[work]]
+work = "Mausoleum of Qin Shi Huang"
+work_id = "Q910180"
+action = "picture"
+image = ""
+note = "A plaza and tree line; the tomb mound is barely discernible in the distance. The replacement shows a forested hill with an inscribed stele, which does not identify the work."
+
+[[work]]
+work = "Merv"
+work_id = "Q193325"
+action = "picture"
+image = "Turkmenistan Merv city.jpg"
+note = "Distant low line of eroded walls across scrubland; hard to recognise as Merv. The Great Kyz Kala's corrugated walls, the iconic Merv ruin."
+
+[[work]]
+work = "Palace of Zarzuela"
+work_id = "Q604921"
+action = "picture"
+image = ""
+note = "A 17th-century painting of the original palace, not the building itself. The only candidate shows heads of state posing at a door."
+
+[[work]]
+work = "Pataliputra"
+work_id = "Q389755"
+action = "picture"
+image = "Mauryan Hall pillar.jpg"
+note = "Plan of Pataliputra's palisade compared with modern Patna, with place labels. Mauryan hall pillar lying in situ at Kumrahar, the excavated city."
+
+[[work]]
+work = "Pons Sublicius"
+work_id = "Q1466700"
+action = "picture"
+image = ""
+note = "Book illustration reconstructing the lost wooden bridge. Lost wooden bridge known only from drawings."
+
+[[work]]
+work = "Porta Collina"
+work_id = "Q2104863"
+action = "picture"
+image = ""
+note = "Old engraving captioned 'PORTA COLLINA' below the image. Lost gate; only the captioned engraving and a labelled map."
+
+[[work]]
+work = "Qashliq"
+work_id = "Q1815305"
+action = "picture"
+image = ""
+note = "A modern brick marker stele with a plaque, not the remains of Isker. Only a marker stele and an old map."
+
+[[work]]
+work = "Quán Sứ Pagoda"
+work_id = "Q7273080"
+action = "picture"
+image = "Lentrée de la pagode des Ambassadeurs (Hanoi) (4359941764).jpg"
+note = "Gate signs read 'Hội Phật giáo Việt Nam', naming Vietnam. Main hall steps and courtyard; boards are in Han characters, not Vietnamese script."
+
+[[work]]
+work = "Ringstrasse"
+work_id = "Q46232"
+action = "picture"
+image = "Schottenring Wien 1875.jpg"
+note = "A generic tree-lined street with no identifiable Ringstrasse landmark. 1875 photograph of the boulevard itself at the Schottenring."
+
+[[work]]
+work = "Round Church, Preslav"
+work_id = "Q7371012"
+action = "picture"
+image = "Preslav Golden Church Klearchos 3.jpg"
+note = "A scale model of the church in a museum, not the ruins themselves. Ruins of the Round (Golden) Church with its re-erected colonnade."
+
+[[work]]
+work = "Sanctuary of Bom Jesus de Matosinhos"
+work_id = "Q1595417"
+action = "picture"
+image = "Congonhas santuario matosinhos.jpg"
+note = "The sanctuary is a tiny distant building behind rooftops. Clear frontal view of the church and its prophet statues."
+
+[[work]]
+work = "Shaolin Monastery"
+work_id = "Q232771"
+action = "picture"
+image = "Pagoda Forest9.JPG"
+note = "The gate's signboard reads the monastery's name in Chinese. The monastery's Pagoda Forest, distinctive and without signboards."
+
+[[work]]
+work = "Sighnaq"
+work_id = "Q3826507"
+action = "picture"
+image = ""
+note = "A tiny painted reconstruction with a caption naming the town in Kazakh. No candidates; the current image is a captioned painted reconstruction."
+
+[[work]]
+work = "Sippar"
+work_id = "Q619707"
+action = "picture"
+image = ""
+note = "A map of Babylonia labelled with Sippar and the title Babylonia. Candidates are museum objects; nothing shows the site."
+
+[[work]]
+work = "Susa"
+work_id = "Q180773"
+action = "picture"
+image = ""
+note = "A barren plain with only a distant castle; the ancient city is not recognisable. Candidates are objects, a reconstruction drawing or people in front of the plain."
+
+[[work]]
+work = "Teišebaini"
+work_id = "Q1195993"
+action = "picture"
+image = "Karmir Blur Town.JPG"
+note = "A grassy hill with no visible remains of the fortress. Excavated stone foundations of the Karmir Blur town."
+
+[[work]]
+work = "Temple in Jerusalem"
+work_id = "Q3906600"
+action = "picture"
+image = ""
+note = "A photo of the Holyland scale model, a reconstruction. Destroyed temple known only from models and drawings."
+
+[[work]]
+work = "Temple of Jupiter Optimus Maximus"
+work_id = "Q586468"
+action = "picture"
+image = ""
+note = "A museum scale model, a reconstruction. Only bare foundation blocks, a model, a coin and plans."
+
+[[work]]
+work = "Temple of Vesta"
+work_id = "Q753791"
+action = "picture"
+image = "Temple of Vesta (Rome).jpg"
+note = "A 3D computer reconstruction rather than the temple. Photo of the surviving temple's columns in the Forum."
+
+[[work]]
+work = "Templo Mayor"
+work_id = "Q774021"
+action = "picture"
+image = "GranPyramideDeTenochtitlan.JPG"
+note = "A cluttered city view where the excavated temple is hard to make out under a roof. Excavated stairways of the great pyramid."
+
+[[work]]
+work = "Theatre of Pompey"
+work_id = "Q944814"
+action = "picture"
+image = ""
+note = "A 3D computer reconstruction of the theatre. Only drawings, plans and reconstructions."
+
+[[work]]
+work = "Tiananmen Square"
+work_id = "Q164055"
+action = "picture"
+image = "200401-beijing-tianan-square-overview.jpg"
+note = "The slogans on Tiananmen gate read 'Long live the People's Republic of China' in Chinese. Panoramic overview of the square without the gate's slogans; somewhat wide."
+
+[[work]]
+work = "Tigranocerta"
+work_id = "Q720583"
+action = "picture"
+image = ""
+note = "A map labelled Tigranocerta, Armenia and the Parthian Empire. No candidates; the current image is a labelled map."
+
+[[work]]
+work = "Topkapı Palace"
+work_id = "Q170495"
+action = "picture"
+image = "20180115 Topkapi 8175 (25290480587).jpg"
+note = "The palace is a thin, tiny strip on a distant skyline. Gate of Felicity, a whole clear view of a palace building."
+
+[[work]]
+work = "Ueno Park"
+work_id = "Q746216"
+action = "picture"
+image = "Five-storied Pagoda - Kan'ei-ji.jpg"
+note = "A crowd under cherry trees; nothing identifies the park. Kan'ei-ji five-storied pagoda, a landmark in the park."
+
+[[work]]
+work = "Umma"
+work_id = "Q740952"
+action = "picture"
+image = "Aerial view of Umma, following pillage after the US invasion 1.jpg"
+note = "A cuneiform tablet, not the city of Umma. Aerial view of the excavated (and looted) city."
+
+[[work]]
+work = "Veii"
+work_id = "Q677935"
+action = "picture"
+image = "Tempio di veio.JPG"
+note = "A modern neoclassical colonnade with an Italian flag, not the Etruscan city of Veii. Portonaccio temple ruins at Veii."
+
+[[work]]
+work = "Via Egnatia"
+work_id = "Q273783"
+action = "picture"
+image = "Kavala egnatia 2.JPG"
+note = "A route map of the road. A stretch of the original paved road near Kavala, no sign."
+
+[[work]]
+work = "Via Flaminia"
+work_id = "Q374149"
+action = "picture"
+image = "Carsulae-San-Damiano.jpg"
+note = "An old map with the route drawn on it. The Roman road running through the arch at Carsulae."
+
+[[work]]
+work = "Walls of Trabzon"
+work_id = "Q6011652"
+action = "picture"
+image = "Trabzon,citadel1.jpg"
+note = "A labelled plan of the fortifications of Trebizond. The citadel walls of Trabzon, whole and clear."
+
+[[work]]
+work = "White Horse Temple"
+work_id = "Q1264618"
+action = "picture"
+image = ""
+note = "The gate's signboard reads White Horse Temple in Chinese. Every candidate shows the temple's name, 白馬寺, on its incense burner or gate."
+
+[[work]]
+work = "Xi'an Stele"
+work_id = "Q1554020"
+action = "picture"
+image = "Frits-Holm-Chinas-Foremost-Monument-the-Chingchiaopei.png"
+note = "An old print captioned 'The Nestorian Monument at Siganfu' in English. Old photo of the stele standing in a field, header too small to read and no caption."
+
+[[work]]
+work = "Zafar, Yemen"
+work_id = "Q140131"
+action = "picture"
+image = ""
+note = "A site map titled 'Zafar: Capital of Himyar'. Candidates are drawings, objects and an unrelated building."
 
 [[work]]
 work = "Citadel of the Hồ Dynasty"
