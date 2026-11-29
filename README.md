@@ -403,7 +403,7 @@ completed in it, as one of two claims:
 - **Made by:** Wikidata or the infobox names the civilization or one of its figures as the maker, the figure alive
   while the work was made, or Wikidata gives the civilization as its culture (Versailles by Louis XIV, Angkor Wat)
 - **Made in the realm:** the work stands within the civilization's drawn borders that year, or near a capital when no
-  borders are drawn, and no other deck civilization of the time made it (the Taj Mahal, Notre-Dame); a painting with
+  borders are drawn and the map shows no other state there, and no other deck civilization of the time made it (the Taj Mahal, Notre-Dame); a painting with
   no place of its own counts where the capital of its country of origin stood, and a site that was one of the
   civilization's capitals counts when it is undated, or older than the civilization and important (Vital Articles level
   4, the 100 Objects, or a list with 50 language editions), and is its pick only when it has nothing else unless it is

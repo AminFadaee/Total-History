@@ -304,6 +304,15 @@ class Borders:
             self._points[spot] = gpd.GeoSeries([Point(spot)], crs=4326).to_crs(EQUAL_AREA)[0]
         return drawn.distance(self._points[spot]).min() / 1000
 
+    def drawn_elsewhere(self, civilization: Civilization, spot: tuple[float, float], year: int) -> bool:
+        """Whether Cliopatria draws the spot inside a polity in the year that is not the civilization or one of its
+        parts: Britain in 1961 for the British Empire, which has no borders of its own then."""
+        frame = self.cliopatria.frame
+        point = Point(spot)
+        rows = frame.iloc[frame.sindex.query(point, predicate="intersects")]
+        rows = rows[(rows.FromYear <= year) & (rows.ToYear >= year)]
+        return bool(len(rows) and not rows.Name.isin([civilization.name, *civilization.parts]).all())
+
     def shape(self, civilization: Civilization, year: int):
         if (civilization.id, year) not in self._unions:
             drawn = self._drawn(civilization.id, year)
@@ -354,14 +363,15 @@ class WorkCollector:
       figure alive while it was made, or Wikidata's culture or its whole; a figure counts only when the work lies within
       25 km of the civilization's borders, and a culture alone needs a date or a second source when the work is undated;
     - made in its realm, when the work lies within 5 km of its drawn borders that year or within 25 km of a capital
-      while no borders are drawn, unless another deck civilization that existed then made it; a portable work is placed
+      while no borders are drawn and Cliopatria draws no other polity there, unless another deck civilization that
+      existed then made it; a portable work is placed
       where it was made or found, and one with no place by the capital of the country Wikidata gives as its origin;
     - or on two kinds of weaker evidence, or the two articles linking each other.
 
     When two civilizations keep a work, one whose claim rests on a capital alone gives way to one whose drawn borders
     hold it, and a claim made in the realm of a state whose borders hold 90% of a smaller claimant's gives way to that
     state. The rest stay as disputes of all their claimants. Reviewed overrides then set or remove a civilization's
-    claim, each set one citing and quoting its source, and the rules above never drop a set one.
+    claim, each set one citing and quoting its source.
 
     Each civilization's kept works are ranked by language editions, a part and the site holding it counting once, as
     the more famous of the two. It picks up to 8 for Essential, 3 for Core and 1 for Extended, each with 15 language
@@ -397,8 +407,8 @@ class WorkCollector:
             raise ValueError(f"Work overrides name items Wikidata does not have: {'; '.join(missing)}")
         borders = Borders(Cliopatria.load(self.http), civilizations)
         claims = self._judge(civilizations, works, famous, figures, borders)
-        self._override(claims, works, by_id, overrides)
         self._resolve(claims, borders)
+        self._override(claims, works, by_id, overrides)
         picks = {civilization.id: self._pick([claim for claim in claims[civilization.id] if claim.kept])
                  for civilization in civilizations}
         chosen = sorted({work.id for ranked in picks.values() for work in ranked})
@@ -658,6 +668,8 @@ class WorkCollector:
             found.append(f"place:within borders in {year}")
         near = [name for name, location in civilization.capitals
                 if location and distance_km(work.location, location) <= CAPITAL_RADIUS_KM]
+        if near and away is None and borders.drawn_elsewhere(civilization, work.location, year):
+            near = []
         if near:
             found.append(f"place:near capital {near[0]}")
         return found, None
@@ -805,12 +817,12 @@ class WorkCollector:
             bordered = [claim for claim in owners if claim.within_borders]
             losers = set()
             for claim in owners:
-                if claim.kind != MADE_BY and bordered and not claim.within_borders and not claim.overridden:
+                if claim.kind != MADE_BY and bordered and not claim.within_borders:
                     claim.verdict = f"dropped: capital only, within {bordered[0].civilization.name}"
                     losers.add(claim.civilization.id)
             for wide in owners:
                 outer = shapes[wide.civilization.id]
-                if wide.civilization.id in losers or wide.kind == MADE_BY or wide.overridden or outer is None:
+                if wide.civilization.id in losers or wide.kind == MADE_BY or outer is None:
                     continue
                 for narrow in owners:
                     inner = shapes[narrow.civilization.id]
