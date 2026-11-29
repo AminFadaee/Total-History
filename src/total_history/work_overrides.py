@@ -5,7 +5,8 @@ from dataclasses import dataclass
 
 from total_history.overrides import cites
 
-ACTIONS = ("set", "remove", "picture")
+ACTIONS = ("set", "remove", "picture", "unasked")
+PICTURE_ACTIONS = ("picture", "unasked")
 CLAIMS = ("made by", "made in the realm")
 
 
@@ -26,7 +27,7 @@ class WorkOverride:
 
     @property
     def who(self) -> str:
-        return f"{self.civilization or 'picture'}, {self.work}"
+        return f"{self.civilization or self.action}, {self.work}"
 
 
 def load_work_overrides(path: pathlib.Path) -> list[WorkOverride]:
@@ -37,7 +38,7 @@ def load_work_overrides(path: pathlib.Path) -> list[WorkOverride]:
         who = override.who
         if override.action not in ACTIONS:
             raise ValueError(f"{who}: a work override sets or removes a civilization's claim, or changes the picture")
-        if override.action == "picture":
+        if override.action in PICTURE_ACTIONS:
             if override.civilization_id or not override.note.strip():
                 raise ValueError(f"{who}: a picture override names no civilization and gives its reason in the note")
         elif not override.civilization_id:

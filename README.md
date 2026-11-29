@@ -172,7 +172,7 @@ two sides' civilizations are painted, each side in its own colour and named in w
 
 | Card | Question | Answer | Made only when |
 |---|---|---|---|
-| Picture | a photo of the work: which civilization | Mughal Empire | it has a picture on Wikidata |
+| Picture | a photo of the work: what is this | Taj Mahal, with its civilization and dates | it has a picture on Wikidata, and the picture was not reviewed as a ruin too hard to place from the photo (it then shows on the back of the other cards only) |
 | Which civilization | Which civilization: Parthenon | Classical Athens | always |
 | When | When: Persepolis, with its civilization as a hint | 6th century BC | the sources date it, and its civilizations are not centuries apart (the Great Wall's Qin and Ming builders) |
 | Maker | Commissioned by: Palace of Versailles | Louis XIV of France | Wikidata names one of the deck's figures as its commissioner, creator, architect, designer or builder |
@@ -233,8 +233,8 @@ New cards come a tier at a time, Essential first, then Core, then Extended, and 
 civilizations by when they began, each followed by the tier's people filed first under it, by birth, then by its
 conflicts of the tier, by date, then the works it picked; someone or something whose civilization is in another tier, or has no card, comes where
 its own years begin. The Essential tier is about 600 cards, a month at twenty new cards a day; the conflicts add about
-800 cards in all, with the 100 Rise and 200 Fall cards, and the works about 2,000: a name card for each of the
-701, a picture card for about 650, about 600 When cards and 80 Maker cards.
+800 cards in all, with the 100 Rise and 200 Fall cards, and the works about 1,950: a name card for each of the
+701, a picture card for about 550, about 600 When cards and 80 Maker cards.
 
 To study one kind of question, make a filtered deck from a search such as `card:Capital`,
 `tag:TH::Category::Figures` or `tag:TH::Tier::Essential`. To skip a kind, find it in the browser and suspend the
@@ -538,7 +538,8 @@ the rules still get wrong. Each entry was checked against the live page it cites
 its id, and an action: `set` gives the civilization a `made by` or `made in the realm` claim on the work, citing and
 quoting its source with the date it was read, and the rules never drop it; `remove` takes a claim away with its reason
 in `note`; `picture` replaces the work's photo with another Wikimedia Commons file named in `image`, or drops it when
-`image` is empty, for a photo that shows something else, a map, or text naming the answer, with its reason in `note`.
+`image` is empty, for a photo that shows something else, a map, or text naming the answer, with its reason in `note`;
+`unasked` keeps the photo but makes no Picture card of it, for ruins too hard to place from the photo.
 An entry never sets a date or a place, so a work the sources leave undated stays undated, and the cards that would ask
 for it are not made.
 

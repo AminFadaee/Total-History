@@ -381,7 +381,8 @@ class WorkCollector:
     When two civilizations keep a work, one whose claim rests on a capital alone gives way to one whose drawn borders
     hold it, and a claim made in the realm of a state whose borders hold 90% of a smaller claimant's gives way to that
     state. The rest stay as disputes of all their claimants. Reviewed overrides then set or remove a civilization's
-    claim, each set one citing and quoting its source, or replace or drop a picture that does not show the work.
+    claim, each set one citing and quoting its source, replace or drop a picture that does not show the work, or keep a
+    picture that is hard to place, a ruin, off the front of a card.
 
     Each civilization's kept works are ranked by language editions, a part and the site holding it counting once, as
     the more famous of the two. It picks up to 8 for Essential, 3 for Core and 1 for Extended, each with 15 language
@@ -418,8 +419,9 @@ class WorkCollector:
         borders = Borders(Cliopatria.load(self.http), civilizations)
         claims = self._judge(civilizations, works, famous, figures, borders)
         self._resolve(claims, borders)
-        self._override(claims, works, by_id, [override for override in overrides if override.action != "picture"])
+        self._override(claims, works, by_id, [override for override in overrides if override.civilization_id])
         pictures = self._pictures(works, [override for override in overrides if override.action == "picture"])
+        unasked = {override.work_id for override in overrides if override.action == "unasked"}
         picks = {civilization.id: self._pick([claim for claim in claims[civilization.id] if claim.kept])
                  for civilization in civilizations}
         chosen = sorted({work.id for ranked in picks.values() for work in ranked})
@@ -430,7 +432,10 @@ class WorkCollector:
             for claim in claims[civilization.id]:
                 if claim.kept:
                     kept[claim.work.id].append(claim)
-        return [self._document(works[qid], kept[qid], picks, ancestors, pictures) for qid in chosen]
+        if stale := [override.who for override in overrides if override.action == "unasked" and override.work_id not in chosen]:
+            raise ValueError(f"Work overrides for works no civilization picks: {'; '.join(stale)}")
+        return [{**self._document(works[qid], kept[qid], picks, ancestors, pictures), "picture_asked": qid not in unasked}
+                for qid in chosen]
 
     def _civilizations(self, documents: list[dict]) -> list[Civilization]:
         pages = self.wikipedia.resolve([document["wikipedia"] for document in documents])

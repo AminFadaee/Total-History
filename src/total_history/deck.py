@@ -297,10 +297,10 @@ WORK_INFO = info(("How", "How"), ("Makers", "Makers"))
 WORK_THUMBNAIL = conditional("Picture", WORK_PICTURE_LINKED)
 
 WORK_TEMPLATES = (
-    Template("Picture", ("Picture",),
-             face(UNKNOWN_ENTITY, "Which civilization", WORK_PICTURE),
-             face(entity(WORK_TITLE, answered=True), "Which civilization", value("{{Civilization}}", answered=True))
-             + WORK_PICTURE_LINKED + WORK_INFO),
+    Template("Picture", ("Picture", "AskPicture"),
+             face(UNKNOWN_ENTITY, "What is this", WORK_PICTURE),
+             face(entity(WORK_TITLE, answered=True), "What is this", WORK_PICTURE_LINKED)
+             + info(("Civilization", "Civilization"), ("How", "How"), ("Makers", "Makers"))),
     Template("Which civilization", ("Civilization",),
              face(entity("{{Name}}"), "Which civilization", UNKNOWN_VALUE),
              face(entity(WORK_TITLE), "Which civilization", value("{{Civilization}}", answered=True)) + WORK_INFO
@@ -314,7 +314,7 @@ WORK_TEMPLATES = (
 )
 
 WORK_FIELDS = ("Id", "Name", "Years", "AskYears", "Civilization", "How", "Makers", "Picture", "PictureLink", "MakerRole",
-               "Maker")
+               "Maker", "AskPicture")
 
 CSS = """
 .card {
@@ -887,6 +887,7 @@ class DeckBuilder:
                            if document["image"] else "",
             "MakerRole": escaped(role),
             "Maker": escaped(maker),
+            "AskPicture": "yes" if document.get("picture_asked", True) else "",
         }
         self._add(self.work_model, WORK_FIELDS, WORK_TEMPLATES, values, work_tags(document, tier, civilizations),
                   work_guid(document["id"]), position)

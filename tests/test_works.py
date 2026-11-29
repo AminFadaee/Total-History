@@ -176,3 +176,13 @@ def test_a_picture_override_replaces_or_drops_the_picture_and_fails_when_stale(t
     with pytest.raises(ValueError, match="no longer change"):
         WorkCollector._pictures({"Q1": built}, [WorkOverride(work="Adulis", work_id="Q1", action="picture",
                                                              image="Map.png", note="Same picture.")])
+
+
+def test_an_unasked_override_keeps_the_picture_off_the_front(tmp_path):
+    from total_history.work_overrides import load_work_overrides
+    path = tmp_path / "work_overrides.toml"
+    path.write_text('[[work]]\nwork = "Nimrud"\nwork_id = "Q1"\naction = "unasked"\n')
+    with pytest.raises(ValueError, match="reason"):
+        load_work_overrides(path)
+    path.write_text('[[work]]\nwork = "Nimrud"\nwork_id = "Q1"\naction = "unasked"\nnote = "A ruin."\n')
+    assert load_work_overrides(path)[0].action == "unasked"
