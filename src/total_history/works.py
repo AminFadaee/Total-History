@@ -304,6 +304,16 @@ class Borders:
             self._points[spot] = gpd.GeoSeries([Point(spot)], crs=4326).to_crs(EQUAL_AREA)[0]
         return drawn.distance(self._points[spot]).min() / 1000
 
+    def ever_near(self, civilization: Civilization, spot: tuple[float, float]) -> bool:
+        """Whether the civilization's borders, in any year they are drawn, come within 25 km of the spot; an overseas
+        empire's home capital lies outside them."""
+        rows, projected = self._frame(civilization.id)
+        if not len(rows):
+            return True
+        if spot not in self._points:
+            self._points[spot] = gpd.GeoSeries([Point(spot)], crs=4326).to_crs(EQUAL_AREA)[0]
+        return projected.distance(self._points[spot]).min() / 1000 <= CAPITAL_RADIUS_KM
+
     def drawn_elsewhere(self, civilization: Civilization, spot: tuple[float, float], year: int) -> bool:
         """Whether Cliopatria draws the spot inside a polity in the year that is not the civilization or one of its
         parts: Britain in 1961 for the British Empire, which has no borders of its own then."""
@@ -363,15 +373,15 @@ class WorkCollector:
       figure alive while it was made, or Wikidata's culture or its whole; a figure counts only when the work lies within
       25 km of the civilization's borders, and a culture alone needs a date or a second source when the work is undated;
     - made in its realm, when the work lies within 5 km of its drawn borders that year or within 25 km of a capital
-      while no borders are drawn and Cliopatria draws no other polity there, unless another deck civilization that
-      existed then made it; a portable work is placed
+      while no borders are drawn and Cliopatria draws no other polity there, a capital its borders ever reach,
+      unless another deck civilization that existed then made it; a portable work is placed
       where it was made or found, and one with no place by the capital of the country Wikidata gives as its origin;
     - or on two kinds of weaker evidence, or the two articles linking each other.
 
     When two civilizations keep a work, one whose claim rests on a capital alone gives way to one whose drawn borders
     hold it, and a claim made in the realm of a state whose borders hold 90% of a smaller claimant's gives way to that
     state. The rest stay as disputes of all their claimants. Reviewed overrides then set or remove a civilization's
-    claim, each set one citing and quoting its source.
+    claim, each set one citing and quoting its source, or replace or drop a picture that does not show the work.
 
     Each civilization's kept works are ranked by language editions, a part and the site holding it counting once, as
     the more famous of the two. It picks up to 8 for Essential, 3 for Core and 1 for Extended, each with 15 language
@@ -395,7 +405,7 @@ class WorkCollector:
                 overrides: list[WorkOverride] = ()) -> list[dict]:
         civilizations = self._civilizations(documents)
         by_id = {civilization.id: civilization for civilization in civilizations}
-        if unknown := [override.who for override in overrides if override.civilization_id not in by_id]:
+        if unknown := [override.who for override in overrides if override.civilization_id and override.civilization_id not in by_id]:
             raise ValueError(f"Work overrides name civilizations not in the deck: {'; '.join(unknown)}")
         figures = Figures(figure_documents, civilizations)
         self._search(civilizations, figures)
@@ -408,7 +418,8 @@ class WorkCollector:
         borders = Borders(Cliopatria.load(self.http), civilizations)
         claims = self._judge(civilizations, works, famous, figures, borders)
         self._resolve(claims, borders)
-        self._override(claims, works, by_id, overrides)
+        self._override(claims, works, by_id, [override for override in overrides if override.action != "picture"])
+        pictures = self._pictures(works, [override for override in overrides if override.action == "picture"])
         picks = {civilization.id: self._pick([claim for claim in claims[civilization.id] if claim.kept])
                  for civilization in civilizations}
         chosen = sorted({work.id for ranked in picks.values() for work in ranked})
@@ -419,7 +430,7 @@ class WorkCollector:
             for claim in claims[civilization.id]:
                 if claim.kept:
                     kept[claim.work.id].append(claim)
-        return [self._document(works[qid], kept[qid], picks, ancestors) for qid in chosen]
+        return [self._document(works[qid], kept[qid], picks, ancestors, pictures) for qid in chosen]
 
     def _civilizations(self, documents: list[dict]) -> list[Civilization]:
         pages = self.wikipedia.resolve([document["wikipedia"] for document in documents])
@@ -667,7 +678,8 @@ class WorkCollector:
                 return [], away
             found.append(f"place:within borders in {year}")
         near = [name for name, location in civilization.capitals
-                if location and distance_km(work.location, location) <= CAPITAL_RADIUS_KM]
+                if location and distance_km(work.location, location) <= CAPITAL_RADIUS_KM
+                and borders.ever_near(civilization, location)]
         if near and away is None and borders.drawn_elsewhere(civilization, work.location, year):
             near = []
         if near:
@@ -801,6 +813,16 @@ class WorkCollector:
             raise ValueError(f"Work overrides that no longer change anything: {'; '.join(stale)}")
 
     @staticmethod
+    def _pictures(works: dict[str, Work], overrides: list[WorkOverride]) -> dict[str, str]:
+        """The pictures the reviewed overrides replace, or drop when they give none; one that no longer changes
+        anything fails."""
+        current = {qid: next((claim["mainsnak"]["datavalue"]["value"] for claim in work.entity.statements(IMAGE)), "")
+                   for qid, work in works.items()}
+        if stale := [override.who for override in overrides if current.get(override.work_id) == override.image]:
+            raise ValueError(f"Picture overrides that no longer change anything: {'; '.join(stale)}")
+        return {override.work_id: override.image for override in overrides}
+
+    @staticmethod
     def _resolve(claims: dict[str, list[Claim]], borders: Borders) -> None:
         """Drops the claims of a work that give way to another civilization's: one resting on a capital alone to one
         whose drawn borders hold it, and one made in the realm of a state that holds most of a smaller claimant."""
@@ -865,17 +887,19 @@ class WorkCollector:
         quota = QUOTAS[kept[0].civilization.tier] if kept else 0
         return [work for work in ranked if work.notable][:quota] or ranked[:1]
 
-    def _document(self, work: Work, kept: list[Claim], picks: dict[str, list[Work]], ancestors: dict[str, set[str]]) -> dict:
+    def _document(self, work: Work, kept: list[Claim], picks: dict[str, list[Work]], ancestors: dict[str, set[str]],
+                  pictures: dict[str, str]) -> dict:
         def nested(claim: Claim) -> bool:
             civilization = claim.civilization
             return any(other.civilization.id in {a for i in civilization.identities for a in ancestors.get(i, set())}
                        or other.civilization.contains(civilization) for other in kept if other is not claim)
 
-        return {"id": work.id, "slug": slugify(work.title or work.id), "name": work.entity.label or work.title,
+        return {"id": work.id, "slug": slugify(work.title or work.id), "name": TITLE_QUALIFIER.sub("", work.title) if work.title else work.entity.label,
                 "wikipedia": work.title, "kinds": sorted(work.kinds & WORK_KINDS), "years": [work.begun, work.done],
                 "date_source": work.date_source, "editions": work.editions, "vital_level": work.vital_level,
                 "unesco": work.unesco, "hundred_objects": work.hundred_objects, "notable": work.notable,
-                "image": next((claim["mainsnak"]["datavalue"]["value"] for claim in work.entity.statements(IMAGE)), None),
+                "image": pictures[work.id] if work.id in pictures else next(
+                    (claim["mainsnak"]["datavalue"]["value"] for claim in work.entity.statements(IMAGE)), None),
                 "makers": {role: [{"id": person, "name": self.people.get(person, person)} for person in ids]
                            for role, ids in work.makers.items()},
                 "infobox_makers": {name: plain_text(value).strip() for name, value in work.box.items()

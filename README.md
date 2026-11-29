@@ -233,8 +233,8 @@ New cards come a tier at a time, Essential first, then Core, then Extended, and 
 civilizations by when they began, each followed by the tier's people filed first under it, by birth, then by its
 conflicts of the tier, by date, then the works it picked; someone or something whose civilization is in another tier, or has no card, comes where
 its own years begin. The Essential tier is about 600 cards, a month at twenty new cards a day; the conflicts add about
-800 cards in all, with the 100 Rise and 200 Fall cards, and the works about 2,100: a picture and a name card for
-nearly each of the 704, about 600 When cards and 80 Maker cards.
+800 cards in all, with the 100 Rise and 200 Fall cards, and the works about 2,000: a name card for each of the
+701, a picture card for about 650, about 600 When cards and 80 Maker cards.
 
 To study one kind of question, make a filtered deck from a search such as `card:Capital`,
 `tag:TH::Category::Figures` or `tag:TH::Tier::Essential`. To skip a kind, find it in the browser and suspend the
@@ -430,7 +430,7 @@ completed in it, as one of two claims:
 - **Made by:** Wikidata or the infobox names the civilization or one of its figures as the maker, the figure alive
   while the work was made, or Wikidata gives the civilization as its culture (Versailles by Louis XIV, Angkor Wat)
 - **Made in the realm:** the work stands within the civilization's drawn borders that year, or near a capital when no
-  borders are drawn and the map shows no other state there, and no other deck civilization of the time made it (the Taj Mahal, Notre-Dame); a painting with
+  borders are drawn, the map shows no other state there and its borders ever reach that capital, and no other deck civilization of the time made it (the Taj Mahal, Notre-Dame); a painting with
   no place of its own counts where the capital of its country of origin stood, and a site that was one of the
   civilization's capitals counts when it is undated, or older than the civilization and important (Vital Articles level
   4, the 100 Objects, or a list with 50 language editions), and is its pick only when it has nothing else unless it is
@@ -537,8 +537,10 @@ the rules still get wrong. Each entry was checked against the live page it cites
 `data/work_overrides.toml` does the same for works. An entry names the work and its Wikidata id, the civilization and
 its id, and an action: `set` gives the civilization a `made by` or `made in the realm` claim on the work, citing and
 quoting its source with the date it was read, and the rules never drop it; `remove` takes a claim away with its reason
-in `note`. An entry never sets a date or a place, so a work the sources leave undated stays undated, and the cards
-that would ask for it are not made.
+in `note`; `picture` replaces the work's photo with another Wikimedia Commons file named in `image`, or drops it when
+`image` is empty, for a photo that shows something else, a map, or text naming the answer, with its reason in `note`.
+An entry never sets a date or a place, so a work the sources leave undated stays undated, and the cards that would ask
+for it are not made.
 
 A legacy line set by hand, for a civilization or a figure, is a sentence quoted as it stands (the name hidden for a
 figure), never a paraphrase, from an openly licensed source: the English Wikipedia article, or for a few the public-domain

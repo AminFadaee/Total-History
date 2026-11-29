@@ -147,7 +147,8 @@ def test_a_work_override_cites_and_quotes_or_gives_its_reason(tmp_path):
 def override(action: str, claim: str = "made by"):
     import datetime
     from total_history.work_overrides import WorkOverride
-    return WorkOverride("Work", "Q1", "Test", "Q9", action, claim, "https://en.wikipedia.org/wiki/Work", "A quote.",
+    return WorkOverride(work="Work", work_id="Q1", civilization="Test", civilization_id="Q9", action=action, claim=claim,
+                        source="https://en.wikipedia.org/wiki/Work", quote="A quote.",
                         retrieved=datetime.date(2026, 11, 28), note="Not this civilization's.")
 
 
@@ -160,3 +161,18 @@ def test_overrides_set_and_remove_claims_and_fail_when_stale():
         WorkCollector._override(claims, {"Q1": built}, {"Q9": owner}, [override("set")])
     WorkCollector._override(claims, {"Q1": built}, {"Q9": owner}, [override("remove")])
     assert not claims["Q9"][0].kept
+
+
+def test_a_picture_override_replaces_or_drops_the_picture_and_fails_when_stale(tmp_path):
+    from total_history.work_overrides import WorkOverride, load_work_overrides
+    path = tmp_path / "work_overrides.toml"
+    path.write_text('[[work]]\nwork = "Adulis"\nwork_id = "Q1"\naction = "picture"\nimage = ""\n')
+    with pytest.raises(ValueError, match="reason"):
+        load_work_overrides(path)
+    built = work()
+    built.entity.data["claims"]["P18"] = [{"rank": "normal", "mainsnak": {"datavalue": {"value": "Map.png"}}}]
+    drop = WorkOverride(work="Adulis", work_id="Q1", action="picture", image="", note="A trade map, not the site.")
+    assert WorkCollector._pictures({"Q1": built}, [drop]) == {"Q1": ""}
+    with pytest.raises(ValueError, match="no longer change"):
+        WorkCollector._pictures({"Q1": built}, [WorkOverride(work="Adulis", work_id="Q1", action="picture",
+                                                             image="Map.png", note="Same picture.")])
