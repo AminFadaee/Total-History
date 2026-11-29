@@ -1,0 +1,61 @@
+{
+  "id": "Q3396766",
+  "slug": "philippeion",
+  "name": "Philippeion",
+  "wikipedia": "Philippeion",
+  "kinds": [
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -338,
+    -336
+  ],
+  "date_source": "both",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "monument",
+  "image": "Olympia Philippeion 2010 4.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q323430",
+        "name": "Leochares"
+      }
+    ],
+    "architect": [
+      {
+        "id": "Q323430",
+        "name": "Leochares"
+      }
+    ],
+    "commissioned by": [
+      {
+        "id": "Q130650",
+        "name": "Philip II of Macedon"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "architect": "Leochares"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q83958",
+      "name": "Macedonia",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Philip II of Macedon"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/philippeion.jpg"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "Q3346415",
+  "slug": "great-bath",
+  "name": "Great Bath",
+  "wikipedia": "Great Bath",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "bathhouse",
+  "image": "Mohenjo-daro.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q42534",
+      "name": "Indus Valley Civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "mutual",
+        "style-name:Indus Valley Civilization"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/great-bath.jpg"
+}

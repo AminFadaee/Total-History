@@ -1,0 +1,47 @@
+{
+  "id": "Q1450403",
+  "slug": "lion-gate",
+  "name": "Lion Gate",
+  "wikipedia": "Lion Gate",
+  "kinds": [
+    "fortification",
+    "sculpture",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -1250,
+    null
+  ],
+  "date_source": "both",
+  "editions": 25,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "city gate",
+  "image": "Lions-Gate-Mycenae.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "built_for": "Main entrance of the Mycenae citadel"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q181264",
+      "name": "Mycenaean Greece",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in -1250",
+        "place:near capital Mycenae",
+        "mutual",
+        "style-name:Cyclopean masonry; Mycenaean Greece"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/lion-gate.jpg"
+}

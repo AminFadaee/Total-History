@@ -16,11 +16,22 @@
   "unesco": false,
   "hundred_objects": false,
   "notable": true,
+  "kind": "city",
   "image": "Königsberg Castle.jpg",
   "makers": {},
   "infobox_makers": {},
-  "disputed": false,
+  "disputed": true,
   "claims": [
+    {
+      "id": "Q38872",
+      "name": "Prussia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Königsberg"
+      ],
+      "nested": false,
+      "rank": 2
+    },
     {
       "id": "Q156020",
       "name": "Teutonic Order",

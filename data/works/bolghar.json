@@ -1,0 +1,41 @@
+{
+  "id": "Q2486263",
+  "slug": "bolghar",
+  "name": "Bolghar",
+  "wikipedia": "Bolghar",
+  "kinds": [
+    "archaeological site",
+    "fortification",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 43,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "archaeological site",
+  "image": "Булгарское городище 9.JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q185488",
+      "name": "Volga Bulgaria",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Bolghar",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/bolghar.jpg"
+}

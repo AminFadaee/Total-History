@@ -11,18 +11,32 @@
     null
   ],
   "date_source": "both",
-  "editions": 46,
+  "editions": 47,
   "vital_level": 5,
   "unesco": false,
   "hundred_objects": false,
   "notable": true,
+  "kind": "ancient city",
   "image": "Mauryan Hall pillar.jpg",
   "makers": {},
   "infobox_makers": {
     "builder": "Ajatashatru"
   },
-  "disputed": false,
+  "disputed": true,
   "claims": [
+    {
+      "id": "Q11774",
+      "name": "Gupta Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Pataliputra",
+        "place:capital Pataliputra",
+        "infobox:occupants",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    },
     {
       "id": "Q234009",
       "name": "Janapada of Magadha",
@@ -30,6 +44,62 @@
       "evidence": [
         "figure:infobox builder:Ajatashatru",
         "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q784974",
+      "name": "Kanva Dynasty",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Pataliputra"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q62943",
+      "name": "Maurya Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Pataliputra",
+        "infobox:occupants",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 2
+    },
+    {
+      "id": "Q949268",
+      "name": "Nanda Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Pataliputra",
+        "infobox:occupants",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q668412",
+      "name": "Pala Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Pataliputra",
+        "infobox:occupants"
+      ],
+      "nested": false,
+      "rank": null
+    },
+    {
+      "id": "Q651377",
+      "name": "Shunga Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Pataliputra",
+        "infobox:occupants"
       ],
       "nested": false,
       "rank": 1

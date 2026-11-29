@@ -1,0 +1,45 @@
+{
+  "id": "Q3301866",
+  "slug": "royal-mausoleum-of-mauretania",
+  "name": "Royal Mausoleum of Mauretania",
+  "wikipedia": "Royal Mausoleum of Mauretania",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    -3,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 13,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "kind": "archaeological site",
+  "image": "Royal Mausoleum of Mauretania 01.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q309272",
+      "name": "Mauretania",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture part of Kingdom of Mauretania",
+        "place:within borders in -3",
+        "mutual",
+        "style-name:Kingdom of Mauretania"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/royal-mausoleum-of-mauretania.jpg"
+}

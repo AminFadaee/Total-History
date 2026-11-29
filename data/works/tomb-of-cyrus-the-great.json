@@ -1,0 +1,54 @@
+{
+  "id": "Q2635530",
+  "slug": "tomb-of-cyrus-the-great",
+  "name": "Tomb of Cyrus the Great",
+  "wikipedia": "Tomb of Cyrus the Great",
+  "kinds": [
+    "monument",
+    "structure",
+    "tomb",
+    "work of art"
+  ],
+  "years": [
+    -600,
+    -501
+  ],
+  "date_source": "both",
+  "editions": 43,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "tomb",
+  "image": "Pasargad Tomb Cyrus3.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q8423",
+        "name": "Cyrus the Great"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "built_for": "Cyrus the Great"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q389688",
+      "name": "Achaemenid Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:commissioned by:Cyrus the Great",
+        "place:within borders in -550",
+        "place:near capital Pasargadae",
+        "mutual",
+        "style-name:Achaemenid architecture"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/tomb-of-cyrus-the-great.jpg"
+}

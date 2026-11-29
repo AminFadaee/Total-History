@@ -1,0 +1,44 @@
+{
+  "id": "Q232615",
+  "slug": "sardis",
+  "name": "Sardis",
+  "wikipedia": "Sardis",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -1500,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 57,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "locality",
+  "image": "The Bath-Gymnasium complex at Sardis, late 2nd - early 3rd century AD, Sardis, Turkey (17098680002).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q620765",
+      "name": "Lydia",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:near capital Sardis",
+        "place:capital Sardis",
+        "wikidata:country",
+        "infobox:region",
+        "infobox:cultures",
+        "mutual",
+        "style-name:Lydians"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/sardis.jpg"
+}

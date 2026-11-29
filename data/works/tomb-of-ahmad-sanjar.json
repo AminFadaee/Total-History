@@ -1,0 +1,44 @@
+{
+  "id": "Q4273784",
+  "slug": "tomb-of-ahmad-sanjar",
+  "name": "Tomb of Ahmad Sanjar",
+  "wikipedia": "Tomb of Ahmad Sanjar",
+  "kinds": [
+    "building",
+    "monument",
+    "structure",
+    "tomb",
+    "work of art"
+  ],
+  "years": [
+    1157,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 16,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "tomb",
+  "image": "SultanSanjarMausoleum1.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "architect": "Muhammad ibn Aziz of Sarakhs"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q3708094",
+      "name": "Great Seljuk Empire",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Tomb_of_Ahmad_Sanjar"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/tomb-of-ahmad-sanjar.jpg"
+}

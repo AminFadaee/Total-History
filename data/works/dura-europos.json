@@ -1,0 +1,40 @@
+{
+  "id": "Q464266",
+  "slug": "dura-europos",
+  "name": "Dura-Europos",
+  "wikipedia": "Dura-Europos",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -300,
+    null
+  ],
+  "date_source": "both",
+  "editions": 41,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "archaeological site",
+  "image": "Aerial view of Dura in late 1930s.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q93180",
+      "name": "Seleucid Empire",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in -300",
+        "style-name:Ancient Rome; Seleucid Empire; Parthian Empire"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/dura-europos.jpg"
+}

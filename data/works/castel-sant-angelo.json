@@ -1,0 +1,60 @@
+{
+  "id": "Q486382",
+  "slug": "castel-sant-angelo",
+  "name": "Castel Sant'Angelo",
+  "wikipedia": "Castel Sant'Angelo",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "fortification",
+    "monument",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    123,
+    139
+  ],
+  "date_source": "both",
+  "editions": 56,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "quadrangular castle",
+  "image": "Castel Sant'Angelo at Night.jpg",
+  "makers": {
+    "creator": [
+      {
+        "id": "Q325930",
+        "name": "Bernardo Rossellino"
+      }
+    ],
+    "architect": [
+      {
+        "id": "Q5249685",
+        "name": "Decriannus"
+      }
+    ]
+  },
+  "infobox_makers": {
+    "builder": "Hadrian"
+  },
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made by",
+      "evidence": [
+        "figure:infobox builder:Hadrianic",
+        "place:within borders in 123",
+        "place:near capital Rome"
+      ],
+      "nested": false,
+      "rank": 8
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/castel-sant-angelo.jpg"
+}

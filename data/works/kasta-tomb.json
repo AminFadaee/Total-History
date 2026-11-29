@@ -1,0 +1,42 @@
+{
+  "id": "Q18010006",
+  "slug": "kasta-tomb",
+  "name": "Kasta Tomb",
+  "wikipedia": "Kasta Tomb",
+  "kinds": [
+    "archaeological site",
+    "monument",
+    "structure",
+    "tomb",
+    "work of art"
+  ],
+  "years": [
+    -400,
+    -301
+  ],
+  "date_source": "infobox",
+  "editions": 17,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "archaeological site",
+  "image": "Kasta tomb 2.png",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q83958",
+      "name": "Macedonia",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Kasta_Tomb"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/kasta-tomb.jpg"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "Q524447",
+  "slug": "standard-of-ur",
+  "name": "Standard of Ur",
+  "wikipedia": "Standard of Ur",
+  "kinds": [
+    "artifact",
+    "mosaic",
+    "structure",
+    "work of art"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 29,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": true,
+  "notable": true,
+  "kind": "archaeological artefact",
+  "image": "Denis Bourez - British Museum, London (8747049029) (2).jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q35355",
+      "name": "Sumerian City-States",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:culture",
+        "mutual"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/standard-of-ur.jpg"
+}

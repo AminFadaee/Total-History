@@ -1,0 +1,42 @@
+{
+  "id": "Q60218",
+  "slug": "zakros",
+  "name": "Zakros",
+  "wikipedia": "Zakros",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 28,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "archaeological site",
+  "image": "Palace of Zakros ruins.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q134178",
+      "name": "Minoan civilization",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "infobox:cultures",
+        "infobox:embedded",
+        "mutual",
+        "style-name:Minoan civilization"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/zakros.jpg"
+}

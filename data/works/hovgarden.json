@@ -1,0 +1,39 @@
+{
+  "id": "Q1916655",
+  "slug": "hovgarden",
+  "name": "Hovgården",
+  "wikipedia": "Hovgården",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    701,
+    800
+  ],
+  "date_source": "infobox",
+  "editions": 36,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "archaeological site",
+  "image": "Hovgården Royal Tumuli & Adelsö Church 2009.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q213649",
+      "name": "Scandinavian minor kingdoms",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 793",
+        "infobox:epochs"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/hovgarden.jpg"
+}

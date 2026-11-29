@@ -1,0 +1,40 @@
+{
+  "id": "Q2463638",
+  "slug": "dancer-of-pergamon",
+  "name": "Dancer of Pergamon",
+  "wikipedia": "Dancer of Pergamon",
+  "kinds": [
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    -200,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 5,
+  "vital_level": null,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "statue",
+  "image": "Tänzerin von Pergamon.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2022162",
+      "name": "Kingdom of Pergamon",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -200",
+        "place:near capital Pergamon"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/dancer-of-pergamon.jpg"
+}

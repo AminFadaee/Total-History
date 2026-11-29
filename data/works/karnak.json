@@ -1,0 +1,53 @@
+{
+  "id": "Q522862",
+  "slug": "karnak",
+  "name": "Karnak",
+  "wikipedia": "Karnak",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "disputed",
+  "editions": 64,
+  "vital_level": 5,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "archaeological site",
+  "image": "Luxor, Egypt, Karnak.jpg",
+  "makers": {},
+  "infobox_makers": {
+    "builder": "Senusret I–Nectanebo I"
+  },
+  "disputed": true,
+  "claims": [
+    {
+      "id": "Q191324",
+      "name": "Middle Kingdom of Egypt",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Karnak"
+      ],
+      "nested": false,
+      "rank": 1
+    },
+    {
+      "id": "Q180568",
+      "name": "New Kingdom of Egypt",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Karnak"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/karnak.jpg"
+}

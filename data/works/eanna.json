@@ -1,0 +1,41 @@
+{
+  "id": "Q706970",
+  "slug": "eanna",
+  "name": "Eanna",
+  "wikipedia": "Eanna",
+  "kinds": [
+    "archaeological site",
+    "building",
+    "religious building",
+    "structure"
+  ],
+  "years": [
+    -3400,
+    null
+  ],
+  "date_source": "infobox",
+  "editions": 22,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "temple",
+  "image": "Vorderasiatisches Museum Berlin 048.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q35355",
+      "name": "Sumerian City-States",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Eanna"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/eanna.jpg"
+}

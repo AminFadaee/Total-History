@@ -16,6 +16,7 @@
   "unesco": false,
   "hundred_objects": false,
   "notable": true,
+  "kind": "archaeological site",
   "image": "Monte Albán archeological site, Oaxaca.jpg",
   "makers": {},
   "infobox_makers": {},
@@ -27,7 +28,6 @@
       "claim": "made by",
       "evidence": [
         "wikidata:culture",
-        "place:capital Monte Albán",
         "mutual",
         "style-name:Zapotec"
       ],

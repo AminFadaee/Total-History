@@ -16,6 +16,7 @@
   "unesco": false,
   "hundred_objects": false,
   "notable": true,
+  "kind": "ancient city",
   "image": "Memphis, Ramses II, Ancient Egypt.jpg",
   "makers": {},
   "infobox_makers": {
@@ -32,6 +33,16 @@
       ],
       "nested": false,
       "rank": 1
+    },
+    {
+      "id": "Q180568",
+      "name": "New Kingdom of Egypt",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Memphis"
+      ],
+      "nested": false,
+      "rank": 2
     },
     {
       "id": "Q177819",

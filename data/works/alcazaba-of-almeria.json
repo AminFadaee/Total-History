@@ -20,6 +20,7 @@
   "unesco": false,
   "hundred_objects": false,
   "notable": true,
+  "kind": "monument",
   "image": "Alcazaba de Almería.jpg",
   "makers": {
     "commissioned by": [
@@ -42,7 +43,7 @@
         "override:https://en.wikipedia.org/wiki/Alcazaba_of_Almería"
       ],
       "nested": false,
-      "rank": 2
+      "rank": 1
     }
   ],
   "picture_asked": true,

@@ -1,0 +1,48 @@
+{
+  "id": "Q23048",
+  "slug": "colonia-claudia-ara-agrippinensium",
+  "name": "Colonia Claudia Ara Agrippinensium",
+  "wikipedia": "Colonia Claudia Ara Agrippinensium",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    null,
+    null
+  ],
+  "date_source": "",
+  "editions": 14,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "kind": "Roman colony",
+  "image": "Kapitol Köln front1.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q273025",
+      "name": "Gallic Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:capital Colonia Claudia Ara Agrippinensium"
+      ],
+      "nested": true,
+      "rank": 1
+    },
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Colonia_Claudia_Ara_Agrippinensium"
+      ],
+      "nested": false,
+      "rank": null
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/colonia-claudia-ara-agrippinensium.jpg"
+}

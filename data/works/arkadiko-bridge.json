@@ -1,0 +1,43 @@
+{
+  "id": "Q254087",
+  "slug": "arkadiko-bridge",
+  "name": "Arkadiko Bridge",
+  "wikipedia": "Arkadiko Bridge",
+  "kinds": [
+    "bridge",
+    "building",
+    "structure"
+  ],
+  "years": [
+    -1300,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 21,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "stone bridge",
+  "image": "Arkadiko2.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q181264",
+      "name": "Mycenaean Greece",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "place:within borders in -1300",
+        "place:near capital Mycenae",
+        "style-name:corbel arch; Mycenaean Greece"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/arkadiko-bridge.jpg"
+}

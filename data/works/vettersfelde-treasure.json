@@ -1,0 +1,39 @@
+{
+  "id": "Q1385035",
+  "slug": "vettersfelde-treasure",
+  "name": "Vettersfelde Treasure",
+  "wikipedia": "Vettersfelde Treasure",
+  "kinds": [
+    "artifact"
+  ],
+  "years": [
+    -500,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 6,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": false,
+  "kind": "hoard",
+  "image": "Altes Museum Berlin (11).JPG",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q131802",
+      "name": "Scythia",
+      "claim": "made by",
+      "evidence": [
+        "wikidata:culture",
+        "style-name:Scythians"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/vettersfelde-treasure.jpg"
+}

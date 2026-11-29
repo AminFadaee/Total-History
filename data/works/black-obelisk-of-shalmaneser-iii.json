@@ -1,0 +1,48 @@
+{
+  "id": "Q1471650",
+  "slug": "black-obelisk-of-shalmaneser-iii",
+  "name": "Black Obelisk of Shalmaneser III",
+  "wikipedia": "Black Obelisk of Shalmaneser III",
+  "kinds": [
+    "artifact",
+    "inscription",
+    "sculpture",
+    "work of art"
+  ],
+  "years": [
+    -827,
+    -824
+  ],
+  "date_source": "infobox",
+  "editions": 27,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "archaeological artefact",
+  "image": "The Black Obelisk of Shalmaneser III, 9th century BC, from Nimrud, Iraq. The British Museum.jpg",
+  "makers": {
+    "commissioned by": [
+      {
+        "id": "Q211928",
+        "name": "Shalmaneser III"
+      }
+    ]
+  },
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q10914393",
+      "name": "Neo-Assyrian Empire",
+      "claim": "made by",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III"
+      ],
+      "nested": false,
+      "rank": 2
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/black-obelisk-of-shalmaneser-iii.jpg"
+}

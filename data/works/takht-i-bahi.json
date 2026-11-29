@@ -1,0 +1,38 @@
+{
+  "id": "Q117623",
+  "slug": "takht-i-bahi",
+  "name": "Takht-i-Bahi",
+  "wikipedia": "Takht-i-Bahi",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    1,
+    100
+  ],
+  "date_source": "infobox",
+  "editions": 46,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "archaeological site",
+  "image": "Takht-e-bahi.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q1255614",
+      "name": "Indo-Parthians",
+      "claim": "made in the realm",
+      "evidence": [
+        "override:https://en.wikipedia.org/wiki/Takht-i-Bahi"
+      ],
+      "nested": false,
+      "rank": 1
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/takht-i-bahi.jpg"
+}

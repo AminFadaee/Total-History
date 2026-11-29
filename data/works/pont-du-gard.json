@@ -1,0 +1,41 @@
+{
+  "id": "Q189764",
+  "slug": "pont-du-gard",
+  "name": "Pont du Gard",
+  "wikipedia": "Pont du Gard",
+  "kinds": [
+    "archaeological site",
+    "bridge",
+    "building",
+    "structure"
+  ],
+  "years": [
+    1,
+    null
+  ],
+  "date_source": "wikidata",
+  "editions": 56,
+  "vital_level": 5,
+  "unesco": true,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "arch bridge",
+  "image": "Pont du Gard BLS.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q2277",
+      "name": "Roman Empire",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in 1"
+      ],
+      "nested": false,
+      "rank": 7
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/pont-du-gard.jpg"
+}

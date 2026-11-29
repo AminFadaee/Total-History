@@ -1,0 +1,39 @@
+{
+  "id": "Q1807968",
+  "slug": "ain-dara-archaeological-site",
+  "name": "Ain Dara",
+  "wikipedia": "Ain Dara (archaeological site)",
+  "kinds": [
+    "archaeological site"
+  ],
+  "years": [
+    -1300,
+    null
+  ],
+  "date_source": "both",
+  "editions": 15,
+  "vital_level": null,
+  "unesco": false,
+  "hundred_objects": false,
+  "notable": true,
+  "kind": "archaeological site",
+  "image": "SYRIE 291.jpg",
+  "makers": {},
+  "infobox_makers": {},
+  "disputed": false,
+  "claims": [
+    {
+      "id": "Q5406",
+      "name": "Hittites",
+      "claim": "made in the realm",
+      "evidence": [
+        "place:within borders in -1300",
+        "infobox:cultures"
+      ],
+      "nested": false,
+      "rank": 3
+    }
+  ],
+  "picture_asked": true,
+  "picture": "works/images/ain-dara-archaeological-site.jpg"
+}
