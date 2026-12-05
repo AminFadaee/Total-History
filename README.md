@@ -457,6 +457,7 @@ ollama pull qwen3.5:4b   # scores legacy lines; needed only for sentences not ye
 uv run total-history collect   # select civilizations and figures, render maps into data/
 uv run total-history conflicts # choose the wars and battles of the collected civilizations into data/conflicts/
 uv run total-history works     # choose the great works of the collected civilizations into data/works/
+uv run total-history works --pictures-only  # keep the chosen works and apply only the picture overrides
 uv run total-history check     # what was confirmed, what was left out and why
 uv run total-history deck      # build build/total_history.apkg
 uv run total-history samples   # render the sample cards shown above into docs/samples/, in night mode
@@ -541,6 +542,9 @@ quoting its source with the date it was read, and the rules never drop it; `remo
 in `note`; `picture` replaces the work's photo with another Wikimedia Commons file named in `image`, or drops it when
 `image` is empty, for a photo that shows something else, a map, or text naming the answer, with its reason in `note`;
 `unasked` keeps the photo but makes no Picture card of it, for ruins too hard to place from the photo.
+`works --pictures-only` applies changed `picture` entries without choosing the works again: it fetches only the
+pictures that changed and rewrites only those works. A change that gives or takes a work's picture, or its Picture
+card, can change which cities are picked, so it refuses that and asks for a full `works` run.
 An entry never sets a date or a place, so a work the sources leave undated stays undated, and the cards that would ask
 for it are not made.
 

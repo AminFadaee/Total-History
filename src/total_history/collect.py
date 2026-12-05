@@ -29,7 +29,7 @@ from total_history.sources.cliopatria import Cliopatria
 from total_history.sources.wikidata import Wikidata
 from total_history.sources.wikipedia import Wikipedia
 from total_history.succession_text import SuccessionScores
-from total_history.works import WorkCollector
+from total_history.works import WorkCollector, main_image, override_pictures
 
 OUTPUT_DIRS = ("civilizations", "figures", "maps", "images")
 OUTPUT_FILES = ("extended.json", "report.json")
@@ -303,18 +303,47 @@ def write_works(paths: DataPaths, cache_dir: pathlib.Path) -> None:
     shutil.rmtree(staging, ignore_errors=True)
     (staging / WORK_IMAGES).mkdir(parents=True)
     for document in documents:
-        document["picture"] = ""
-        if document["image"]:
-            source = http.download(COMMONS_FILE.format(quote(document["image"]), WORK_IMAGE_WIDTH),
-                                   f"commons-{digest(document['image'])}-{WORK_IMAGE_WIDTH}")
-            image = Image.open(source).convert("RGB")
-            image.thumbnail((WORK_IMAGE_WIDTH, WORK_IMAGE_WIDTH))
-            image.save(staging / WORK_IMAGES / f"{document['slug']}.jpg", quality=IMAGE_QUALITY)
-            document["picture"] = f"{paths.works.name}/{WORK_IMAGES}/{document['slug']}.jpg"
+        save_work_picture(http, document, staging, paths.works.name)
         write_json(staging / f"{document['slug']}.json", document)
     shutil.rmtree(paths.works, ignore_errors=True)
     staging.rename(paths.works)
     logger.info("Wrote %d works", len(documents))
+
+
+def refresh_work_pictures(paths: DataPaths, cache_dir: pathlib.Path) -> None:
+    """Applies the picture overrides to the collected works without choosing them again, fetching and rewriting only
+    the works whose picture changed. Giving or taking a work's picture, or its Picture card, can change which cities
+    are picked, so that needs a full works run."""
+    http = Http(cache_dir)
+    documents = {document["id"]: document for document in load_documents(paths.works)}
+    overrides = [override for override in load_work_overrides(paths.work_overrides) if override.work_id in documents]
+    entities = Wikidata(http).entities(sorted(documents))
+    defaults = {qid: main_image(entities[qid]) if qid in entities else "" for qid in documents}
+    images = {qid: image or None for qid, image in
+              (defaults | override_pictures(defaults, [override for override in overrides if override.action == "picture"])).items()}
+    unasked = {override.work_id for override in overrides if override.action == "unasked"}
+    if reshaped := sorted(document["name"] for qid, document in documents.items()
+                          if bool(images[qid]) != bool(document["image"]) or (qid in unasked) == document["picture_asked"]):
+        raise ValueError(f"These works gain or lose a picture or its card, so run works in full: {'; '.join(reshaped)}")
+    changed = [document for qid, document in documents.items() if images[qid] != document["image"]]
+    for document in changed:
+        logger.info("New picture for %s: %s", document["name"], images[document["id"]])
+        document["image"] = images[document["id"]]
+        save_work_picture(http, document, paths.works, paths.works.name)
+        write_json(paths.works / f"{document['slug']}.json", document)
+    logger.info("Changed the pictures of %d works", len(changed))
+
+
+def save_work_picture(http: Http, document: dict, directory: pathlib.Path, name: str) -> None:
+    """Downloads the work's picture into the directory's images and points the document at it under the given name."""
+    document["picture"] = ""
+    if document["image"]:
+        source = http.download(COMMONS_FILE.format(quote(document["image"]), WORK_IMAGE_WIDTH),
+                               f"commons-{digest(document['image'])}-{WORK_IMAGE_WIDTH}")
+        image = Image.open(source).convert("RGB")
+        image.thumbnail((WORK_IMAGE_WIDTH, WORK_IMAGE_WIDTH))
+        image.save(directory / WORK_IMAGES / f"{document['slug']}.jpg", quality=IMAGE_QUALITY)
+        document["picture"] = f"{name}/{WORK_IMAGES}/{document['slug']}.jpg"
 
 
 def load_documents(directory: pathlib.Path) -> list[dict]:
