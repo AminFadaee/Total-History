@@ -3,7 +3,7 @@ import mwparserfromhell as mw
 import pytest
 
 from total_history.sources.wikidata import Entity
-from total_history.works import Civilization, Claim, Figures, Work, WorkCollector, text_years
+from total_history.works import Civilization, Claim, Figures, Work, WorkCollector, override_pictures, text_years
 
 
 def year_claim(year: int, precision: int = 9) -> dict:
@@ -159,9 +159,9 @@ def test_a_picture_override_replaces_or_drops_the_picture_and_fails_when_stale(t
     built = work()
     built.entity.data["claims"]["P18"] = [{"rank": "normal", "mainsnak": {"datavalue": {"value": "Map.png"}}}]
     drop = WorkOverride(work="Adulis", work_id="Q1", action="picture", image="", note="A trade map, not the site.")
-    assert WorkCollector._pictures({"Q1": built}, [drop]) == {"Q1": ""}
+    assert override_pictures({"Q1": built.image}, [drop]) == {"Q1": ""}
     with pytest.raises(ValueError, match="no longer change"):
-        WorkCollector._pictures({"Q1": built}, [WorkOverride(work="Adulis", work_id="Q1", action="picture",
+        override_pictures({"Q1": built.image}, [WorkOverride(work="Adulis", work_id="Q1", action="picture",
                                                              image="Map.png", note="Same picture.")])
 
 

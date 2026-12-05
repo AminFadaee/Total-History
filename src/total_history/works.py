@@ -149,6 +149,18 @@ def portable(kinds: set[str]) -> bool:
     return bool(kinds & OBJECT_KINDS) and not kinds & PLACE_KINDS
 
 
+def main_image(entity: Entity) -> str:
+    return next((claim["mainsnak"]["datavalue"]["value"] for claim in entity.statements(IMAGE)), "")
+
+
+def override_pictures(current: dict[str, str], overrides: list[WorkOverride]) -> dict[str, str]:
+    """The pictures the reviewed overrides replace, or drop when they give none; one that no longer changes anything
+    fails."""
+    if stale := [override.who for override in overrides if current.get(override.work_id) == override.image]:
+        raise ValueError(f"Picture overrides that no longer change anything: {'; '.join(stale)}")
+    return {override.work_id: override.image for override in overrides}
+
+
 def compact(entity: Entity) -> Entity:
     """The item with only the statements the works read, since tens of thousands of whole items do not fit in memory."""
     claims = entity.data.get("claims", {})
@@ -238,7 +250,7 @@ class Work:
 
     @property
     def image(self) -> str:
-        return next((claim["mainsnak"]["datavalue"]["value"] for claim in self.entity.statements(IMAGE)), "")
+        return main_image(self.entity)
 
     @property
     def settlement(self) -> bool:
@@ -424,7 +436,8 @@ class WorkCollector:
         claims = self._judge(civilizations, works, famous, figures, borders)
         self._resolve(claims, borders)
         self._override(claims, works, by_id, [override for override in overrides if override.civilization_id])
-        pictures = self._pictures(works, [override for override in overrides if override.action == "picture"])
+        pictures = override_pictures({qid: work.image for qid, work in works.items()},
+                                     [override for override in overrides if override.action == "picture"])
         unasked = {override.work_id for override in overrides if override.action == "unasked"}
         images = {qid: pictures[qid] if qid in pictures else work.image for qid, work in works.items()}
         shown = {qid for qid, image in images.items() if image and qid not in unasked}
@@ -852,15 +865,6 @@ class WorkCollector:
             own[:] = sorted([c for c in own if c is not current] + [claim], key=lambda c: c.work.id)
         if stale:
             raise ValueError(f"Work overrides that no longer change anything: {'; '.join(stale)}")
-
-    @staticmethod
-    def _pictures(works: dict[str, Work], overrides: list[WorkOverride]) -> dict[str, str]:
-        """The pictures the reviewed overrides replace, or drop when they give none; one that no longer changes
-        anything fails."""
-        current = {qid: work.image for qid, work in works.items()}
-        if stale := [override.who for override in overrides if current.get(override.work_id) == override.image]:
-            raise ValueError(f"Picture overrides that no longer change anything: {'; '.join(stale)}")
-        return {override.work_id: override.image for override in overrides}
 
     @staticmethod
     def _resolve(claims: dict[str, list[Claim]], borders: Borders) -> None:
