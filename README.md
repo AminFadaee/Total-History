@@ -190,7 +190,9 @@ its ruler or its people made it, "Made in the realm of Classical Athens" when it
 rule. The back lists the makers Wikidata or the infobox names, and its date to the precision the sources give, so a
 work dated only to the century reads "6th century BC". A work the sources leave undated has no When card. Photos come
 from Wikimedia Commons, linked from the back, and get an automatic contrast, brightness and clarity correction when the
-deck is built (`--plain-images` on `deck` keeps them as they are).
+deck is built (`--plain-images` on `deck` keeps them as they are). They are kept up to 1280 px on the long side, so a
+photo stays sharp when zoomed. About 165 were chosen by hand instead of the Wikidata photo, among the pictures of the
+work in its Wikipedia articles and its Commons category.
 
 ### Tags
 
