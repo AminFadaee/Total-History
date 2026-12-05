@@ -229,6 +229,8 @@ Notes are tagged so you can filter or suspend groups of them:
 The back of every card ends with a row of small links that open in your browser: the Wikipedia article, a Google Images
 search and a YouTube search for the civilization or person.
 
+Tap a map or a photo to zoom in on that spot; drag to look around and tap again to close.
+
 New cards come a tier at a time, Essential first, then Core, then Extended, and within a tier in the order of history:
 civilizations by when they began, each followed by the tier's people filed first under it, by birth, then by its
 conflicts of the tier, by date, then the works it picked; someone or something whose civilization is in another tier, or has no card, comes where

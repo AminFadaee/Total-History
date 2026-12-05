@@ -356,8 +356,8 @@ CSS = """
 """
 
 
-MAP_ZOOM_CSS = """
-.map img { cursor: zoom-in; }
+ZOOM_CSS = """
+.map img, .photo img { cursor: zoom-in; }
 .zoom-overlay { position: fixed; inset: 0; z-index: 1000; overflow: auto; background: rgba(0, 0, 0, .88); cursor: grab;
   -webkit-overflow-scrolling: touch; }
 .zoom-overlay.dragging { cursor: grabbing; }
@@ -365,7 +365,7 @@ MAP_ZOOM_CSS = """
 .zoom-stage img { margin: auto; max-width: none; max-height: none; }
 """
 
-MAP_ZOOM_SCRIPT = """
+ZOOM_SCRIPT = """
 <script>
 (function () {
   var ZOOM = 1.25;
@@ -417,7 +417,7 @@ MAP_ZOOM_SCRIPT = """
     });
   }
 
-  root.querySelectorAll(".map img").forEach(function (image) {
+  root.querySelectorAll(".map img, .photo img").forEach(function (image) {
     image.addEventListener("click", function (event) {
       event.stopPropagation();
       open(image, event);
@@ -461,6 +461,7 @@ def description() -> str:
 <code>card:Capital</code>, <code>tag:TH::Category::Figures</code> or <code>tag:TH::Tier::Essential</code>. To skip
 a kind, search for it in the browser and <b>suspend</b> the cards rather than deleting them, because deleted cards
 come back when you import an update.</p>
+<p>Tap a map or a photo to zoom in on that spot; drag to look around and tap again to close.</p>
 <p>Borders come from Cliopatria (Seshat Global History Databank, CC BY 4.0); facts from Wikidata (CC0) and Wikipedia
 (CC BY-SA), a few legacy lines from the 1911 Encyclopaedia Britannica (public domain); people lists from Wikipedia's
 Vital Articles and Pantheon (CC BY); modern borders from Natural Earth (public domain); portraits from Wikimedia Commons under the licence credited on each card. Built {date.today().isoformat()}.</p>
@@ -920,8 +921,8 @@ class DeckBuilder:
             name,
             fields=[{"name": field} for field in fields],
             templates=[Template(t.name, t.requires, guarded(t.requires, t.front), t.back + LINKS)
-                       .as_genanki(MAP_ZOOM_SCRIPT + LINKS_SCRIPT) for t in templates],
-            css=CSS + MAP_ZOOM_CSS,
+                       .as_genanki(ZOOM_SCRIPT + LINKS_SCRIPT) for t in templates],
+            css=CSS + ZOOM_CSS,
             sort_field_index=1,
         )
 

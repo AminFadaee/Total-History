@@ -247,3 +247,9 @@ def test_the_maker_card_asks_only_for_a_figure_of_the_deck():
 def test_a_work_takes_the_highest_tier_of_the_civilizations_that_picked_it():
     supper = work_document(claims=(("Duchy of Milan", "made in the realm", None), ("Republic of Florence", "made by", 1)))
     assert work_tier(supper, {"Duchy of Milan": "Extended", "Republic of Florence": "Core"}) == "Core"
+
+
+def test_maps_and_photos_open_in_the_zoom_view():
+    from total_history.deck import ZOOM_CSS, ZOOM_SCRIPT
+    assert '".map img, .photo img"' in ZOOM_SCRIPT
+    assert ".map img, .photo img { cursor: zoom-in; }" in ZOOM_CSS
