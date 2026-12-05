@@ -12,7 +12,7 @@ GAMMA_RANGE = (0.75, 1.3)
 DULL_SATURATION = 0.18
 CLARITY = ImageFilter.UnsharpMask(radius=40, percent=25, threshold=0)
 SHARPEN = ImageFilter.UnsharpMask(radius=1.5, percent=40, threshold=3)
-JPEG_QUALITY = 90
+JPEG_QUALITY = 80
 
 
 def enhanced(data: bytes) -> bytes:
@@ -25,7 +25,7 @@ def enhanced(data: bytes) -> bytes:
         toned = ImageEnhance.Color(toned).enhance(1.2)
     toned = toned.filter(CLARITY).filter(SHARPEN)
     output = io.BytesIO()
-    toned.save(output, "JPEG", quality=JPEG_QUALITY)
+    toned.save(output, "JPEG", quality=JPEG_QUALITY, optimize=True, progressive=True)
     return output.getvalue()
 
 

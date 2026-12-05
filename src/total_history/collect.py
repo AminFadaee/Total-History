@@ -37,7 +37,7 @@ IMAGE_WIDTH = 480
 IMAGE_QUALITY = 85
 CONFLICT_MAPS = "conflict-maps"
 WORK_IMAGES = "images"
-WORK_IMAGE_WIDTH = 640
+WORK_IMAGE_WIDTH = 1280
 MAP_WORKERS = max(1, min(4, (os.cpu_count() or 2) // 2))
 
 logger = logging.getLogger(__name__)
@@ -341,7 +341,7 @@ def save_work_picture(http: Http, document: dict, directory: pathlib.Path, name:
         source = http.download(COMMONS_FILE.format(quote(document["image"]), WORK_IMAGE_WIDTH),
                                f"commons-{digest(document['image'])}-{WORK_IMAGE_WIDTH}")
         image = Image.open(source).convert("RGB")
-        image.thumbnail((WORK_IMAGE_WIDTH, WORK_IMAGE_WIDTH))
+        image.thumbnail((WORK_IMAGE_WIDTH, WORK_IMAGE_WIDTH), Image.LANCZOS)
         image.save(directory / WORK_IMAGES / f"{document['slug']}.jpg", quality=IMAGE_QUALITY)
         document["picture"] = f"{name}/{WORK_IMAGES}/{document['slug']}.jpg"
 
